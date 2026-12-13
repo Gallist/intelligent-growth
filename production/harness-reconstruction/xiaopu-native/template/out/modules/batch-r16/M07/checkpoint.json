@@ -1,0 +1,15 @@
+{
+  "frames": 335,
+  "decode": "pass",
+  "black_events": 0,
+  "freeze_events": 1,
+  "sha256": "602d33ad7a7c15c163278c9e89dab81584eb1f2bc79a69d06ca00349bb1a528a",
+  "id": "M07",
+  "title": "纠正：规则迭代",
+  "a": 6515,
+  "b": 6850,
+  "seconds": 11.166666666666666,
+  "mode": "R16-authored",
+  "status": "rendered-needs-visual-review",
+  "source_sha256": "50b02e07f4c48fb0ced832621480d5041273bd9278789f5b8d120ba6b5efd232"
+}

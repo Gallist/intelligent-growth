@@ -1,0 +1,254 @@
+[
+  {
+    "a": 0,
+    "b": 123,
+    "mode": "native-r02",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/full-review-r15/segments/000.mp4"
+  },
+  {
+    "a": 123,
+    "b": 222,
+    "mode": "retained-host",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/full-review-r15/segments/001.mp4"
+  },
+  {
+    "a": 222,
+    "b": 385,
+    "mode": "native-r02",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/full-review-r15/segments/002.mp4"
+  },
+  {
+    "a": 385,
+    "b": 459,
+    "mode": "retained-host",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/full-review-r15/segments/003.mp4"
+  },
+  {
+    "a": 459,
+    "b": 510,
+    "mode": "native-r02",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/full-review-r15/segments/004.mp4"
+  },
+  {
+    "a": 510,
+    "b": 590,
+    "mode": "retained-host",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/full-review-r15/segments/005.mp4"
+  },
+  {
+    "a": 590,
+    "b": 593,
+    "mode": "native-r02",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/full-review-r15/segments/006.mp4"
+  },
+  {
+    "a": 593,
+    "b": 782,
+    "mode": "R15",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/full-review-r15/segments/007.mp4"
+  },
+  {
+    "a": 782,
+    "b": 918,
+    "mode": "retained-host",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/full-review-r15/segments/008.mp4"
+  },
+  {
+    "a": 918,
+    "b": 922,
+    "mode": "native-r02",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/full-review-r15/segments/009.mp4"
+  },
+  {
+    "a": 922,
+    "b": 1320,
+    "mode": "R15",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/full-review-r15/segments/010.mp4"
+  },
+  {
+    "a": 1320,
+    "b": 1466,
+    "mode": "R15",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/full-review-r15/segments/011.mp4"
+  },
+  {
+    "a": 1466,
+    "b": 2292,
+    "mode": "native-r02",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/full-review-r15/segments/012.mp4"
+  },
+  {
+    "a": 2292,
+    "b": 2989,
+    "mode": "native-r02",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/full-review-r15/segments/013.mp4"
+  },
+  {
+    "a": 2989,
+    "b": 3128,
+    "mode": "chapter2-repair",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/full-review-r15/segments/014.mp4"
+  },
+  {
+    "a": 3128,
+    "b": 3737,
+    "mode": "native-r02",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/full-review-r15/segments/015.mp4"
+  },
+  {
+    "a": 3737,
+    "b": 3910,
+    "mode": "R15",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/full-review-r15/segments/016.mp4"
+  },
+  {
+    "a": 3910,
+    "b": 3973,
+    "mode": "native-r02",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/full-review-r15/segments/017.mp4"
+  },
+  {
+    "a": 3973,
+    "b": 4362,
+    "mode": "R18-authored",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/modules/batch-r18/M01/visual.mp4"
+  },
+  {
+    "a": 4362,
+    "b": 4810,
+    "mode": "R18-authored",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/modules/batch-r18/M02/visual.mp4"
+  },
+  {
+    "a": 4810,
+    "b": 5260,
+    "mode": "R18-authored",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/modules/batch-r18/M03/visual.mp4"
+  },
+  {
+    "a": 5260,
+    "b": 5685,
+    "mode": "R18-authored",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/modules/batch-r18/M04/visual.mp4"
+  },
+  {
+    "a": 5685,
+    "b": 6100,
+    "mode": "R18-authored",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/modules/batch-r18/M05/visual.mp4"
+  },
+  {
+    "a": 6100,
+    "b": 6515,
+    "mode": "R18-authored",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/modules/batch-r18/M06/visual.mp4"
+  },
+  {
+    "a": 6515,
+    "b": 6850,
+    "mode": "R18-authored",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/modules/batch-r18/M07/visual.mp4"
+  },
+  {
+    "a": 6850,
+    "b": 7168,
+    "mode": "R18-authored",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/modules/batch-r18/M08/visual.mp4"
+  },
+  {
+    "a": 7168,
+    "b": 7391,
+    "mode": "R15",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/full-review-r15/segments/019.mp4"
+  },
+  {
+    "a": 7391,
+    "b": 7458,
+    "mode": "R18-authored",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/modules/batch-r18/M09/visual.mp4"
+  },
+  {
+    "a": 7458,
+    "b": 7850,
+    "mode": "R18-authored",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/modules/batch-r18/M10/visual.mp4"
+  },
+  {
+    "a": 7850,
+    "b": 8177,
+    "mode": "R18-authored",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/modules/batch-r18/M11/visual.mp4"
+  },
+  {
+    "a": 8177,
+    "b": 8605,
+    "mode": "R18-authored",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/modules/batch-r18/M12/visual.mp4"
+  },
+  {
+    "a": 8605,
+    "b": 8819,
+    "mode": "R15",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/full-review-r15/segments/021.mp4"
+  },
+  {
+    "a": 8819,
+    "b": 9285,
+    "mode": "R18-authored",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/modules/batch-r18/M13/visual.mp4"
+  },
+  {
+    "a": 9285,
+    "b": 9542,
+    "mode": "R18-authored",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/modules/batch-r18/M14/visual.mp4"
+  },
+  {
+    "a": 9542,
+    "b": 9936,
+    "mode": "retained-host",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/modules/batch-r18/M15/visual.mp4"
+  },
+  {
+    "a": 9936,
+    "b": 10300,
+    "mode": "R18-authored",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/modules/batch-r18/M16/visual.mp4"
+  },
+  {
+    "a": 10300,
+    "b": 10660,
+    "mode": "R18-authored",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/modules/batch-r18/M17/visual.mp4"
+  },
+  {
+    "a": 10660,
+    "b": 11005,
+    "mode": "R18-authored",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/modules/batch-r18/M18/visual.mp4"
+  },
+  {
+    "a": 11005,
+    "b": 11472,
+    "mode": "R18-authored",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/modules/batch-r18/M19/visual.mp4"
+  },
+  {
+    "a": 11472,
+    "b": 11780,
+    "mode": "R18-authored",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/modules/batch-r18/M20/visual.mp4"
+  },
+  {
+    "a": 11780,
+    "b": 12055,
+    "mode": "R18-authored",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/modules/batch-r18/M21/visual.mp4"
+  },
+  {
+    "a": 12055,
+    "b": 12647,
+    "mode": "retained-host",
+    "file": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/modules/batch-r18/M22/visual.mp4"
+  }
+]

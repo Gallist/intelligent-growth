@@ -1,0 +1,10 @@
+{
+  "frames": 12647,
+  "decode": "pass",
+  "black_events": 0,
+  "freeze_events": 1,
+  "sha256": "07cb3b40d8062123405fcccd75989daf4acd529a16ac6c138a1f836dd8f26b80",
+  "audio_original_hash_match": true,
+  "patched_frames": 986,
+  "status": "candidate-only; inspect 1x playback, source accuracy and original comparison before scoring"
+}

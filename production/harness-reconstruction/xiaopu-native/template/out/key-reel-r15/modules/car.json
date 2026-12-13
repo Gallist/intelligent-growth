@@ -1,0 +1,14 @@
+{
+  "module": "car",
+  "mode": "seed-r14",
+  "frames": 114,
+  "start": 0,
+  "sha256": "2a1ccdf3ee0e92abf6364495be3cc821fe8264a21da3d148543f5fa531919bac",
+  "probe": {
+    "width": 960,
+    "height": 540,
+    "avg_frame_rate": "30/1",
+    "nb_frames": "114"
+  },
+  "decode": "pass"
+}

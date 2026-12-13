@@ -1,0 +1,14 @@
+{
+  "module": "loop",
+  "mode": "seed-r14",
+  "frames": 284,
+  "start": 114,
+  "sha256": "2d71b2174e87eed894863c347fd771e6089477dae3340f3441538a2462f70ed8",
+  "probe": {
+    "width": 960,
+    "height": 540,
+    "avg_frame_rate": "30/1",
+    "nb_frames": "284"
+  },
+  "decode": "pass"
+}

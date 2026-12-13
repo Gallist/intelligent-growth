@@ -1,0 +1,163 @@
+[
+  {
+    "a": 0,
+    "b": 123,
+    "path": "$HOME/Desktop/\u53ef\u89c6\u5316\u89c6\u9891/production/harness-reconstruction/xiaopu-native/template/out/harness-native/full-r02/seg-01-00000-00123.mp4",
+    "start": 0,
+    "kind": "native-r02"
+  },
+  {
+    "a": 123,
+    "b": 222,
+    "path": "$HOME/Desktop/\u53ef\u89c6\u5316\u89c6\u9891/production/harness-reconstruction/xiaopu-native/template/out/harness-native/full-r02/seg-02-00123-00222.mp4",
+    "start": 0,
+    "kind": "retained-host"
+  },
+  {
+    "a": 222,
+    "b": 385,
+    "path": "$HOME/Desktop/\u53ef\u89c6\u5316\u89c6\u9891/production/harness-reconstruction/xiaopu-native/template/out/harness-native/full-r02/seg-03-00222-00385.mp4",
+    "start": 0,
+    "kind": "native-r02"
+  },
+  {
+    "a": 385,
+    "b": 459,
+    "path": "$HOME/Desktop/\u53ef\u89c6\u5316\u89c6\u9891/production/harness-reconstruction/xiaopu-native/template/out/harness-native/full-r02/seg-04-00385-00459.mp4",
+    "start": 0,
+    "kind": "retained-host"
+  },
+  {
+    "a": 459,
+    "b": 510,
+    "path": "$HOME/Desktop/\u53ef\u89c6\u5316\u89c6\u9891/production/harness-reconstruction/xiaopu-native/template/out/harness-native/full-r02/seg-05-00459-00510.mp4",
+    "start": 0,
+    "kind": "native-r02"
+  },
+  {
+    "a": 510,
+    "b": 590,
+    "path": "$HOME/Desktop/\u53ef\u89c6\u5316\u89c6\u9891/production/harness-reconstruction/xiaopu-native/template/out/harness-native/full-r02/seg-06-00510-00590.mp4",
+    "start": 0,
+    "kind": "retained-host"
+  },
+  {
+    "a": 590,
+    "b": 593,
+    "path": "$HOME/Desktop/\u53ef\u89c6\u5316\u89c6\u9891/production/harness-reconstruction/xiaopu-native/template/out/harness-native/full-r02/seg-07-00590-00780.mp4",
+    "start": 0,
+    "kind": "native-r02"
+  },
+  {
+    "a": 593,
+    "b": 782,
+    "path": "$HOME/Desktop/\u53ef\u89c6\u5316\u89c6\u9891/production/harness-reconstruction/xiaopu-native/template/out/key-reel-r11/visual.mp4",
+    "start": 717,
+    "kind": "R11"
+  },
+  {
+    "a": 782,
+    "b": 918,
+    "path": "$HOME/Desktop/\u53ef\u89c6\u5316\u89c6\u9891/production/harness-reconstruction/xiaopu-native/template/out/harness-native/full-r02/seg-08-00780-00918.mp4",
+    "start": 2,
+    "kind": "retained-host"
+  },
+  {
+    "a": 918,
+    "b": 922,
+    "path": "$HOME/Desktop/\u53ef\u89c6\u5316\u89c6\u9891/production/harness-reconstruction/xiaopu-native/template/out/harness-native/full-r02/seg-09-00918-01317.mp4",
+    "start": 0,
+    "kind": "native-r02"
+  },
+  {
+    "a": 922,
+    "b": 1320,
+    "path": "$HOME/Desktop/\u53ef\u89c6\u5316\u89c6\u9891/production/harness-reconstruction/xiaopu-native/template/out/key-reel-r11/visual.mp4",
+    "start": 0,
+    "kind": "R11"
+  },
+  {
+    "a": 1320,
+    "b": 1466,
+    "path": "$HOME/Desktop/\u53ef\u89c6\u5316\u89c6\u9891/production/harness-reconstruction/xiaopu-native/template/out/key-reel-r11/visual.mp4",
+    "start": 571,
+    "kind": "R11"
+  },
+  {
+    "a": 1466,
+    "b": 2292,
+    "path": "$HOME/Desktop/\u53ef\u89c6\u5316\u89c6\u9891/production/harness-reconstruction/xiaopu-native/template/out/harness-native/full-r02/seg-10-01317-02292.mp4",
+    "start": 149,
+    "kind": "native-r02"
+  },
+  {
+    "a": 2292,
+    "b": 2989,
+    "path": "$HOME/Desktop/\u53ef\u89c6\u5316\u89c6\u9891/production/harness-reconstruction/xiaopu-native/template/out/harness-native/full-r02/seg-11-02292-02989.mp4",
+    "start": 0,
+    "kind": "native-r02"
+  },
+  {
+    "a": 2989,
+    "b": 3128,
+    "path": "$HOME/Desktop/\u53ef\u89c6\u5316\u89c6\u9891/production/harness-reconstruction/xiaopu-native/template/out/full-review-r11/chapter2-repair.mp4",
+    "start": 0,
+    "kind": "chapter2-repair"
+  },
+  {
+    "a": 3128,
+    "b": 3737,
+    "path": "$HOME/Desktop/\u53ef\u89c6\u5316\u89c6\u9891/production/harness-reconstruction/xiaopu-native/template/out/harness-native/full-r02/seg-12-02989-03973.mp4",
+    "start": 139,
+    "kind": "native-r02"
+  },
+  {
+    "a": 3737,
+    "b": 3910,
+    "path": "$HOME/Desktop/\u53ef\u89c6\u5316\u89c6\u9891/production/harness-reconstruction/xiaopu-native/template/out/key-reel-r11/visual.mp4",
+    "start": 398,
+    "kind": "R11"
+  },
+  {
+    "a": 3910,
+    "b": 3973,
+    "path": "$HOME/Desktop/\u53ef\u89c6\u5316\u89c6\u9891/production/harness-reconstruction/xiaopu-native/template/out/harness-native/full-r02/seg-12-02989-03973.mp4",
+    "start": 921,
+    "kind": "native-r02"
+  },
+  {
+    "a": 3973,
+    "b": 7168,
+    "path": "$HOME/Desktop/\u53ef\u89c6\u5316\u89c6\u9891/production/harness-reconstruction/workflow/08-rough/harness-full-animatic-r01.mp4",
+    "start": 3973,
+    "kind": "rough-r01"
+  },
+  {
+    "a": 7168,
+    "b": 7391,
+    "path": "$HOME/Desktop/\u53ef\u89c6\u5316\u89c6\u9891/production/harness-reconstruction/xiaopu-native/template/out/key-reel-r11/visual.mp4",
+    "start": 1120,
+    "kind": "R11"
+  },
+  {
+    "a": 7391,
+    "b": 8605,
+    "path": "$HOME/Desktop/\u53ef\u89c6\u5316\u89c6\u9891/production/harness-reconstruction/workflow/08-rough/harness-full-animatic-r01.mp4",
+    "start": 7391,
+    "kind": "rough-r01"
+  },
+  {
+    "a": 8605,
+    "b": 8819,
+    "path": "$HOME/Desktop/\u53ef\u89c6\u5316\u89c6\u9891/production/harness-reconstruction/xiaopu-native/template/out/key-reel-r11/visual.mp4",
+    "start": 906,
+    "kind": "R11"
+  },
+  {
+    "a": 8819,
+    "b": 12647,
+    "path": "$HOME/Desktop/\u53ef\u89c6\u5316\u89c6\u9891/production/harness-reconstruction/workflow/08-rough/harness-full-animatic-r01.mp4",
+    "start": 8819,
+    "kind": "rough-r01"
+  }
+]

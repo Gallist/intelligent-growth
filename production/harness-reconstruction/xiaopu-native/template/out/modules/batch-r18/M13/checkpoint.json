@@ -1,0 +1,15 @@
+{
+  "frames": 466,
+  "decode": "pass",
+  "black_events": 0,
+  "freeze_events": 0,
+  "sha256": "ebd295c07b04854571479aad155359cf909ef12013d920e76c298772aca6f87f",
+  "id": "M13",
+  "title": "任务规模：人类阶梯与三层环",
+  "a": 8819,
+  "b": 9285,
+  "seconds": 15.533333333333333,
+  "mode": "R18-authored",
+  "status": "rendered-needs-visual-review",
+  "source_sha256": "d82350fab3f3ef5895d21151c2c6293bcf381a18911b588a94248e1cdc959d00"
+}

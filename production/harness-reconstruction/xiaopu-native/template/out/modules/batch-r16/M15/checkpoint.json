@@ -1,0 +1,15 @@
+{
+  "frames": 394,
+  "decode": "pass",
+  "black_events": 0,
+  "freeze_events": 0,
+  "sha256": "50e0f28ddd92af21b15900d800760ef4b286d3963ad7c0428515476a0c6561f0",
+  "id": "M15",
+  "title": "访谈：保留原片人物镜头，核边界",
+  "a": 9542,
+  "b": 9936,
+  "seconds": 13.133333333333333,
+  "mode": "retained-host",
+  "status": "rendered-needs-visual-review",
+  "source_sha256": "50b02e07f4c48fb0ced832621480d5041273bd9278789f5b8d120ba6b5efd232"
+}

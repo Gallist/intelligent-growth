@@ -1,0 +1,15 @@
+{
+  "frames": 425,
+  "decode": "pass",
+  "black_events": 0,
+  "freeze_events": 1,
+  "sha256": "6bcf2018c1cc0b260a71d5e69a03906e72e5c29e868185ba98595bd719212a0f",
+  "id": "M04",
+  "title": "告知：Skill 与上下文",
+  "a": 5260,
+  "b": 5685,
+  "seconds": 14.166666666666666,
+  "mode": "R16-authored",
+  "status": "rendered-needs-visual-review",
+  "source_sha256": "50b02e07f4c48fb0ced832621480d5041273bd9278789f5b8d120ba6b5efd232"
+}

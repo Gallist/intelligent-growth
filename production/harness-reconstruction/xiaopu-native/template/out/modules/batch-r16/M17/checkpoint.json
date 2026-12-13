@@ -1,0 +1,15 @@
+{
+  "frames": 360,
+  "decode": "pass",
+  "black_events": 0,
+  "freeze_events": 1,
+  "sha256": "201dec951e6dc45e1882add777851102c3bb1b24822d4bd474e0f3f3d505ca18",
+  "id": "M17",
+  "title": "极简：模型、规则与边界",
+  "a": 10300,
+  "b": 10660,
+  "seconds": 12.0,
+  "mode": "R16-authored",
+  "status": "rendered-needs-visual-review",
+  "source_sha256": "50b02e07f4c48fb0ced832621480d5041273bd9278789f5b8d120ba6b5efd232"
+}

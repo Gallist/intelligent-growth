@@ -1,0 +1,15 @@
+{
+  "frames": 327,
+  "decode": "pass",
+  "black_events": 0,
+  "freeze_events": 1,
+  "sha256": "242ffa60af2b10614c7fff08e036c5a3d37510dfcf5016ed73ea75a3a85e0246",
+  "id": "M11",
+  "title": "人的工作：环境、规则、检查",
+  "a": 7850,
+  "b": 8177,
+  "seconds": 10.9,
+  "mode": "R17-authored",
+  "status": "rendered-needs-visual-review",
+  "source_sha256": "a75e2bd3bddabfa451e077b95154707a4f6f368801862c0e27c6bb83529d2969"
+}

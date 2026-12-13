@@ -1,0 +1,13 @@
+{
+  "frames": 204,
+  "decode": "pass",
+  "black_events": 0,
+  "freeze_events": 0,
+  "sha256": "dbb1948059cc01c9b409eec815de46bdf10c9329cdbbf488d1a76a12656035f7",
+  "a": 2673,
+  "b": 2877,
+  "kind": "P04-compare-harness",
+  "source_sha256": "a2e33714a2edec65f689da5bd69fee905c22fa5178505cb83b73dccb09a047d2",
+  "base_sha256": "cc4c241925274b1ed02ccc3f05d131c24f5a9d2b651d45f41d9e917085c3dd52",
+  "status": "rendered-needs-visual-review"
+}

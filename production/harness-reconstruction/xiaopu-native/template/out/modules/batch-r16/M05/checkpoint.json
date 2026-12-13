@@ -1,0 +1,15 @@
+{
+  "frames": 415,
+  "decode": "pass",
+  "black_events": 0,
+  "freeze_events": 2,
+  "sha256": "cb9ddaccd6f3877385ccef9abb66838c6f1a5fc1e6dde68c82547030d434b7b8",
+  "id": "M05",
+  "title": "验证：测试与尝试次数",
+  "a": 5685,
+  "b": 6100,
+  "seconds": 13.833333333333334,
+  "mode": "R16-authored",
+  "status": "rendered-needs-visual-review",
+  "source_sha256": "50b02e07f4c48fb0ced832621480d5041273bd9278789f5b8d120ba6b5efd232"
+}

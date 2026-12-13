@@ -1,0 +1,13 @@
+{
+  "frames": 234,
+  "decode": "pass",
+  "black_events": 0,
+  "freeze_events": 1,
+  "sha256": "94fcad2a5f6ad1cc7d1989e6d2ea4c91e5fd6a1a8da8ebb0b692f7340509ca63",
+  "a": 2439,
+  "b": 2673,
+  "kind": "P03-select-model",
+  "source_sha256": "a2e33714a2edec65f689da5bd69fee905c22fa5178505cb83b73dccb09a047d2",
+  "base_sha256": "cc4c241925274b1ed02ccc3f05d131c24f5a9d2b651d45f41d9e917085c3dd52",
+  "status": "rendered-needs-visual-review"
+}

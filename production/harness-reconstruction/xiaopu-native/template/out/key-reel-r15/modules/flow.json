@@ -1,0 +1,14 @@
+{
+  "module": "flow",
+  "mode": "seed-r14",
+  "frames": 223,
+  "start": 1120,
+  "sha256": "85496931940973cd5147c363ad344567458212326113c01e02228ea869b2f188",
+  "probe": {
+    "width": 960,
+    "height": 540,
+    "avg_frame_rate": "30/1",
+    "nb_frames": "223"
+  },
+  "decode": "pass"
+}

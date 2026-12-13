@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><title>R03 playback QA</title><style>body{margin:0;background:#111;color:white;font:16px system-ui}video{width:min(100vw,960px);display:block;margin:0 auto}p{text-align:center}</style><video id="v" controls preload="auto" muted playsinline src="harness-key-reel-r03.mp4"></video><p>Local playback QA · muted for the user's working environment</p><script>
+const v=document.getElementById('v');const events=[];const frameGaps=[];let last=null;let total=0;let ended=false;
+for(const event of ['waiting','stalled','seeking','seeked','playing','pause','error','ended']) v.addEventListener(event,()=>events.push({event,time:v.currentTime,clock:performance.now()}));
+function count(now,meta){total++;if(last!==null)frameGaps.push(meta.mediaTime-last);last=meta.mediaTime;if(!v.ended)v.requestVideoFrameCallback(count);}
+window.run=async()=>{v.currentTime=0;v.muted=true;await v.play();v.requestVideoFrameCallback(count);return {started:true,visible:document.visibilityState};};
+window.result=()=>{let q=v.getVideoPlaybackQuality();return {duration:v.duration,currentTime:v.currentTime,ended:v.ended,paused:v.paused,visible:document.visibilityState,totalVideoFrames:q.totalVideoFrames,droppedVideoFrames:q.droppedVideoFrames,frameCallbacks:total,gapsOver70ms:frameGaps.filter(x=>x>.07).length,maxMediaTimeGap:Math.max(0,...frameGaps),events};};
+</script>

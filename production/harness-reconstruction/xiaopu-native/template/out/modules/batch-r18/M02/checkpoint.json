@@ -1,0 +1,15 @@
+{
+  "frames": 448,
+  "decode": "pass",
+  "black_events": 0,
+  "freeze_events": 0,
+  "sha256": "a442b582b673ef51600d2c8b7701247bbe72859492cbe448993f04b59ea565a6",
+  "id": "M02",
+  "title": "约束：提示词、代码、温度与锁",
+  "a": 4362,
+  "b": 4810,
+  "seconds": 14.933333333333334,
+  "mode": "R18-authored",
+  "status": "rendered-needs-visual-review",
+  "source_sha256": "d82350fab3f3ef5895d21151c2c6293bcf381a18911b588a94248e1cdc959d00"
+}

@@ -1,0 +1,180 @@
+{
+  "metric": "Mean absolute luminance difference between consecutive 160x90 decoded grayscale frames. Low change threshold <0.35/255; not a perceptual fluidity or dropped-frame score. Scene cuts inflate differences. Intended holds must be judged by semantic context.",
+  "clips": [
+    {
+      "module": "car",
+      "source_start": 30.733333333333334,
+      "source_end": 34.53333333333333,
+      "output_start": 0.0,
+      "output_end": 3.8,
+      "ref": {
+        "decoded_frames": 114,
+        "median_frame_diff": 0.356,
+        "low_change_ratio": 0.46,
+        "longest_low_change_seconds": 0.4
+      },
+      "r11": {
+        "decoded_frames": 114,
+        "median_frame_diff": 0.98,
+        "low_change_ratio": 0.434,
+        "longest_low_change_seconds": 1.1
+      },
+      "r15": {
+        "decoded_frames": 114,
+        "median_frame_diff": 1.309,
+        "low_change_ratio": 0.434,
+        "longest_low_change_seconds": 0.8
+      }
+    },
+    {
+      "module": "loop",
+      "source_start": 34.53333333333333,
+      "source_end": 44.0,
+      "output_start": 3.8,
+      "output_end": 13.266666666666667,
+      "ref": {
+        "decoded_frames": 284,
+        "median_frame_diff": 0.385,
+        "low_change_ratio": 0.477,
+        "longest_low_change_seconds": 1.4
+      },
+      "r11": {
+        "decoded_frames": 284,
+        "median_frame_diff": 0.016,
+        "low_change_ratio": 0.739,
+        "longest_low_change_seconds": 1.9
+      },
+      "r15": {
+        "decoded_frames": 284,
+        "median_frame_diff": 0.074,
+        "low_change_ratio": 0.668,
+        "longest_low_change_seconds": 2.0
+      }
+    },
+    {
+      "module": "outer",
+      "source_start": 124.56666666666666,
+      "source_end": 130.33333333333334,
+      "output_start": 13.266666666666667,
+      "output_end": 19.033333333333335,
+      "ref": {
+        "decoded_frames": 173,
+        "median_frame_diff": 0.092,
+        "low_change_ratio": 0.593,
+        "longest_low_change_seconds": 0.833
+      },
+      "r11": {
+        "decoded_frames": 173,
+        "median_frame_diff": 0.182,
+        "low_change_ratio": 0.709,
+        "longest_low_change_seconds": 1.367
+      },
+      "r15": {
+        "decoded_frames": 173,
+        "median_frame_diff": 0.144,
+        "low_change_ratio": 0.721,
+        "longest_low_change_seconds": 1.333
+      }
+    },
+    {
+      "module": "evidence",
+      "source_start": 44.0,
+      "source_end": 48.86666666666667,
+      "output_start": 19.033333333333335,
+      "output_end": 23.9,
+      "ref": {
+        "decoded_frames": 146,
+        "median_frame_diff": 0.095,
+        "low_change_ratio": 0.559,
+        "longest_low_change_seconds": 0.7
+      },
+      "r11": {
+        "decoded_frames": 146,
+        "median_frame_diff": 0.687,
+        "low_change_ratio": 0.29,
+        "longest_low_change_seconds": 0.633
+      },
+      "r15": {
+        "decoded_frames": 146,
+        "median_frame_diff": 0.671,
+        "low_change_ratio": 0.269,
+        "longest_low_change_seconds": 0.367
+      }
+    },
+    {
+      "module": "type",
+      "source_start": 19.766666666666666,
+      "source_end": 26.066666666666666,
+      "output_start": 23.9,
+      "output_end": 30.2,
+      "ref": {
+        "decoded_frames": 189,
+        "median_frame_diff": 0.129,
+        "low_change_ratio": 0.904,
+        "longest_low_change_seconds": 1.667
+      },
+      "r11": {
+        "decoded_frames": 189,
+        "median_frame_diff": 0.195,
+        "low_change_ratio": 0.702,
+        "longest_low_change_seconds": 1.0
+      },
+      "r15": {
+        "decoded_frames": 189,
+        "median_frame_diff": 0.203,
+        "low_change_ratio": 0.691,
+        "longest_low_change_seconds": 1.033
+      }
+    },
+    {
+      "module": "data",
+      "source_start": 286.8333333333333,
+      "source_end": 293.96666666666664,
+      "output_start": 30.2,
+      "output_end": 37.333333333333336,
+      "ref": {
+        "decoded_frames": 214,
+        "median_frame_diff": 0.065,
+        "low_change_ratio": 0.765,
+        "longest_low_change_seconds": 1.267
+      },
+      "r11": {
+        "decoded_frames": 214,
+        "median_frame_diff": 0.041,
+        "low_change_ratio": 0.751,
+        "longest_low_change_seconds": 1.3
+      },
+      "r15": {
+        "decoded_frames": 214,
+        "median_frame_diff": 0.194,
+        "low_change_ratio": 0.685,
+        "longest_low_change_seconds": 0.933
+      }
+    },
+    {
+      "module": "flow",
+      "source_start": 238.93333333333334,
+      "source_end": 246.36666666666667,
+      "output_start": 37.333333333333336,
+      "output_end": 44.766666666666666,
+      "ref": {
+        "decoded_frames": 223,
+        "median_frame_diff": 0.155,
+        "low_change_ratio": 0.586,
+        "longest_low_change_seconds": 1.167
+      },
+      "r11": {
+        "decoded_frames": 223,
+        "median_frame_diff": 0.132,
+        "low_change_ratio": 0.689,
+        "longest_low_change_seconds": 1.533
+      },
+      "r15": {
+        "decoded_frames": 223,
+        "median_frame_diff": 0.072,
+        "low_change_ratio": 0.712,
+        "longest_low_change_seconds": 1.533
+      }
+    }
+  ]
+}

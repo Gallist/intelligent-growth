@@ -1,0 +1,15 @@
+{
+  "frames": 450,
+  "decode": "pass",
+  "black_events": 0,
+  "freeze_events": 0,
+  "sha256": "09c84fccd3b3be6d684bdd993b512eea85368d6e170da027e21ca159fea74f96",
+  "id": "M03",
+  "title": "告知：项目地图与规则",
+  "a": 4810,
+  "b": 5260,
+  "seconds": 15.0,
+  "mode": "R18-authored",
+  "status": "rendered-needs-visual-review",
+  "source_sha256": "d82350fab3f3ef5895d21151c2c6293bcf381a18911b588a94248e1cdc959d00"
+}

@@ -1,0 +1,15 @@
+{
+  "frames": 415,
+  "decode": "pass",
+  "black_events": 0,
+  "freeze_events": 1,
+  "sha256": "17e3e2364ef25985f7805022c18e3130f0a47b2484bd1d4913a47f7246821475",
+  "id": "M06",
+  "title": "验证：自批试卷与案例",
+  "a": 6100,
+  "b": 6515,
+  "seconds": 13.833333333333334,
+  "mode": "R17-authored",
+  "status": "rendered-needs-visual-review",
+  "source_sha256": "a75e2bd3bddabfa451e077b95154707a4f6f368801862c0e27c6bb83529d2969"
+}

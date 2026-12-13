@@ -1,0 +1,14 @@
+{
+  "module": "outer",
+  "mode": "seed-r14",
+  "frames": 173,
+  "start": 398,
+  "sha256": "bc3d8c71da38af227e1d4b9fdbcd315a29df9fc5d4b2373f121a057719dbbae2",
+  "probe": {
+    "width": 960,
+    "height": 540,
+    "avg_frame_rate": "30/1",
+    "nb_frames": "173"
+  },
+  "decode": "pass"
+}

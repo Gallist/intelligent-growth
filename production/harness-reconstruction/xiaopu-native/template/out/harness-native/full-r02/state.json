@@ -1,0 +1,16 @@
+{
+  "phase": "RENDERING",
+  "updated": "2026-12-11 17:05:39",
+  "total_jobs": 25,
+  "total_frames": 12647,
+  "job": {
+    "i": 12,
+    "a": 2989,
+    "b": 3973,
+    "frames": 984,
+    "kind": "native",
+    "file": "seg-12-02989-03973.mp4"
+  },
+  "completed": 11,
+  "completed_frames": 2989
+}

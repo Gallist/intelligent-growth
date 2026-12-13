@@ -1,0 +1,15 @@
+{
+  "frames": 392,
+  "decode": "pass",
+  "black_events": 0,
+  "freeze_events": 0,
+  "sha256": "a5443ac6e0cdd12576969c3d1d69c5d6d3cbbf8a15feb5ec4a156b51a2eb7566",
+  "id": "M10",
+  "title": "人的工作：文章及实验",
+  "a": 7458,
+  "b": 7850,
+  "seconds": 13.066666666666666,
+  "mode": "R17-authored",
+  "status": "rendered-needs-visual-review",
+  "source_sha256": "a75e2bd3bddabfa451e077b95154707a4f6f368801862c0e27c6bb83529d2969"
+}

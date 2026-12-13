@@ -1,0 +1,17 @@
+{
+  "frames": 12647,
+  "decode": "pass",
+  "black_events": 0,
+  "freeze_events": 29,
+  "sha256": "3b4e23893c6d9be049f9dcea3beb33bd67e653526ebc965ceb873587bbb547e7",
+  "audio_original_hash_match": true,
+  "status": "full-length candidate, no rough-r01; visual and audio review still required",
+  "coverage_frames": {
+    "native-r02": 2539,
+    "retained-host": 1375,
+    "R15": 1343,
+    "chapter2-repair": 139,
+    "M01-existing": 389,
+    "R16-authored": 6862
+  }
+}

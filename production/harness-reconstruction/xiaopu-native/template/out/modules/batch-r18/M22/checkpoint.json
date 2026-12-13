@@ -1,0 +1,15 @@
+{
+  "frames": 592,
+  "decode": "pass",
+  "black_events": 0,
+  "freeze_events": 0,
+  "sha256": "61728cdca8c9a7b86f504e0a8797aec3b0ed0c1f134ffccc30e6fab2370dfddd",
+  "id": "M22",
+  "title": "作者总结：核对真人保留边界",
+  "a": 12055,
+  "b": 12647,
+  "seconds": 19.733333333333334,
+  "mode": "retained-host",
+  "status": "rendered-needs-visual-review",
+  "source_sha256": "d82350fab3f3ef5895d21151c2c6293bcf381a18911b588a94248e1cdc959d00"
+}

@@ -1,0 +1,15 @@
+{
+  "frames": 345,
+  "decode": "pass",
+  "black_events": 0,
+  "freeze_events": 1,
+  "sha256": "671b4280c2326745a99fc97ec191be19f4342b020a5dcff53d8997e5cd70bcb4",
+  "id": "M18",
+  "title": "资产复用与应用",
+  "a": 10660,
+  "b": 11005,
+  "seconds": 11.5,
+  "mode": "R17-authored",
+  "status": "rendered-needs-visual-review",
+  "source_sha256": "a75e2bd3bddabfa451e077b95154707a4f6f368801862c0e27c6bb83529d2969"
+}

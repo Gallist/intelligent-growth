@@ -1,0 +1,30 @@
+{
+  "id": "M01",
+  "a": 3973,
+  "b": 4362,
+  "status": "rendered-needs-polish",
+  "parts": {
+    "M01Default": {
+      "frames": 125,
+      "status": "decoded",
+      "sha256": "4040d4eccc98ab50716b46d8c884102af5ecf78b61eb19eb5a568390fb8d8933"
+    },
+    "M01Sandbox": {
+      "frames": 144,
+      "status": "decoded",
+      "sha256": "9559a85179d2b107fa4971651f090ccd755c05693ae4a09e6ee89d634316b8a8"
+    },
+    "M01Permission": {
+      "frames": 120,
+      "status": "decoded",
+      "sha256": "9d623d4019db5b1c7823a451f29bb62e648a5c65d17aa3568e92b3b5d936c0df"
+    }
+  },
+  "frames": 389,
+  "seconds": 12.966666666666667,
+  "black_events": 0,
+  "freeze_events": 0,
+  "review": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/modules/M01-constraints/M01-review.mp4",
+  "source_sha256": "aea956ca093b731cd3df132f3b21ea6812c628e9f3569bf5cd409df00c68935a",
+  "diagnostic_score": 65
+}

@@ -1,0 +1,14 @@
+{
+  "module": "data",
+  "mode": "native-r15",
+  "frames": 214,
+  "start": 906,
+  "sha256": "6cd812369305d2f02605858352e1427be4f283479942927aaf95bee521718c58",
+  "probe": {
+    "width": 960,
+    "height": 540,
+    "avg_frame_rate": "30/1",
+    "nb_frames": "214"
+  },
+  "decode": "pass"
+}

@@ -1,0 +1,24 @@
+{
+  "duration": 421.628005,
+  "frames": 12647,
+  "width": 960,
+  "height": 540,
+  "fps": 30,
+  "coverage_frames": {
+    "native-r02": 2678,
+    "retained-host": 389,
+    "R10": 1343,
+    "rough-r01": 8237
+  },
+  "coverage_seconds": {
+    "native-r02": 89.267,
+    "retained-host": 12.967,
+    "R10": 44.767,
+    "rough-r01": 274.567
+  },
+  "audio_original_hash_match": true,
+  "decode": "pass",
+  "black_events": 2,
+  "freeze_events": 43,
+  "status": "hybrid review assembly, NOT final 100-point film; older rough baseline upscaled with repeated frames"
+}

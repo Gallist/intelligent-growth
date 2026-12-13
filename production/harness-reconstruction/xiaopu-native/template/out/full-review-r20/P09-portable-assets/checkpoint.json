@@ -1,0 +1,13 @@
+{
+  "frames": 187,
+  "decode": "pass",
+  "black_events": 0,
+  "freeze_events": 0,
+  "sha256": "3b6dd2520bb7c548860103615e0e49f27b3aa1e49955b46f6cf41bc73a0e2356",
+  "a": 10660,
+  "b": 10847,
+  "kind": "P09-portable-assets",
+  "source_sha256": "186ed965c44cb15d5e9c48bf99bf46aeb0f6404a0d2393d4b231d70ac269c67a",
+  "base_sha256": "2c706aa1705ed57bb03dfcf0b4749b9b344b615673f9489488708d14a2045ddd",
+  "status": "rendered-needs-visual-review"
+}

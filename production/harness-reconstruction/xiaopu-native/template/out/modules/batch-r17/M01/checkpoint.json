@@ -1,0 +1,15 @@
+{
+  "frames": 389,
+  "decode": "pass",
+  "black_events": 0,
+  "freeze_events": 1,
+  "sha256": "4e0f876d6e5fae3dd0dea76b9fb9317f521dd023a3d705aeaed0a50ff5a3b912",
+  "id": "M01",
+  "title": "约束：沙箱与权限",
+  "a": 3973,
+  "b": 4362,
+  "seconds": 12.966666666666667,
+  "mode": "R17-authored",
+  "status": "rendered-needs-visual-review",
+  "source_sha256": "a75e2bd3bddabfa451e077b95154707a4f6f368801862c0e27c6bb83529d2969"
+}

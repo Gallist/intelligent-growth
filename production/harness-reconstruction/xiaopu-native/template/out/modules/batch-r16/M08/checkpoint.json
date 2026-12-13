@@ -1,0 +1,15 @@
+{
+  "frames": 318,
+  "decode": "pass",
+  "black_events": 0,
+  "freeze_events": 0,
+  "sha256": "22af33cb2f8e0976269f91c9cd8d435935f1d29eb239abc42443eb0ada8bb747",
+  "id": "M08",
+  "title": "纠正：治理环回收",
+  "a": 6850,
+  "b": 7168,
+  "seconds": 10.6,
+  "mode": "R16-authored",
+  "status": "rendered-needs-visual-review",
+  "source_sha256": "50b02e07f4c48fb0ced832621480d5041273bd9278789f5b8d120ba6b5efd232"
+}

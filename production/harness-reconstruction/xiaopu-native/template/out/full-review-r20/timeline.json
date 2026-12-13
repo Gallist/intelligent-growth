@@ -1,0 +1,72 @@
+[
+  {
+    "a": 0,
+    "b": 1466,
+    "path": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/full-review-r19/harness-full-review-r19.mp4",
+    "start": 0,
+    "kind": "R19-retained"
+  },
+  {
+    "a": 1466,
+    "b": 1759,
+    "path": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/full-review-r20/P01-harness-metaphor/visual.mp4",
+    "start": 0,
+    "kind": "P01-harness-metaphor"
+  },
+  {
+    "a": 1759,
+    "b": 2292,
+    "path": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/full-review-r19/harness-full-review-r19.mp4",
+    "start": 1759,
+    "kind": "R19-retained"
+  },
+  {
+    "a": 2292,
+    "b": 2439,
+    "path": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/full-review-r20/P02-model-adaptation/visual.mp4",
+    "start": 0,
+    "kind": "P02-model-adaptation"
+  },
+  {
+    "a": 2439,
+    "b": 2673,
+    "path": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/full-review-r20/P03-select-model/visual.mp4",
+    "start": 0,
+    "kind": "P03-select-model"
+  },
+  {
+    "a": 2673,
+    "b": 3973,
+    "path": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/full-review-r19/harness-full-review-r19.mp4",
+    "start": 2673,
+    "kind": "R19-retained"
+  },
+  {
+    "a": 3973,
+    "b": 4098,
+    "path": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/full-review-r20/P07-default-policy/visual.mp4",
+    "start": 0,
+    "kind": "P07-default-policy"
+  },
+  {
+    "a": 4098,
+    "b": 10660,
+    "path": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/full-review-r19/harness-full-review-r19.mp4",
+    "start": 4098,
+    "kind": "R19-retained"
+  },
+  {
+    "a": 10660,
+    "b": 10847,
+    "path": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/full-review-r20/P09-portable-assets/visual.mp4",
+    "start": 0,
+    "kind": "P09-portable-assets"
+  },
+  {
+    "a": 10847,
+    "b": 12647,
+    "path": "$HOME/visual-video/production/harness-reconstruction/xiaopu-native/template/out/full-review-r19/harness-full-review-r19.mp4",
+    "start": 10847,
+    "kind": "R19-retained"
+  }
+]
