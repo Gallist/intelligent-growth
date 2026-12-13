@@ -1,0 +1,9 @@
+{
+  "fps": 30,
+  "events": [
+    {"t": 0.00, "name": "flight_delay_impact", "type": "thud", "gain": 0.16, "seed": 17},
+    {"t": 1.88, "name": "hotel_change", "type": "tap", "gain": 0.12, "freq": 1450, "pan": -0.25},
+    {"t": 4.48, "name": "pickup_replan", "type": "whoosh", "gain": 0.10, "f_lo": 260, "f_hi": 2200, "seed": 23},
+    {"t": 10.05, "name": "handoff_question", "type": "chime", "gain": 0.10, "freq": 660, "pan": 0.15}
+  ]
+}

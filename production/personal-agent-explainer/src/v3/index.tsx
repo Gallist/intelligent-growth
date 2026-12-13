@@ -1,0 +1,40 @@
+import React from "react";
+import {AbsoluteFill, Composition, Img, staticFile, useCurrentFrame, interpolate, registerRoot} from "remotion";
+import {G,ease3o} from "./kit/motion";
+import {TitleFX} from "./kit/titlefx";
+const W=1920,H=1080, F='"PingFang SC","Hiragino Sans GB",sans-serif', Y="#E9B94D", INK="#172B30", PAPER="#F1EDE1";
+const p=(f:number,t:number,d=20)=>ease3o((f-t)/d);
+const linear=(f:number,t:number,d:number)=>Math.max(0,Math.min(1,(f-t)/d));
+const label=(txt:string,x:number,y:number,size=30,color=INK,weight=700)=><div style={{position:"absolute",left:x,top:y,fontFamily:F,fontSize:size,color,fontWeight:weight,whiteSpace:"nowrap"}}>{txt}</div>;
+const Paper:React.FC=()=> <AbsoluteFill style={{backgroundColor:PAPER,backgroundImage:"linear-gradient(90deg,#1733380b 1px,transparent 1px),linear-gradient(#1733380b 1px,transparent 1px),radial-gradient(ellipse at 20% 0%,#fff9e8,transparent 75%)",backgroundSize:"48px 48px,48px 48px,100% 100%",boxShadow:"inset 0 0 190px #64593835"}}/>;
+const Photo:React.FC<{file:string; opacity?:number}>=({file,opacity=1})=><AbsoluteFill style={{opacity}}><Img src={staticFile("assets/v2/"+file)} style={{width:"100%",height:"100%",objectFit:"cover",filter:"brightness(.44) saturate(.65)"}}/><AbsoluteFill style={{background:"linear-gradient(90deg,#0b171de6 0%,#0b171d44 72%,#0b171d77 100%)",boxShadow:"inset 0 0 180px #081018bb"}}/></AbsoluteFill>;
+const caption=(f:number)=> f<56?"航班晚点两小时。":f<95?"酒店要改，":f<137?"会议要顺延，":f<193?"接机也得重新安排。":f<244?"光是通知这些人，":f<302?"就够你忙一圈。":f<356?"你敢把这一串事，":f<411?"都交给人工智能吗？":"";
+const Caption:React.FC<{f:number;light:boolean}>=({f,light})=><div style={{position:"absolute",bottom:48,left:0,right:0,textAlign:"center",fontFamily:F,fontSize:46,fontWeight:600,letterSpacing:1,color:light?INK:"#fff8e7",textShadow:light?"0 1px 3px #fff":"0 2px 10px #000",zIndex:99}}>{caption(f)}</div>;
+const Icon:React.FC<{kind:number;x:number;y:number;s?:number;color?:string}>=({kind,x,y,s=84,color=INK})=><svg width={s} height={s} viewBox="0 0 100 100" style={{position:"absolute",left:x,top:y}} fill="none" stroke={color} strokeWidth="5" strokeLinejoin="round" strokeLinecap="round">{kind===0?<><path d="M12 78V32H88V78M12 66H88M25 54V42H45V54M54 54V42H75V54"/><path d="M12 78V88M88 78V88"/></>:kind===1?<><rect x="13" y="20" width="74" height="70" rx="4"/><path d="M13 40H87M30 11V29M70 11V29M30 55H47M57 55H74M30 72H47"/></>:<><path d="M13 66V45L26 25H74L87 45V66ZM13 45H87M28 66V79M72 66V79"/><circle cx="28" cy="56" r="4"/><circle cx="72" cy="56" r="4"/></>}</svg>;
+const Delay:React.FC<{f:number}>=({f})=><AbsoluteFill><Photo file="airport-departure-board.jpg"/><div style={{position:"absolute",top:100,left:140,fontSize:30,color:"#f2ebdb",fontFamily:F,fontWeight:600,letterSpacing:5}}>一次出行 · 假设情境</div>
+<G f={f} t={0} enter="info" drift={false}><TitleFX text="航班延误" x={135} y={218} size={134} preset="white" font={F} sx={.92} glow={.1} tex="none"/></G>
+<G f={f} t={18} enter="slam" origin="30% 50%" drift={false}><TitleFX text="+ 2h" x={120} y={370} size={330} preset="gold" font="Georgia" sx={.98} glow={.38} tex="none"/></G>
+<div style={{position:"absolute",left:1120,top:200,width:650,height:580,border:"2px solid #f2eddf55",transform:"rotate(-9deg)",background:"#fff1",boxShadow:"0 40px 90px #0008",opacity:p(f,5,20)}}><svg width="650" height="580" viewBox="0 0 650 580"><circle cx="325" cy="290" r="210" fill="#0d191caa" stroke="#eadfca" strokeWidth="4"/>{Array.from({length:12},(_,i)=>{let a=i*Math.PI/6;return <line key={i} x1={325+185*Math.sin(a)} y1={290-185*Math.cos(a)} x2={325+201*Math.sin(a)} y2={290-201*Math.cos(a)} stroke="#eadfca" strokeWidth="4"/>})}<path d="M325 290V130" stroke="#f5ead6" strokeWidth="12" strokeLinecap="round"/><line x1="325" y1="290" x2={325+130*Math.sin(p(f,16,20)*Math.PI/3)} y2={290-130*Math.cos(p(f,16,20)*Math.PI/3)} stroke={Y} strokeWidth="13" strokeLinecap="round"/><circle cx="325" cy="290" r="12" fill={Y}/></svg></div>
+</AbsoluteFill>;
+const Schedule:React.FC<{f:number}>=({f})=>{
+const shifts=[56,95,137], names=["酒店入住","客户会议","机场接送"], xs=[550,750,465], newx=[940,1140,855]; 
+return <AbsoluteFill><Paper/>{label("一张行程表，开始错位",125,105,72)}{label("原计划",470,270,32,"#577074")}{label("延误后的安排（示意）",1020,270,32,"#577074")}
+<svg width={W} height={H} style={{position:"absolute",inset:0}}>
+{[470,670,870,1070,1270,1470,1670].map((x,i)=><g key={x}><line x1={x} x2={x} y1="330" y2="835" stroke="#26474a25" strokeDasharray="6 8"/><text x={x} y="325" textAnchor="middle" fontSize="27" fontFamily="Georgia" fill="#586c6d">{10+i}:00</text></g>)}
+{[0,1,2].map(i=><g key={i}><line x1="450" x2="1775" y1={425+i*170} y2={425+i*170} stroke="#17333824" strokeWidth="2"/><rect x={xs[i]} y={388+i*170} width="210" height="74" rx="6" fill="#597a7a22" stroke="#597a7a" strokeDasharray="8 5" opacity={p(f,shifts[i])*.65}/><line x1={xs[i]+105} y1={425+i*170} x2={xs[i]+105+(newx[i]-xs[i])*p(f,shifts[i],22)} y2={425+i*170} stroke="#B17D22" strokeWidth="4" strokeDasharray="10 7"/><rect x={xs[i]+(newx[i]-xs[i])*p(f,shifts[i],22)} y={388+i*170} width="210" height="74" rx="6" fill={f>=shifts[i]?Y:"#2E5053"} opacity={f>=shifts[i]?1:.78}/></g>)}
+</svg>
+{names.map((name,i)=><React.Fragment key={name}><Icon kind={i} x={130} y={380+i*170} s={82}/>{label(name,236,398+i*170,42)}{f>=shifts[i]&&label("待协调",newx[i]+226,400+i*170,33,"#93661d")}</React.Fragment>)}
+</AbsoluteFill>};
+const Cascade:React.FC<{f:number}>=({f})=>{
+const points=[{x:1370,y:310,name:"酒店"},{x:1430,y:545,name:"会议"},{x:1370,y:780,name:"接机"}]; const times=[193,210,227];
+return <AbsoluteFill><Paper/>{label("变动不是孤立的",125,90,72)}<svg width={W} height={H} style={{position:"absolute",inset:0}}><circle cx="590" cy="545" r="173" fill="#183a3e"/><circle cx="590" cy="545" r="198" fill="none" stroke="#254e4f55" strokeDasharray="12 14" strokeWidth="2"/>{points.map((n,i)=>{const v=p(f,times[i],24);return <g key={i}><path d={`M765 545 C980 545 1000 ${n.y} ${n.x-100} ${n.y}`} fill="none" stroke="#B88A32" strokeWidth="6" pathLength="1" strokeDasharray={`${v} 1`}/><circle cx={n.x} cy={n.y} r="89" fill="#F8F4E8" stroke="#1b484b" strokeWidth="3" opacity={v}/></g>})}</svg>{label("航班",495,465,76,"#f5efdf")}{label("+2h",511,554,88,Y,900)}{points.map((n,i)=><div key={i} style={{position:"absolute",inset:0,opacity:p(f,times[i],18)}}><Icon kind={i} x={n.x-40} y={n.y-40} s={80}/>{label(n.name,n.x+112,n.y-28,50)}</div>)}<G f={f} t={252} enter="wipe" drift={false}><TitleFX text="连锁协调" x={130} y={775} size={111} preset="ink" sx={.83} font={F} tex="none"/></G></AbsoluteFill>};
+const Question:React.FC<{f:number}>=({f})=><AbsoluteFill><Photo file="airport-travelers-luggage.jpg"/><div style={{position:"absolute",left:150,top:100,fontSize:34,color:"#faf2da",fontFamily:F,letterSpacing:5}}>PERSONAL AGENT</div>
+<G f={f} t={304} enter="wipe" drift={false}><TitleFX text="从一个任务" x={145} y={180} size={112} preset="white" font={F} sx={.9} tex="none" glow={0}/></G>
+<G f={f} t={356} enter="slam" origin="45% 50%" drift={false}><TitleFX text="到整件事" x={140} y={330} size={220} preset="gold" font={F} sx={.81} tex="none" glow={.28}/></G>
+<div style={{position:"absolute",left:153,top:650,width:1400,height:4,background:Y,transformOrigin:"left",transform:`scaleX(${p(f,360,30)})`}}/>
+<G f={f} t={375} enter="info" drift={false}><div style={{position:"absolute",left:150,top:720,fontSize:77,color:"#f6efdf",fontFamily:F,fontWeight:700}}>谁来负责结果？</div></G>
+</AbsoluteFill>;
+const Main:React.FC=()=>{const f=useCurrentFrame();let scene=f<56?0:f<193?1:f<304?2:3;return <AbsoluteFill style={{background:scene===1||scene===2?PAPER:"#101e23",overflow:"hidden"}}>{scene===0?<Delay f={f}/>:scene===1?<Schedule f={f}/>:scene===2?<Cascade f={f}/>:<Question f={f}/>}
+{[56,193,304].map(t=>f>=t-4&&f<t+5?<div key={t} style={{position:"absolute",top:0,bottom:0,left:(linear(f,t-4,9)*2320-400),width:400,background:INK,zIndex:90,transform:"skewX(-12deg)"}}/>:null)}<Caption f={f} light={scene===1||scene===2}/></AbsoluteFill>};
+registerRoot(()=> <Composition id="PersonalAgentHookV3" component={Main} durationInFrames={450} fps={30} width={W} height={H}/>);
+

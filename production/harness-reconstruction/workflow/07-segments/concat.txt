@@ -1,0 +1,7 @@
+file 'seg-01-visual.mp4'
+file 'seg-02-visual.mp4'
+file 'seg-03-visual.mp4'
+file 'seg-04-visual.mp4'
+file 'seg-05-visual.mp4'
+file 'seg-06-visual.mp4'
+file 'seg-07-visual.mp4'

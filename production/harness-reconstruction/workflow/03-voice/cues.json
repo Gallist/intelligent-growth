@@ -1,0 +1,2477 @@
+[
+  {
+    "id": "s001",
+    "start": 0.0,
+    "end": 3.0,
+    "start_frame": 0,
+    "end_frame": 90,
+    "text": "从去年下半年开始 有一个词被反复提起",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s002",
+    "start": 6.16,
+    "end": 9.72,
+    "start_frame": 185,
+    "end_frame": 292,
+    "text": "OpenAI拿它当标题 做Claude的那家公司连写了好几篇",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s003",
+    "start": 9.72,
+    "end": 12.76,
+    "start_frame": 292,
+    "end_frame": 383,
+    "text": "DeepSeek干脆开源了一个 连面试都开始考它",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s004",
+    "start": 17.0,
+    "end": 19.76,
+    "start_frame": 510,
+    "end_frame": 593,
+    "text": "这个一直被提到的Harness到底是什么",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s005",
+    "start": 19.76,
+    "end": 22.16,
+    "start_frame": 593,
+    "end_frame": 665,
+    "text": "循环 工具 权限 沙箱",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s006",
+    "start": 22.16,
+    "end": 26.08,
+    "start_frame": 665,
+    "end_frame": 782,
+    "text": "AGENTS.md Skill 压缩 子 Agent 验收",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s007",
+    "start": 26.08,
+    "end": 28.04,
+    "start_frame": 782,
+    "end_frame": 841,
+    "text": "这些词全装在Harness里",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s008",
+    "start": 28.08,
+    "end": 30.04,
+    "start_frame": 842,
+    "end_frame": 901,
+    "text": "这期聊完 它们你心里都会有数",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s009",
+    "start": 30.72,
+    "end": 31.88,
+    "start_frame": 922,
+    "end_frame": 956,
+    "text": "先记一个公式",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s010",
+    "start": 31.88,
+    "end": 34.52,
+    "start_frame": 956,
+    "end_frame": 1036,
+    "text": "agents等于模型加Harness",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s011",
+    "start": 34.52,
+    "end": 38.28,
+    "start_frame": 1036,
+    "end_frame": 1148,
+    "text": "第四期咱们拆过agents的大脑 指令 工具 记忆",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s012",
+    "start": 38.28,
+    "end": 39.56,
+    "start_frame": 1148,
+    "end_frame": 1187,
+    "text": "再转成一个循环",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s013",
+    "start": 39.56,
+    "end": 42.08,
+    "start_frame": 1187,
+    "end_frame": 1262,
+    "text": "现在把大脑 也就是模型 拿出来",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s014",
+    "start": 42.08,
+    "end": 44.0,
+    "start_frame": 1262,
+    "end_frame": 1320,
+    "text": "剩下的全是Harness",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s015",
+    "start": 44.0,
+    "end": 46.6,
+    "start_frame": 1320,
+    "end_frame": 1398,
+    "text": "做agents框架的LangChain 说的更直接",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s016",
+    "start": 46.6,
+    "end": 48.88,
+    "start_frame": 1398,
+    "end_frame": 1466,
+    "text": "不是模型的部分 都是Harness",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s017",
+    "start": 48.88,
+    "end": 50.76,
+    "start_frame": 1466,
+    "end_frame": 1523,
+    "text": "这个词本来的意思是马具",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s018",
+    "start": 50.76,
+    "end": 52.72,
+    "start_frame": 1523,
+    "end_frame": 1582,
+    "text": "马在能跑 没有缰绳和挽具",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s019",
+    "start": 52.72,
+    "end": 54.32,
+    "start_frame": 1582,
+    "end_frame": 1630,
+    "text": "力气也使不到车上",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s020",
+    "start": 54.32,
+    "end": 56.16,
+    "start_frame": 1630,
+    "end_frame": 1685,
+    "text": "中文有人叫它驾驭工程",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s021",
+    "start": 56.16,
+    "end": 57.84,
+    "start_frame": 1685,
+    "end_frame": 1735,
+    "text": "不过大家平时还是直接说",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s022",
+    "start": 58.76,
+    "end": 60.6,
+    "start_frame": 1763,
+    "end_frame": 1818,
+    "text": "所以Harness说的是一类东西",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s023",
+    "start": 60.6,
+    "end": 61.76,
+    "start_frame": 1818,
+    "end_frame": 1853,
+    "text": "Codex是一个",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s024",
+    "start": 61.76,
+    "end": 64.48,
+    "start_frame": 1853,
+    "end_frame": 1934,
+    "text": "Claude Code是DeepSeek 8月开源的那个",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s025",
+    "start": 64.48,
+    "end": 67.08,
+    "start_frame": 1934,
+    "end_frame": 2012,
+    "text": "也是Codex自己写给模型的说明里",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s026",
+    "start": 67.08,
+    "end": 68.52,
+    "start_frame": 2012,
+    "end_frame": 2056,
+    "text": "开头第五行就有这个词",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s027",
+    "start": 68.52,
+    "end": 70.0,
+    "start_frame": 2056,
+    "end_frame": 2100,
+    "text": "它会收到用户的提示",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s028",
+    "start": 70.0,
+    "end": 71.8,
+    "start_frame": 2100,
+    "end_frame": 2154,
+    "text": "还有Harness递过来的其他东西",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s029",
+    "start": 71.8,
+    "end": 73.52,
+    "start_frame": 2154,
+    "end_frame": 2206,
+    "text": "比如你项目里的文件",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s030",
+    "start": 73.52,
+    "end": 74.68,
+    "start_frame": 2206,
+    "end_frame": 2240,
+    "text": "既然是两样东西",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s031",
+    "start": 74.68,
+    "end": 76.52,
+    "start_frame": 2240,
+    "end_frame": 2296,
+    "text": "码和码句就能分开选",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s032",
+    "start": 76.52,
+    "end": 78.16,
+    "start_frame": 2296,
+    "end_frame": 2345,
+    "text": "DeepSeek 8月发新模型的时候",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s033",
+    "start": 78.16,
+    "end": 79.48,
+    "start_frame": 2345,
+    "end_frame": 2384,
+    "text": "公告里专门写了一句",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s034",
+    "start": 79.48,
+    "end": 81.44,
+    "start_frame": 2384,
+    "end_frame": 2443,
+    "text": "针对Codex做了适配",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s035",
+    "start": 81.44,
+    "end": 82.4,
+    "start_frame": 2443,
+    "end_frame": 2472,
+    "text": "反过来也行",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s036",
+    "start": 82.4,
+    "end": 83.56,
+    "start_frame": 2472,
+    "end_frame": 2507,
+    "text": "字节有个编程工具",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s037",
+    "start": 83.56,
+    "end": 84.68,
+    "start_frame": 2507,
+    "end_frame": 2540,
+    "text": "官方指南里写着",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s038",
+    "start": 84.68,
+    "end": 87.0,
+    "start_frame": 2540,
+    "end_frame": 2610,
+    "text": "同一个工具里能换四家国产模型",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s039",
+    "start": 87.0,
+    "end": 88.96,
+    "start_frame": 2610,
+    "end_frame": 2669,
+    "text": "选模型要看合不合适",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s040",
+    "start": 88.96,
+    "end": 91.2,
+    "start_frame": 2669,
+    "end_frame": 2736,
+    "text": "那换个Harness差别能有多大",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s041",
+    "start": 91.2,
+    "end": 92.8,
+    "start_frame": 2736,
+    "end_frame": 2784,
+    "text": "在一个编程测试的榜单上",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s042",
+    "start": 92.8,
+    "end": 94.36,
+    "start_frame": 2784,
+    "end_frame": 2831,
+    "text": "同一个模型换个Harness",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s043",
+    "start": 94.36,
+    "end": 96.0,
+    "start_frame": 2831,
+    "end_frame": 2880,
+    "text": "成绩差了两倍多",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s044",
+    "start": 96.0,
+    "end": 97.88,
+    "start_frame": 2880,
+    "end_frame": 2936,
+    "text": "所以很多时候拉开差距的是",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s045",
+    "start": 97.88,
+    "end": 99.72,
+    "start_frame": 2936,
+    "end_frame": 2992,
+    "text": "模型外面这一层",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s046",
+    "start": 99.72,
+    "end": 101.4,
+    "start_frame": 2992,
+    "end_frame": 3042,
+    "text": "这一层里到底装了什么",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s047",
+    "start": 101.4,
+    "end": 102.76,
+    "start_frame": 3042,
+    "end_frame": 3083,
+    "text": "咱们就拿Codex举例",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s048",
+    "start": 102.76,
+    "end": 104.24,
+    "start_frame": 3083,
+    "end_frame": 3127,
+    "text": "一样一样拆开",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s049",
+    "start": 104.24,
+    "end": 106.2,
+    "start_frame": 3127,
+    "end_frame": 3186,
+    "text": "光是它写给模型的基础说明",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s050",
+    "start": 106.2,
+    "end": 107.92,
+    "start_frame": 3186,
+    "end_frame": 3238,
+    "text": "就有270多行",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s051",
+    "start": 107.92,
+    "end": 109.36,
+    "start_frame": 3238,
+    "end_frame": 3281,
+    "text": "它自己也分两层",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s052",
+    "start": 109.36,
+    "end": 111.08,
+    "start_frame": 3281,
+    "end_frame": 3332,
+    "text": "最里面一层让它能动手",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s053",
+    "start": 111.08,
+    "end": 111.96,
+    "start_frame": 3332,
+    "end_frame": 3359,
+    "text": "一个是循环",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s054",
+    "start": 111.96,
+    "end": 113.04,
+    "start_frame": 3359,
+    "end_frame": 3391,
+    "text": "想一步做一步",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s055",
+    "start": 113.04,
+    "end": 114.88,
+    "start_frame": 3391,
+    "end_frame": 3446,
+    "text": "看看结果没做完就接着转",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s056",
+    "start": 114.88,
+    "end": 115.76,
+    "start_frame": 3446,
+    "end_frame": 3473,
+    "text": "一个是工具",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s057",
+    "start": 115.76,
+    "end": 116.36,
+    "start_frame": 3473,
+    "end_frame": 3491,
+    "text": "跑命令",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s058",
+    "start": 116.4,
+    "end": 118.2,
+    "start_frame": 3492,
+    "end_frame": 3546,
+    "text": "改文件 列计划 看图",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s059",
+    "start": 118.2,
+    "end": 119.84,
+    "start_frame": 3546,
+    "end_frame": 3595,
+    "text": "上网搜都是它的手",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s060",
+    "start": 119.84,
+    "end": 121.56,
+    "start_frame": 3595,
+    "end_frame": 3647,
+    "text": "光有这两样它能动手了",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s061",
+    "start": 121.56,
+    "end": 122.76,
+    "start_frame": 3647,
+    "end_frame": 3683,
+    "text": "可它会不会闯祸",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s062",
+    "start": 122.76,
+    "end": 124.56,
+    "start_frame": 3683,
+    "end_frame": 3737,
+    "text": "若没做对还没人管",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s063",
+    "start": 124.56,
+    "end": 126.08,
+    "start_frame": 3737,
+    "end_frame": 3782,
+    "text": "所以外面还得再包一层",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s064",
+    "start": 126.08,
+    "end": 127.88,
+    "start_frame": 3782,
+    "end_frame": 3836,
+    "text": "这一层我习惯分成四样",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s065",
+    "start": 127.88,
+    "end": 130.32,
+    "start_frame": 3836,
+    "end_frame": 3910,
+    "text": "约束 告知 验证 纠正",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s066",
+    "start": 130.32,
+    "end": 132.56,
+    "start_frame": 3910,
+    "end_frame": 3977,
+    "text": "先说约束就是它不能干什么",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s067",
+    "start": 132.56,
+    "end": 133.44,
+    "start_frame": 3977,
+    "end_frame": 4003,
+    "text": "Codex默认",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s068",
+    "start": 133.44,
+    "end": 135.6,
+    "start_frame": 4003,
+    "end_frame": 4068,
+    "text": "只让它改你项目文件夹里的东西",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s069",
+    "start": 135.6,
+    "end": 136.6,
+    "start_frame": 4068,
+    "end_frame": 4098,
+    "text": "而且不联网",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s070",
+    "start": 136.6,
+    "end": 137.44,
+    "start_frame": 4098,
+    "end_frame": 4123,
+    "text": "这叫沙箱",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s071",
+    "start": 137.44,
+    "end": 138.56,
+    "start_frame": 4123,
+    "end_frame": 4157,
+    "text": "一间隔离的屋子",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s072",
+    "start": 138.56,
+    "end": 139.76,
+    "start_frame": 4157,
+    "end_frame": 4193,
+    "text": "它在里面怎么折腾",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s073",
+    "start": 139.76,
+    "end": 141.4,
+    "start_frame": 4193,
+    "end_frame": 4242,
+    "text": "都改不到屋子外面的东西",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s074",
+    "start": 141.4,
+    "end": 142.52,
+    "start_frame": 4242,
+    "end_frame": 4276,
+    "text": "要出这个文件夹",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s075",
+    "start": 142.52,
+    "end": 143.12,
+    "start_frame": 4276,
+    "end_frame": 4294,
+    "text": "要联网",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s076",
+    "start": 143.12,
+    "end": 144.12,
+    "start_frame": 4294,
+    "end_frame": 4324,
+    "text": "但先问过你",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s077",
+    "start": 144.16,
+    "end": 145.4,
+    "start_frame": 4325,
+    "end_frame": 4362,
+    "text": "这叫权限",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s078",
+    "start": 145.4,
+    "end": 146.84,
+    "start_frame": 4362,
+    "end_frame": 4405,
+    "text": "规矩写在提示词里",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s079",
+    "start": 146.84,
+    "end": 147.96,
+    "start_frame": 4405,
+    "end_frame": 4439,
+    "text": "模型可能不听",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s080",
+    "start": 147.96,
+    "end": 148.68,
+    "start_frame": 4439,
+    "end_frame": 4460,
+    "text": "写在代码里",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s081",
+    "start": 148.68,
+    "end": 150.0,
+    "start_frame": 4460,
+    "end_frame": 4500,
+    "text": "它绕不过去",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s082",
+    "start": 150.0,
+    "end": 151.6,
+    "start_frame": 4500,
+    "end_frame": 4548,
+    "text": "我自己就吃过亏",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s083",
+    "start": 151.6,
+    "end": 153.44,
+    "start_frame": 4548,
+    "end_frame": 4603,
+    "text": "有一次两个转码任务同时跑",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s084",
+    "start": 153.44,
+    "end": 155.4,
+    "start_frame": 4603,
+    "end_frame": 4662,
+    "text": "电脑CPU冲到了70多度",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s085",
+    "start": 155.4,
+    "end": 157.32,
+    "start_frame": 4662,
+    "end_frame": 4720,
+    "text": "后来我给转码工具装了一把锁",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s086",
+    "start": 157.32,
+    "end": 158.68,
+    "start_frame": 4720,
+    "end_frame": 4760,
+    "text": "谁想跑先排队",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s087",
+    "start": 158.68,
+    "end": 160.64,
+    "start_frame": 4760,
+    "end_frame": 4819,
+    "text": "他想同时跑也跑不了",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s088",
+    "start": 160.64,
+    "end": 161.72,
+    "start_frame": 4819,
+    "end_frame": 4852,
+    "text": "第二样是告知",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s089",
+    "start": 161.72,
+    "end": 162.76,
+    "start_frame": 4852,
+    "end_frame": 4883,
+    "text": "他该知道什么",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s090",
+    "start": 162.76,
+    "end": 164.52,
+    "start_frame": 4883,
+    "end_frame": 4936,
+    "text": "Codex会在项目里找一份叫",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s091",
+    "start": 164.52,
+    "end": 166.04,
+    "start_frame": 4936,
+    "end_frame": 4981,
+    "text": "AGENTS.md的文件",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s092",
+    "start": 166.04,
+    "end": 167.88,
+    "start_frame": 4981,
+    "end_frame": 5036,
+    "text": "人写给agents的规矩和窍门",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s093",
+    "start": 167.88,
+    "end": 169.76,
+    "start_frame": 5036,
+    "end_frame": 5093,
+    "text": "一开工就自动读进去",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s094",
+    "start": 169.76,
+    "end": 172.12,
+    "start_frame": 5093,
+    "end_frame": 5164,
+    "text": "OpenAI自己的团队拿Codex干活",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s095",
+    "start": 172.12,
+    "end": 174.2,
+    "start_frame": 5164,
+    "end_frame": 5226,
+    "text": "把这份文件压到了100行左右",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s096",
+    "start": 174.2,
+    "end": 175.64,
+    "start_frame": 5226,
+    "end_frame": 5269,
+    "text": "纸写去哪里找什么",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s097",
+    "start": 175.64,
+    "end": 176.56,
+    "start_frame": 5269,
+    "end_frame": 5297,
+    "text": "用他们的话说",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s098",
+    "start": 176.56,
+    "end": 177.92,
+    "start_frame": 5297,
+    "end_frame": 5338,
+    "text": "给Codex一张地图",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s099",
+    "start": 177.92,
+    "end": 180.12,
+    "start_frame": 5338,
+    "end_frame": 5404,
+    "text": "别给他一本1000页的说明书",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s100",
+    "start": 180.12,
+    "end": 181.88,
+    "start_frame": 5404,
+    "end_frame": 5456,
+    "text": "第二期讲过的skill也在这里",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s101",
+    "start": 181.88,
+    "end": 183.04,
+    "start_frame": 5456,
+    "end_frame": 5491,
+    "text": "平时只挂个名字",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s102",
+    "start": 183.04,
+    "end": 184.96,
+    "start_frame": 5491,
+    "end_frame": 5549,
+    "text": "用到了才把整本手册拿出来",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s103",
+    "start": 184.96,
+    "end": 186.08,
+    "start_frame": 5549,
+    "end_frame": 5582,
+    "text": "上期讲的压缩",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s104",
+    "start": 186.08,
+    "end": 187.68,
+    "start_frame": 5582,
+    "end_frame": 5630,
+    "text": "子 Agent也算告知",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s105",
+    "start": 187.68,
+    "end": 189.92,
+    "start_frame": 5630,
+    "end_frame": 5698,
+    "text": "管的是他眼前该看见什么",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s106",
+    "start": 189.92,
+    "end": 191.0,
+    "start_frame": 5698,
+    "end_frame": 5730,
+    "text": "第三样是验证",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s107",
+    "start": 191.0,
+    "end": 192.52,
+    "start_frame": 5730,
+    "end_frame": 5776,
+    "text": "他怎么知道自己做对了",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s108",
+    "start": 192.52,
+    "end": 193.92,
+    "start_frame": 5776,
+    "end_frame": 5818,
+    "text": "Codex的说明里有一节",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s109",
+    "start": 193.92,
+    "end": 195.36,
+    "start_frame": 5818,
+    "end_frame": 5861,
+    "text": "就叫验证你的工作",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s110",
+    "start": 195.36,
+    "end": 197.16,
+    "start_frame": 5861,
+    "end_frame": 5915,
+    "text": "有测试就拿测试去验",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s111",
+    "start": 197.16,
+    "end": 198.36,
+    "start_frame": 5915,
+    "end_frame": 5951,
+    "text": "连格式都管到了",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s112",
+    "start": 198.36,
+    "end": 199.28,
+    "start_frame": 5951,
+    "end_frame": 5978,
+    "text": "最多改三次",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s113",
+    "start": 199.28,
+    "end": 200.0,
+    "start_frame": 5978,
+    "end_frame": 6000,
+    "text": "还调不好",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s114",
+    "start": 200.0,
+    "end": 200.72,
+    "start_frame": 6000,
+    "end_frame": 6022,
+    "text": "就别硬改",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s115",
+    "start": 200.72,
+    "end": 202.08,
+    "start_frame": 6022,
+    "end_frame": 6062,
+    "text": "跟用户说一声",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s116",
+    "start": 202.08,
+    "end": 203.44,
+    "start_frame": 6062,
+    "end_frame": 6103,
+    "text": "干活的和检查的",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s117",
+    "start": 203.44,
+    "end": 204.56,
+    "start_frame": 6103,
+    "end_frame": 6137,
+    "text": "最好不是同一个",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s118",
+    "start": 204.56,
+    "end": 205.64,
+    "start_frame": 6137,
+    "end_frame": 6169,
+    "text": "不然就想让小学生",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s119",
+    "start": 205.64,
+    "end": 206.56,
+    "start_frame": 6169,
+    "end_frame": 6197,
+    "text": "自己劈漆没卷",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s120",
+    "start": 206.56,
+    "end": 207.84,
+    "start_frame": 6197,
+    "end_frame": 6235,
+    "text": "回回100分",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s121",
+    "start": 207.84,
+    "end": 210.0,
+    "start_frame": 6235,
+    "end_frame": 6300,
+    "text": "我有一条视频被平台判过为规",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s122",
+    "start": 210.0,
+    "end": 211.24,
+    "start_frame": 6300,
+    "end_frame": 6337,
+    "text": "原因是素材里藏了一个",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s123",
+    "start": 211.24,
+    "end": 212.68,
+    "start_frame": 6337,
+    "end_frame": 6380,
+    "text": "能扫出网址的二维码",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s124",
+    "start": 212.68,
+    "end": 213.28,
+    "start_frame": 6380,
+    "end_frame": 6398,
+    "text": "从那以后",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s125",
+    "start": 213.28,
+    "end": 215.44,
+    "start_frame": 6398,
+    "end_frame": 6463,
+    "text": "交付前都得先过一道扫码程序",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s126",
+    "start": 215.44,
+    "end": 217.52,
+    "start_frame": 6463,
+    "end_frame": 6526,
+    "text": "扫出一个码就打回去",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s127",
+    "start": 217.52,
+    "end": 218.64,
+    "start_frame": 6526,
+    "end_frame": 6559,
+    "text": "最后一样是纠正",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s128",
+    "start": 218.64,
+    "end": 219.36,
+    "start_frame": 6559,
+    "end_frame": 6581,
+    "text": "犯过的错",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s129",
+    "start": 219.36,
+    "end": 220.56,
+    "start_frame": 6581,
+    "end_frame": 6617,
+    "text": "别再犯第二次",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s130",
+    "start": 220.56,
+    "end": 221.64,
+    "start_frame": 6617,
+    "end_frame": 6649,
+    "text": "有位挺有名的程序员",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s131",
+    "start": 221.64,
+    "end": 222.56,
+    "start_frame": 6649,
+    "end_frame": 6677,
+    "text": "说过他的做法",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s132",
+    "start": 222.56,
+    "end": 223.92,
+    "start_frame": 6677,
+    "end_frame": 6718,
+    "text": "agent每犯一次错",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s133",
+    "start": 223.92,
+    "end": 225.44,
+    "start_frame": 6718,
+    "end_frame": 6763,
+    "text": "就花时间改一次环境",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s134",
+    "start": 225.44,
+    "end": 226.88,
+    "start_frame": 6763,
+    "end_frame": 6806,
+    "text": "让他再也犯不了",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s135",
+    "start": 226.88,
+    "end": 228.28,
+    "start_frame": 6806,
+    "end_frame": 6848,
+    "text": "我给AI写的规矩文件",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s136",
+    "start": 228.28,
+    "end": 229.56,
+    "start_frame": 6848,
+    "end_frame": 6887,
+    "text": "现在120多号",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s137",
+    "start": 229.64,
+    "end": 231.0,
+    "start_frame": 6889,
+    "end_frame": 6930,
+    "text": "前后改了30多次",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s138",
+    "start": 231.0,
+    "end": 233.08,
+    "start_frame": 6930,
+    "end_frame": 6992,
+    "text": "很多条后面都标着日期和起因",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s139",
+    "start": 233.08,
+    "end": 234.84,
+    "start_frame": 6992,
+    "end_frame": 7045,
+    "text": "哪天他犯了什么错",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s140",
+    "start": 234.84,
+    "end": 235.48,
+    "start_frame": 7045,
+    "end_frame": 7064,
+    "text": "这四样",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s141",
+    "start": 235.48,
+    "end": 237.28,
+    "start_frame": 7064,
+    "end_frame": 7118,
+    "text": "加上里面那层的循环和工具",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s142",
+    "start": 237.28,
+    "end": 238.92,
+    "start_frame": 7118,
+    "end_frame": 7168,
+    "text": "就是一个完整的Harness",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s143",
+    "start": 238.92,
+    "end": 239.92,
+    "start_frame": 7168,
+    "end_frame": 7198,
+    "text": "现在再回头看",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s144",
+    "start": 239.92,
+    "end": 241.72,
+    "start_frame": 7198,
+    "end_frame": 7252,
+    "text": "Codex那270多行说明",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s145",
+    "start": 241.72,
+    "end": 243.52,
+    "start_frame": 7252,
+    "end_frame": 7306,
+    "text": "规矩 窍门 检查的要求",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s146",
+    "start": 243.52,
+    "end": 246.36,
+    "start_frame": 7306,
+    "end_frame": 7391,
+    "text": "每一轮都得重新递给模型一遍",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s147",
+    "start": 246.36,
+    "end": 247.52,
+    "start_frame": 7391,
+    "end_frame": 7426,
+    "text": "那人在这里面干什么",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s148",
+    "start": 247.52,
+    "end": 248.76,
+    "start_frame": 7426,
+    "end_frame": 7463,
+    "text": "就是搭这一层",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s149",
+    "start": 248.76,
+    "end": 249.68,
+    "start_frame": 7463,
+    "end_frame": 7490,
+    "text": "前面那位程序员",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s150",
+    "start": 249.68,
+    "end": 251.12,
+    "start_frame": 7490,
+    "end_frame": 7534,
+    "text": "给这件事起了个名字",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s151",
+    "start": 251.12,
+    "end": 252.6,
+    "start_frame": 7534,
+    "end_frame": 7578,
+    "text": "叫Harness Engineering",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s152",
+    "start": 252.6,
+    "end": 253.8,
+    "start_frame": 7578,
+    "end_frame": 7614,
+    "text": "时间是今年2月",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s153",
+    "start": 253.8,
+    "end": 255.8,
+    "start_frame": 7614,
+    "end_frame": 7674,
+    "text": "6天后OpenAI那篇文章出来",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s154",
+    "start": 255.8,
+    "end": 257.44,
+    "start_frame": 7674,
+    "end_frame": 7723,
+    "text": "这个词一下就火了",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s155",
+    "start": 257.44,
+    "end": 258.36,
+    "start_frame": 7723,
+    "end_frame": 7751,
+    "text": "那篇文章讲的",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s156",
+    "start": 258.36,
+    "end": 260.32,
+    "start_frame": 7751,
+    "end_frame": 7810,
+    "text": "就是他们拿Codex做的一个实验",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s157",
+    "start": 260.32,
+    "end": 261.68,
+    "start_frame": 7810,
+    "end_frame": 7850,
+    "text": "代码差不多100万行",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s158",
+    "start": 261.68,
+    "end": 263.52,
+    "start_frame": 7850,
+    "end_frame": 7906,
+    "text": "手写的 一行都没有",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s159",
+    "start": 263.52,
+    "end": 264.64,
+    "start_frame": 7906,
+    "end_frame": 7939,
+    "text": "那工程师在干什么",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s160",
+    "start": 264.64,
+    "end": 266.68,
+    "start_frame": 7939,
+    "end_frame": 8000,
+    "text": "搭环境 订规矩 写检查",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s161",
+    "start": 266.68,
+    "end": 267.88,
+    "start_frame": 8000,
+    "end_frame": 8036,
+    "text": "在要紧的地方拍板",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s162",
+    "start": 267.88,
+    "end": 268.92,
+    "start_frame": 8036,
+    "end_frame": 8068,
+    "text": "文章里有一句话",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s163",
+    "start": 268.92,
+    "end": 271.32,
+    "start_frame": 8068,
+    "end_frame": 8140,
+    "text": "人类掌舵 智能体执行",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s164",
+    "start": 271.32,
+    "end": 272.64,
+    "start_frame": 8140,
+    "end_frame": 8179,
+    "text": "为什么偏偏是现在",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s165",
+    "start": 272.64,
+    "end": 273.8,
+    "start_frame": 8179,
+    "end_frame": 8214,
+    "text": "回头看这几年的词",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s166",
+    "start": 273.8,
+    "end": 275.52,
+    "start_frame": 8214,
+    "end_frame": 8266,
+    "text": "23年火的是提示词工程",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s167",
+    "start": 275.52,
+    "end": 277.24,
+    "start_frame": 8266,
+    "end_frame": 8317,
+    "text": "25年中是上下文工程",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s168",
+    "start": 277.24,
+    "end": 279.2,
+    "start_frame": 8317,
+    "end_frame": 8376,
+    "text": "今年轮到了Harness工程",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s169",
+    "start": 279.2,
+    "end": 280.08,
+    "start_frame": 8376,
+    "end_frame": 8402,
+    "text": "每换一个词",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s170",
+    "start": 280.08,
+    "end": 281.96,
+    "start_frame": 8402,
+    "end_frame": 8459,
+    "text": "背后都是AI能独立完成的任务",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s171",
+    "start": 281.96,
+    "end": 283.04,
+    "start_frame": 8459,
+    "end_frame": 8491,
+    "text": "又大了不少",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s172",
+    "start": 283.04,
+    "end": 284.76,
+    "start_frame": 8491,
+    "end_frame": 8543,
+    "text": "有家专门做AI评测的机构",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s173",
+    "start": 284.76,
+    "end": 286.8,
+    "start_frame": 8543,
+    "end_frame": 8604,
+    "text": "拿人类专家要干多久来算",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s174",
+    "start": 286.84,
+    "end": 287.76,
+    "start_frame": 8605,
+    "end_frame": 8633,
+    "text": "GPT4那时候",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s175",
+    "start": 287.76,
+    "end": 289.04,
+    "start_frame": 8633,
+    "end_frame": 8671,
+    "text": "AI能独立搞定任务",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s176",
+    "start": 289.04,
+    "end": 290.48,
+    "start_frame": 8671,
+    "end_frame": 8714,
+    "text": "人干只要4分钟",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s177",
+    "start": 290.48,
+    "end": 291.84,
+    "start_frame": 8714,
+    "end_frame": 8755,
+    "text": "到了今年新测的模型",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s178",
+    "start": 291.84,
+    "end": 293.96,
+    "start_frame": 8755,
+    "end_frame": 8819,
+    "text": "已经是至少16个小时",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s179",
+    "start": 293.96,
+    "end": 294.88,
+    "start_frame": 8819,
+    "end_frame": 8846,
+    "text": "任务越来越大",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s180",
+    "start": 294.88,
+    "end": 296.44,
+    "start_frame": 8846,
+    "end_frame": 8893,
+    "text": "人的位置也跟着往上挪",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s181",
+    "start": 296.44,
+    "end": 298.16,
+    "start_frame": 8893,
+    "end_frame": 8945,
+    "text": "从会提问 到会递材料",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s182",
+    "start": 298.16,
+    "end": 299.68,
+    "start_frame": 8945,
+    "end_frame": 8990,
+    "text": "再到会搭工作台",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s183",
+    "start": 299.68,
+    "end": 301.28,
+    "start_frame": 8990,
+    "end_frame": 9038,
+    "text": "前面的词也都还在",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s184",
+    "start": 301.28,
+    "end": 302.48,
+    "start_frame": 9038,
+    "end_frame": 9074,
+    "text": "最里面是提示词",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s185",
+    "start": 302.48,
+    "end": 303.64,
+    "start_frame": 9074,
+    "end_frame": 9109,
+    "text": "外面是上下文",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s186",
+    "start": 303.64,
+    "end": 304.96,
+    "start_frame": 9109,
+    "end_frame": 9149,
+    "text": "再外面才是Harness",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s187",
+    "start": 304.96,
+    "end": 306.48,
+    "start_frame": 9149,
+    "end_frame": 9194,
+    "text": "一层套一层",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s188",
+    "start": 306.48,
+    "end": 307.68,
+    "start_frame": 9194,
+    "end_frame": 9230,
+    "text": "那模型越来越强",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s189",
+    "start": 307.68,
+    "end": 309.6,
+    "start_frame": 9230,
+    "end_frame": 9288,
+    "text": "Harness会不会越来越没用",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s190",
+    "start": 309.6,
+    "end": 311.2,
+    "start_frame": 9288,
+    "end_frame": 9336,
+    "text": "做Claude 那家公司写过",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s191",
+    "start": 311.2,
+    "end": 312.64,
+    "start_frame": 9336,
+    "end_frame": 9379,
+    "text": "Harness离每一个零件",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s192",
+    "start": 312.64,
+    "end": 314.68,
+    "start_frame": 9379,
+    "end_frame": 9440,
+    "text": "都对应着模型自己的一个短板",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s193",
+    "start": 314.68,
+    "end": 315.6,
+    "start_frame": 9440,
+    "end_frame": 9468,
+    "text": "模型变强了",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s194",
+    "start": 315.6,
+    "end": 316.48,
+    "start_frame": 9468,
+    "end_frame": 9494,
+    "text": "就得回头看看",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s195",
+    "start": 316.48,
+    "end": 318.2,
+    "start_frame": 9494,
+    "end_frame": 9546,
+    "text": "用不上的零件就拆掉",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s196",
+    "start": 318.2,
+    "end": 319.44,
+    "start_frame": 9546,
+    "end_frame": 9583,
+    "text": "他们自己就在拆",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s197",
+    "start": 319.44,
+    "end": 321.44,
+    "start_frame": 9583,
+    "end_frame": 9643,
+    "text": "Claude Code的创造者今年7月说",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s198",
+    "start": 321.44,
+    "end": 322.36,
+    "start_frame": 9643,
+    "end_frame": 9671,
+    "text": "新模型一出来",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s199",
+    "start": 322.36,
+    "end": 324.8,
+    "start_frame": 9671,
+    "end_frame": 9744,
+    "text": "他们把系统提示删掉了80%",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s200",
+    "start": 324.8,
+    "end": 325.44,
+    "start_frame": 9744,
+    "end_frame": 9763,
+    "text": "他还说",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s201",
+    "start": 325.44,
+    "end": 326.76,
+    "start_frame": 9763,
+    "end_frame": 9803,
+    "text": "现在Claude Code里的代码",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s202",
+    "start": 326.76,
+    "end": 328.44,
+    "start_frame": 9803,
+    "end_frame": 9853,
+    "text": "几乎都跟安全 权限",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s203",
+    "start": 328.44,
+    "end": 329.56,
+    "start_frame": 9853,
+    "end_frame": 9887,
+    "text": "静态检查有关",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s204",
+    "start": 329.56,
+    "end": 331.32,
+    "start_frame": 9887,
+    "end_frame": 9940,
+    "text": "另外就是一堆界面",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s205",
+    "start": 331.32,
+    "end": 332.4,
+    "start_frame": 9940,
+    "end_frame": 9972,
+    "text": "有人做的更极端",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s206",
+    "start": 332.4,
+    "end": 333.76,
+    "start_frame": 9972,
+    "end_frame": 10013,
+    "text": "有个开源的编程Agent",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s207",
+    "start": 333.76,
+    "end": 334.4,
+    "start_frame": 10013,
+    "end_frame": 10032,
+    "text": "叫Py",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s208",
+    "start": 334.4,
+    "end": 335.56,
+    "start_frame": 10032,
+    "end_frame": 10067,
+    "text": "只给了4个工具",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s209",
+    "start": 335.56,
+    "end": 336.8,
+    "start_frame": 10067,
+    "end_frame": 10104,
+    "text": "提示家工具说明",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s210",
+    "start": 336.8,
+    "end": 338.68,
+    "start_frame": 10104,
+    "end_frame": 10160,
+    "text": "一共不到1000套坑",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s211",
+    "start": 338.68,
+    "end": 339.44,
+    "start_frame": 10160,
+    "end_frame": 10183,
+    "text": "所以我觉得",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s212",
+    "start": 339.44,
+    "end": 340.88,
+    "start_frame": 10183,
+    "end_frame": 10226,
+    "text": "删掉的主要是替模型",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s213",
+    "start": 340.88,
+    "end": 342.08,
+    "start_frame": 10226,
+    "end_frame": 10262,
+    "text": "想办法的那部分",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s214",
+    "start": 342.08,
+    "end": 343.48,
+    "start_frame": 10262,
+    "end_frame": 10304,
+    "text": "Harness会越来越薄",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s215",
+    "start": 343.48,
+    "end": 344.8,
+    "start_frame": 10304,
+    "end_frame": 10344,
+    "text": "但不会消失",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s216",
+    "start": 344.8,
+    "end": 345.64,
+    "start_frame": 10344,
+    "end_frame": 10369,
+    "text": "模型再聪明",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s217",
+    "start": 345.68,
+    "end": 346.6,
+    "start_frame": 10370,
+    "end_frame": 10398,
+    "text": "什么算做好了",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s218",
+    "start": 346.6,
+    "end": 347.4,
+    "start_frame": 10398,
+    "end_frame": 10422,
+    "text": "什么不能碰",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s219",
+    "start": 347.4,
+    "end": 348.92,
+    "start_frame": 10422,
+    "end_frame": 10468,
+    "text": "还得你说清楚",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s220",
+    "start": 348.92,
+    "end": 350.12,
+    "start_frame": 10468,
+    "end_frame": 10504,
+    "text": "也别把它神话",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s221",
+    "start": 350.12,
+    "end": 351.64,
+    "start_frame": 10504,
+    "end_frame": 10549,
+    "text": "在已经被刷烂的老题上",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s222",
+    "start": 351.64,
+    "end": 353.32,
+    "start_frame": 10549,
+    "end_frame": 10600,
+    "text": "换个Harness只差几个点",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s223",
+    "start": 353.32,
+    "end": 354.52,
+    "start_frame": 10600,
+    "end_frame": 10636,
+    "text": "任务越长越难",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s224",
+    "start": 354.52,
+    "end": 355.56,
+    "start_frame": 10636,
+    "end_frame": 10667,
+    "text": "差距越大",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s225",
+    "start": 355.56,
+    "end": 356.6,
+    "start_frame": 10667,
+    "end_frame": 10698,
+    "text": "你写的规矩文件",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s226",
+    "start": 356.6,
+    "end": 357.48,
+    "start_frame": 10698,
+    "end_frame": 10724,
+    "text": "暂下的Skill",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s227",
+    "start": 357.48,
+    "end": 358.92,
+    "start_frame": 10724,
+    "end_frame": 10768,
+    "text": "换个工具照样能用",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s228",
+    "start": 358.92,
+    "end": 359.68,
+    "start_frame": 10768,
+    "end_frame": 10790,
+    "text": "工具会换",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s229",
+    "start": 359.68,
+    "end": 361.56,
+    "start_frame": 10790,
+    "end_frame": 10847,
+    "text": "这些是跟着你走的",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s230",
+    "start": 361.56,
+    "end": 362.72,
+    "start_frame": 10847,
+    "end_frame": 10882,
+    "text": "最后说个实用的",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s231",
+    "start": 362.72,
+    "end": 364.24,
+    "start_frame": 10882,
+    "end_frame": 10927,
+    "text": "现在去面试Agent的开发",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s232",
+    "start": 364.24,
+    "end": 365.28,
+    "start_frame": 10927,
+    "end_frame": 10958,
+    "text": "AI产品的岗位",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s233",
+    "start": 365.28,
+    "end": 366.92,
+    "start_frame": 10958,
+    "end_frame": 11008,
+    "text": "常被问到三道题",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s234",
+    "start": 366.92,
+    "end": 367.44,
+    "start_frame": 11008,
+    "end_frame": 11023,
+    "text": "第一道",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s235",
+    "start": 367.44,
+    "end": 369.16,
+    "start_frame": 11023,
+    "end_frame": 11075,
+    "text": "Agent等于模型加Harness",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s236",
+    "start": 369.16,
+    "end": 370.2,
+    "start_frame": 11075,
+    "end_frame": 11106,
+    "text": "你怎么理解",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s237",
+    "start": 370.2,
+    "end": 371.04,
+    "start_frame": 11106,
+    "end_frame": 11131,
+    "text": "你可以这么答",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s238",
+    "start": 371.04,
+    "end": 372.68,
+    "start_frame": 11131,
+    "end_frame": 11180,
+    "text": "模型只决定下一步做什么",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s239",
+    "start": 372.68,
+    "end": 374.0,
+    "start_frame": 11180,
+    "end_frame": 11220,
+    "text": "剩下的都是Harness",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s240",
+    "start": 374.0,
+    "end": 375.88,
+    "start_frame": 11220,
+    "end_frame": 11276,
+    "text": "里面一层是循环和工具",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s241",
+    "start": 375.88,
+    "end": 377.08,
+    "start_frame": 11276,
+    "end_frame": 11312,
+    "text": "外面一层是约束",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s242",
+    "start": 377.08,
+    "end": 378.76,
+    "start_frame": 11312,
+    "end_frame": 11363,
+    "text": "告知验证纠正",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s243",
+    "start": 378.76,
+    "end": 380.88,
+    "start_frame": 11363,
+    "end_frame": 11426,
+    "text": "最后再带一个你自己犯一次错",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s244",
+    "start": 380.88,
+    "end": 382.68,
+    "start_frame": 11426,
+    "end_frame": 11480,
+    "text": "改一次环境的例子",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s245",
+    "start": 382.68,
+    "end": 383.24,
+    "start_frame": 11480,
+    "end_frame": 11497,
+    "text": "第二道",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s246",
+    "start": 383.24,
+    "end": 385.52,
+    "start_frame": 11497,
+    "end_frame": 11566,
+    "text": "它和LangChain这类框架有什么区别",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s247",
+    "start": 385.52,
+    "end": 386.64,
+    "start_frame": 11566,
+    "end_frame": 11599,
+    "text": "框架是一箱零件",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s248",
+    "start": 386.64,
+    "end": 387.56,
+    "start_frame": 11599,
+    "end_frame": 11627,
+    "text": "你自己拼",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s249",
+    "start": 387.56,
+    "end": 388.76,
+    "start_frame": 11627,
+    "end_frame": 11663,
+    "text": "Harness是拼好了",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s250",
+    "start": 388.76,
+    "end": 390.32,
+    "start_frame": 11663,
+    "end_frame": 11710,
+    "text": "拿来就能跑的那一整套",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s251",
+    "start": 390.32,
+    "end": 392.88,
+    "start_frame": 11710,
+    "end_frame": 11786,
+    "text": "这个分法来自LangChain自己的老板",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s252",
+    "start": 392.88,
+    "end": 393.52,
+    "start_frame": 11786,
+    "end_frame": 11806,
+    "text": "第三道",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s253",
+    "start": 393.52,
+    "end": 394.56,
+    "start_frame": 11806,
+    "end_frame": 11837,
+    "text": "模型越来越强",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s254",
+    "start": 394.56,
+    "end": 395.92,
+    "start_frame": 11837,
+    "end_frame": 11878,
+    "text": "还需要Harness吗",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s255",
+    "start": 395.92,
+    "end": 397.24,
+    "start_frame": 11878,
+    "end_frame": 11917,
+    "text": "替模型想办法的部分",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s256",
+    "start": 397.24,
+    "end": 398.12,
+    "start_frame": 11917,
+    "end_frame": 11944,
+    "text": "会越拆越少",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s257",
+    "start": 398.12,
+    "end": 400.44,
+    "start_frame": 11944,
+    "end_frame": 12013,
+    "text": "安全 权限和检查会留下来",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s258",
+    "start": 400.44,
+    "end": 402.04,
+    "start_frame": 12013,
+    "end_frame": 12061,
+    "text": "还得有人订标准",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s259",
+    "start": 402.04,
+    "end": 402.8,
+    "start_frame": 12061,
+    "end_frame": 12084,
+    "text": "聊到这里",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s260",
+    "start": 402.8,
+    "end": 403.88,
+    "start_frame": 12084,
+    "end_frame": 12116,
+    "text": "Harness是什么",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s261",
+    "start": 403.92,
+    "end": 405.2,
+    "start_frame": 12118,
+    "end_frame": 12156,
+    "text": "你心里差不多有数了",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s262",
+    "start": 405.2,
+    "end": 406.84,
+    "start_frame": 12156,
+    "end_frame": 12205,
+    "text": "这两年新词一个接一个",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s263",
+    "start": 406.84,
+    "end": 407.64,
+    "start_frame": 12205,
+    "end_frame": 12229,
+    "text": "提示词工程",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s264",
+    "start": 407.64,
+    "end": 408.48,
+    "start_frame": 12229,
+    "end_frame": 12254,
+    "text": "上下文工程",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s265",
+    "start": 408.48,
+    "end": 409.28,
+    "start_frame": 12254,
+    "end_frame": 12278,
+    "text": "Harness工程",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s266",
+    "start": 409.28,
+    "end": 410.76,
+    "start_frame": 12278,
+    "end_frame": 12323,
+    "text": "现在又有了循环工程",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s267",
+    "start": 410.76,
+    "end": 412.08,
+    "start_frame": 12323,
+    "end_frame": 12362,
+    "text": "下次再冒出一个新词",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s268",
+    "start": 412.08,
+    "end": 413.28,
+    "start_frame": 12362,
+    "end_frame": 12398,
+    "text": "先别急着焦虑",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s269",
+    "start": 413.28,
+    "end": 414.28,
+    "start_frame": 12398,
+    "end_frame": 12428,
+    "text": "其实简单拆一下",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s270",
+    "start": 414.28,
+    "end": 415.0,
+    "start_frame": 12428,
+    "end_frame": 12450,
+    "text": "你会发现",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s271",
+    "start": 415.0,
+    "end": 416.84,
+    "start_frame": 12450,
+    "end_frame": 12505,
+    "text": "很多都是新瓶装旧酒",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s272",
+    "start": 416.84,
+    "end": 418.28,
+    "start_frame": 12505,
+    "end_frame": 12548,
+    "text": "底下的逻辑是一样的",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s273",
+    "start": 418.28,
+    "end": 419.44,
+    "start_frame": 12548,
+    "end_frame": 12583,
+    "text": "我是小普",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s274",
+    "start": 419.44,
+    "end": 420.0,
+    "start_frame": 12583,
+    "end_frame": 12600,
+    "text": "关注我",
+    "confidence": "ASR draft; phrase time, not word time"
+  },
+  {
+    "id": "s275",
+    "start": 420.0,
+    "end": 421.08,
+    "start_frame": 12600,
+    "end_frame": 12632,
+    "text": "继续AI 扫盲",
+    "confidence": "ASR draft; phrase time, not word time"
+  }
+]

@@ -1,0 +1,90 @@
+{
+  "synthetic": true,
+  "input_count": 12,
+  "hiring_count": 6,
+  "matched_count": 3,
+  "criteria": [
+    "hiring",
+    "contact"
+  ],
+  "matched_ids": [
+    "A03",
+    "A07",
+    "A11"
+  ],
+  "records": [
+    {
+      "id": "A01",
+      "hiring": true,
+      "contact": false,
+      "synthetic": true
+    },
+    {
+      "id": "A02",
+      "hiring": false,
+      "contact": true,
+      "synthetic": true
+    },
+    {
+      "id": "A03",
+      "hiring": true,
+      "contact": true,
+      "synthetic": true
+    },
+    {
+      "id": "A04",
+      "hiring": false,
+      "contact": false,
+      "synthetic": true
+    },
+    {
+      "id": "A05",
+      "hiring": true,
+      "contact": false,
+      "synthetic": true
+    },
+    {
+      "id": "A06",
+      "hiring": false,
+      "contact": true,
+      "synthetic": true
+    },
+    {
+      "id": "A07",
+      "hiring": true,
+      "contact": true,
+      "synthetic": true
+    },
+    {
+      "id": "A08",
+      "hiring": false,
+      "contact": true,
+      "synthetic": true
+    },
+    {
+      "id": "A09",
+      "hiring": true,
+      "contact": false,
+      "synthetic": true
+    },
+    {
+      "id": "A10",
+      "hiring": false,
+      "contact": false,
+      "synthetic": true
+    },
+    {
+      "id": "A11",
+      "hiring": true,
+      "contact": true,
+      "synthetic": true
+    },
+    {
+      "id": "A12",
+      "hiring": false,
+      "contact": true,
+      "synthetic": true
+    }
+  ],
+  "verified": true
+}

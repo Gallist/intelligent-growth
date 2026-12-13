@@ -1,0 +1,8 @@
+{
+  "shot_count": 89,
+  "review_frames_per_version": 178,
+  "review_frames_total": 356,
+  "freeze_spans": 54,
+  "shots_requiring_motion_revision": 45,
+  "speech_during_freeze_seconds": 167.11
+}

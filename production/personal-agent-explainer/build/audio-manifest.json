@@ -1,0 +1,32 @@
+[
+  {
+    "id": "scene-01",
+    "file": "audio/scene-01.wav",
+    "duration": 13.659208
+  },
+  {
+    "id": "scene-02",
+    "file": "audio/scene-02.wav",
+    "duration": 11.393458
+  },
+  {
+    "id": "scene-03",
+    "file": "audio/scene-03.wav",
+    "duration": 17.978938
+  },
+  {
+    "id": "scene-04",
+    "file": "audio/scene-04.wav",
+    "duration": 12.563396
+  },
+  {
+    "id": "scene-05",
+    "file": "audio/scene-05.wav",
+    "duration": 12.220396
+  },
+  {
+    "id": "scene-06",
+    "file": "audio/scene-06.wav",
+    "duration": 13.228479
+  }
+]

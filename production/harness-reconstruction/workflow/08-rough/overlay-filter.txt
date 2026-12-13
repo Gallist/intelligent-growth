@@ -1,0 +1,1 @@
+[0:v]fps=30,setsar=1[base];[1:v]scale=640:360,setsar=1[orig];[base][orig]overlay=enable='gte(t,4.100000)*lt(t,7.400000)+gte(t,12.833300)*lt(t,15.300000)+gte(t,17.000000)*lt(t,19.666700)+gte(t,26.000000)*lt(t,30.600000)+gte(t,318.067000)*lt(t,331.200000)+gte(t,401.833000)*lt(t,421.628005)':shortest=1[out]
