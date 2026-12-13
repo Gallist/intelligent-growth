@@ -1,0 +1,155 @@
+{
+  "video": "$HOME/visual-video/outputs/codex-V3.mp4",
+  "duration": 79.521029,
+  "planned_duration": 79.50000000000001,
+  "decode_passed": true,
+  "lufs": -15.6,
+  "true_peak_dbtp": -0.9,
+  "frames": [
+    {
+      "file": "$HOME/visual-video/reviews/codex-V3-native/s00-mid-2.050.jpg",
+      "segment": 0,
+      "kind": "mid",
+      "time": 2.05
+    },
+    {
+      "file": "$HOME/visual-video/reviews/codex-V3-native/s01-mid-8.550.jpg",
+      "segment": 1,
+      "kind": "mid",
+      "time": 8.55
+    },
+    {
+      "file": "$HOME/visual-video/reviews/codex-V3-native/s02-mid-15.717.jpg",
+      "segment": 2,
+      "kind": "mid",
+      "time": 15.716666666666667
+    },
+    {
+      "file": "$HOME/visual-video/reviews/codex-V3-native/s03-mid-20.383.jpg",
+      "segment": 3,
+      "kind": "mid",
+      "time": 20.383333333333333
+    },
+    {
+      "file": "$HOME/visual-video/reviews/codex-V3-native/s04-mid-27.483.jpg",
+      "segment": 4,
+      "kind": "mid",
+      "time": 27.483333333333334
+    },
+    {
+      "file": "$HOME/visual-video/reviews/codex-V3-native/s04-0-after-22.433.jpg",
+      "segment": 4,
+      "kind": "0-after",
+      "time": 22.433333333333334
+    },
+    {
+      "file": "$HOME/visual-video/reviews/codex-V3-native/s04-1-before-24.873.jpg",
+      "segment": 4,
+      "kind": "1-before",
+      "time": 24.87333333333333
+    },
+    {
+      "file": "$HOME/visual-video/reviews/codex-V3-native/s04-1-after-25.073.jpg",
+      "segment": 4,
+      "kind": "1-after",
+      "time": 25.073333333333334
+    },
+    {
+      "file": "$HOME/visual-video/reviews/codex-V3-native/s04-2-before-27.053.jpg",
+      "segment": 4,
+      "kind": "2-before",
+      "time": 27.05333333333333
+    },
+    {
+      "file": "$HOME/visual-video/reviews/codex-V3-native/s04-2-after-27.253.jpg",
+      "segment": 4,
+      "kind": "2-after",
+      "time": 27.253333333333334
+    },
+    {
+      "file": "$HOME/visual-video/reviews/codex-V3-native/s04-3-before-30.553.jpg",
+      "segment": 4,
+      "kind": "3-before",
+      "time": 30.55333333333333
+    },
+    {
+      "file": "$HOME/visual-video/reviews/codex-V3-native/s04-3-after-30.753.jpg",
+      "segment": 4,
+      "kind": "3-after",
+      "time": 30.753333333333334
+    },
+    {
+      "file": "$HOME/visual-video/reviews/codex-V3-native/s05-mid-36.883.jpg",
+      "segment": 5,
+      "kind": "mid",
+      "time": 36.88333333333333
+    },
+    {
+      "file": "$HOME/visual-video/reviews/codex-V3-native/s06-mid-48.300.jpg",
+      "segment": 6,
+      "kind": "mid",
+      "time": 48.3
+    },
+    {
+      "file": "$HOME/visual-video/reviews/codex-V3-native/s07-mid-63.183.jpg",
+      "segment": 7,
+      "kind": "mid",
+      "time": 63.18333333333334
+    },
+    {
+      "file": "$HOME/visual-video/reviews/codex-V3-native/s08-mid-72.217.jpg",
+      "segment": 8,
+      "kind": "mid",
+      "time": 72.21666666666667
+    },
+    {
+      "file": "$HOME/visual-video/reviews/codex-V3-native/s09-mid-76.517.jpg",
+      "segment": 9,
+      "kind": "mid",
+      "time": 76.51666666666668
+    },
+    {
+      "file": "$HOME/visual-video/reviews/codex-V3-native/s09-0-after-73.633.jpg",
+      "segment": 9,
+      "kind": "0-after",
+      "time": 73.63333333333334
+    },
+    {
+      "file": "$HOME/visual-video/reviews/codex-V3-native/s09-1-before-75.933.jpg",
+      "segment": 9,
+      "kind": "1-before",
+      "time": 75.93333333333335
+    },
+    {
+      "file": "$HOME/visual-video/reviews/codex-V3-native/s09-1-after-76.133.jpg",
+      "segment": 9,
+      "kind": "1-after",
+      "time": 76.13333333333334
+    },
+    {
+      "file": "$HOME/visual-video/reviews/codex-V3-native/s09-2-before-77.033.jpg",
+      "segment": 9,
+      "kind": "2-before",
+      "time": 77.03333333333335
+    },
+    {
+      "file": "$HOME/visual-video/reviews/codex-V3-native/s09-2-after-77.233.jpg",
+      "segment": 9,
+      "kind": "2-after",
+      "time": 77.23333333333333
+    },
+    {
+      "file": "$HOME/visual-video/reviews/codex-V3-native/s09-3-before-78.193.jpg",
+      "segment": 9,
+      "kind": "3-before",
+      "time": 78.19333333333336
+    },
+    {
+      "file": "$HOME/visual-video/reviews/codex-V3-native/s09-3-after-78.393.jpg",
+      "segment": 9,
+      "kind": "3-after",
+      "time": 78.39333333333335
+    }
+  ],
+  "note": "Automated extraction and decode; actual image review required separately."
+}

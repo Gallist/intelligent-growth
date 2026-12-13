@@ -1,0 +1,11 @@
+{
+ "n": 2,
+ "final": true,
+ "case": "03-1104-痛苦越深越好",
+ "src": "202416cd140f0aab5301ca7394b1f133bb6fd22c0028533615f46c15a475432d",
+ "sheets": "aa57bc829e6cfc22c6a58df1322c453bd51f4db28d4b41b005d6695af206a9da",
+ "defects": 1,
+ "tool": "view_image",
+ "md": "9165ab8409592741a9f89fcb1bb279c40b733bceec34b5a6d8fe386f0c8e75a7",
+ "compare": "2a1a390630b46a49e53cbadbdc43944ff708a76ae8248d964758a5cab2d55fb1"
+}

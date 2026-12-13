@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/launch/title.gif" width="100%" alt="SenseNova 6.8 Code2Video">
+<img src="media/launch/title.gif" width="100%" alt="SenseNova 6.8 Code2Video">
 
 # SenseNova 6.8 Code2Video
 
@@ -10,11 +10,11 @@
 
 **简体中文** · [English](README.md)
 
-<a href="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/launch/sensenova_codevideo_launch_film.mp4"><img src="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/launch/sensenova_codevideo_launch_film.gif" width="100%" alt="SenseNova 6.8 Code2Video 发布宣传片"></a>
+<a href="media/launch/sensenova_codevideo_launch_film.mp4"><img src="media/launch/sensenova_codevideo_launch_film.gif" width="100%" alt="SenseNova 6.8 Code2Video 发布宣传片"></a>
 
-**[▶ 观看 90 秒发布宣传片](https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/launch/sensenova_codevideo_launch_film.mp4)** &nbsp;·&nbsp; **[🤗 Hugging Face][hf]**
+**[▶ 观看 90 秒发布宣传片](media/launch/sensenova_codevideo_launch_film.mp4)** &nbsp;·&nbsp; **[🤗 Hugging Face][hf]**
 
-<sub>宣传片由 SenseNova 6.8 Code2Video 制作，片中出现的所有视频也都由 SenseNova 6.8 Code2Video 制作，完整影片见 <a href="https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video/tree/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/showcase">上游展示目录</a>。</sub>
+<sub>宣传片由 SenseNova 6.8 Code2Video 制作，片中出现的所有视频也都由 SenseNova 6.8 Code2Video 制作，完整影片见 <a href="media/showcase/"><code>media/showcase/</code></a>。</sub>
 
 </div>
 
@@ -56,13 +56,13 @@
 
 ## 🎬 作品展示
 
-<img src="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/launch/wall.gif" width="100%" alt="SenseNova 6.8 Code2Video 制作的九支影片">
+<img src="media/launch/wall.gif" width="100%" alt="SenseNova 6.8 Code2Video 制作的九支影片">
 
 <div align="center">
 
-<a href="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/showcase/forest_landslide.mp4">森林下的滑坡</a> · <a href="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/showcase/fourier_light_painting.mp4">傅立叶光绘</a> · <a href="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/showcase/signal_noise_shape.mp4">信号与噪声</a><br>
-<a href="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/showcase/paper_and_ink_bookshop.mp4">纸与墨</a> · <a href="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/showcase/clock_clock.mp4">时钟之钟</a> · <a href="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/showcase/golden_spiral_sunflower.mp4">黄金螺旋与向日葵</a><br>
-<a href="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/showcase/paper_sea.mp4">纸之海</a> · <a href="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/showcase/a_to_z.mp4">A to Z</a> · <a href="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/showcase/robot_night_lamp.mp4">机器人与小夜灯</a>
+<a href="media/showcase/forest_landslide.mp4">森林下的滑坡</a> · <a href="media/showcase/fourier_light_painting.mp4">傅立叶光绘</a> · <a href="media/showcase/signal_noise_shape.mp4">信号与噪声</a><br>
+<a href="media/showcase/paper_and_ink_bookshop.mp4">纸与墨</a> · <a href="media/showcase/clock_clock.mp4">时钟之钟</a> · <a href="media/showcase/golden_spiral_sunflower.mp4">黄金螺旋与向日葵</a><br>
+<a href="media/showcase/paper_sea.mp4">纸之海</a> · <a href="media/showcase/a_to_z.mp4">A to Z</a> · <a href="media/showcase/robot_night_lamp.mp4">机器人与小夜灯</a>
 
 <sub>点击片名观看带声音的完整影片。</sub>
 
@@ -78,9 +78,9 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/launch/departures_v1.mp4"><img src="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/launch/departures_v1.gif" width="100%" alt="第一版"></a><br><b>第一版</b><br><sub>聚光灯下的暗色翻牌屏</sub></td>
-<td align="center" valign="top" width="33%"><a href="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/launch/departures_v2.mp4"><img src="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/launch/departures_v2.gif" width="100%" alt="第二轮修改"></a><br><b>第二轮修改</b><br><sub>换成明亮的粉彩酒店大堂</sub></td>
-<td align="center" valign="top" width="33%"><a href="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/launch/departures_v3.mp4"><img src="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/launch/departures_v3.gif" width="100%" alt="第三轮修改"></a><br><b>第三轮修改</b><br><sub>加入飞过的飞机和拖着行李的旅客</sub></td>
+<td align="center" valign="top" width="33%"><a href="media/launch/departures_v1.mp4"><img src="media/launch/departures_v1.gif" width="100%" alt="第一版"></a><br><b>第一版</b><br><sub>聚光灯下的暗色翻牌屏</sub></td>
+<td align="center" valign="top" width="33%"><a href="media/launch/departures_v2.mp4"><img src="media/launch/departures_v2.gif" width="100%" alt="第二轮修改"></a><br><b>第二轮修改</b><br><sub>换成明亮的粉彩酒店大堂</sub></td>
+<td align="center" valign="top" width="33%"><a href="media/launch/departures_v3.mp4"><img src="media/launch/departures_v3.gif" width="100%" alt="第三轮修改"></a><br><b>第三轮修改</b><br><sub>加入飞过的飞机和拖着行李的旅客</sub></td>
 </tr>
 </table>
 

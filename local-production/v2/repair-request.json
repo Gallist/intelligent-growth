@@ -1,0 +1,12 @@
+{
+  "model": "SenseNova-6.8-Code2Video",
+  "messages": [
+    {
+      "role": "user",
+      "content": "修正以下JSON，只输出完整JSON。根segments，每段必须都有source_start/source_end/headline/visual_kind/visual_labels，即talking_head也需visual_labels:[]。图卡可加label_times。同原片0–81.455顺序，标题<=12字。审稿问题尚未解决：原片13.58–19.00“很多人傻了，这还有关系？肯定喜欢什么做什么”误区桥梁仍全删；请选择一段完整保留使递进有对照。你现在三图卡总24.98秒/74.08=33.7%，不是人物主导约82%风格，选择两处最有解释价值的图卡，其余改真人，不只机械凑数。语义图卡要对应口播：数学23.38，工程师26.02，算法28.20；经历75.50、作品78.00、珍珠79.10、项链80.26。图文69.98才开始讲，不可提前把相关节点全亮。请自行取舍修正，返回完整所有段。\n{\n  \"segments\": [\n    {\n      \"source_start\": 0.0,\n      \"source_end\": 4.1,\n      \"headline\": \"频繁跳槽，复利断裂\",\n      \"visual_kind\": \"talking_head\"\n    },\n    {\n      \"source_start\": 4.3,\n      \"source_end\": 13.2,\n      \"headline\": \"超级作品与专业关系\",\n      \"visual_kind\": \"talking_head\"\n    },\n    {\n      \"source_start\": 19.24,\n      \"source_end\": 23.15,\n      \"headline\": \"牛人：六件事递进\",\n      \"visual_kind\": \"talking_head\"\n    },\n    {\n      \"source_start\": 23.38,\n      \"source_end\": 31.7,\n      \"headline\": \"从数学到算法平台\",\n      \"visual_kind\": \"chain\",\n      \"visual_labels\": [\n        \"大学数学\",\n        \"大厂工程师\",\n        \"算法平台\"\n      ],\n      \"label_times\": [\n        0.0,\n        2.64,\n        4.82\n      ]\n    },\n    {\n      \"source_start\": 31.7,\n      \"source_end\": 43.65,\n      \"headline\": \"创业产品与用户聚焦\",\n      \"visual_kind\": \"talking_head\"\n    },\n    {\n      \"source_start\": 43.84,\n      \"source_end\": 53.15,\n      \"headline\": \"张一鸣王兴黄峥\",\n      \"visual_kind\": \"talking_head\"\n    },\n    {\n      \"source_start\": 53.32,\n      \"source_end\": 64.25,\n      \"headline\": \"大厂到连续创业\",\n      \"visual_kind\": \"talking_head\"\n    },\n    {\n      \"source_start\": 64.52,\n      \"source_end\": 72.55,\n      \"headline\": \"抖音：图文进化视频\",\n      \"visual_kind\": \"chain\",\n      \"visual_labels\": [\n        \"头条分发算法\",\n        \"图文内容\",\n        \"视频内容\"\n      ],\n      \"label_times\": [\n        0.0,\n        2.5,\n        5.5\n      ]\n    },\n    {\n      \"source_start\": 72.82,\n      \"source_end\": 81.45,\n      \"headline\": \"经历当珍珠连项链\",\n      \"visual_kind\": \"chain\",\n      \"visual_labels\": [\n        \"经历\",\n        \"作品\",\n        \"珍珠\",\n        \"项链\"\n      ],\n      \"label_times\": [\n        0.0,\n        5.18,\n        6.28,\n        7.44\n      ]\n    }\n  ]\n}"
+    }
+  ],
+  "temperature": 0.1,
+  "max_tokens": 1400,
+  "stream": false
+}

@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"segments\": [\n    {\n      \"source_start\": 0.0,\n      \"source_end\": 4.1,\n      \"headline\": \"频繁跳槽，复利断裂\",\n      \"visual_kind\": \"talking_head\",\n      \"visual_labels\": []\n    },\n    {\n      \"source_start\": 4.3,\n      \"source_end\": 13.2,\n      \"headline\": \"超级作品与专业关系\",\n      \"visual_kind\": \"talking_head\",\n      \"visual_labels\": []\n    },\n    {\n      \"source_start\": 13.58,\n      \"source_end\": 19.0,\n      \"headline\": \"误区：喜欢什么做什么\",\n      \"visual_kind\": \"talking_head\",\n      \"visual_labels\": []\n    },\n    {\n      \"source_start\": 19.24,\n      \"source_end\": 23.15,\n      \"headline\": \"牛人：六件事递进\",\n      \"visual_kind\": \"talking_head\",\n      \"visual_labels\": []\n    },\n    {\n      \"source_start\": 23.38,\n      \"source_end\": 31.7,\n      \"headline\": \"从数学到算法平台\",\n      \"visual_kind\": \"chain\",\n      \"visual_labels\": [\n        \"大学数学\",\n        \"大厂工程师\",\n        \"算法平台\"\n      ],\n      \"label_times\": [\n        0.0,\n        2.64,\n        4.82\n      ]\n    },\n    {\n      \"source_start\": 31.7,\n      \"source_end\": 43.65,\n      \"headline\": \"创业产品与用户聚焦\",\n      \"visual_kind\": \"talking_head\",\n      \"visual_labels\": []\n    },\n    {\n      \"source_start\": 43.84,\n      \"source_end\": 53.15,\n      \"headline\": \"张一鸣王兴黄峥\",\n      \"visual_kind\": \"talking_head\",\n      \"visual_labels\": []\n    },\n    {\n      \"source_start\": 53.32,\n      \"source_end\": 64.25,\n      \"headline\": \"大厂到连续创业\",\n      \"visual_kind\": \"talking_head\",\n      \"visual_labels\": []\n    },\n    {\n      \"source_start\": 64.52,\n      \"source_end\": 69.98,\n      \"headline\": \"抖音：图文进化视频\",\n      \"visual_kind\": \"talking_head\",\n      \"visual_labels\": []\n    },\n    {\n      \"source_start\": 69.98,\n      \"source_end\": 72.55,\n      \"headline\": \"头条分发算法\",\n      \"visual_kind\": \"chain\",\n      \"visual_labels\": [\n        \"头条分发算法\"\n      ],\n      \"label_times\": [\n        0.0\n      ]\n    },\n    {\n      \"source_start\": 72.82,\n      \"source_end\": 81.45,\n      \"headline\": \"经历当珍珠连项链\",\n      \"visual_kind\": \"chain\",\n      \"visual_labels\": [\n        \"经历\",\n        \"作品\",\n        \"珍珠\",\n        \"项链\"\n      ],\n      \"label_times\": [\n        0.0,\n        5.18,\n        6.28,\n        7.44\n      ]\n    }\n  ]\n}"
+      }
+    }
+  ],
+  "created": 1794337785,
+  "model": "SenseNova-6.8-Code2Video",
+  "system_fingerprint": "b12244-d5bbcd1f3",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 822,
+    "prompt_tokens": 943,
+    "total_tokens": 1765,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-UvwEsTrpLn5PnCLtlYsXh0fSWZMg2jtO",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 943,
+    "prompt_ms": 15205.13,
+    "prompt_per_token_ms": 16.124209968186637,
+    "prompt_per_second": 62.01854242614171,
+    "predicted_n": 822,
+    "predicted_ms": 127463.485,
+    "predicted_per_token_ms": 155.25394031668696,
+    "predicted_per_second": 6.441060355442188
+  }
+}

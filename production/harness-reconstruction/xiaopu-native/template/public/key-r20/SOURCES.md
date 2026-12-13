@@ -1,0 +1,3 @@
+# R20 evidence and image provenance
+- Horse bridle: Wilfredor (Wilfredo Rodríguez), 27 December 2022. CC0 1.0. https://commons.wikimedia.org/wiki/File:Head_of_a_dark_horse_with_a_white_blaze_and_a_bridle,_Montreal.jpg . Cropped and graded in the R20 renderer. Independent illustrative photo, not original benchmark footage.
+- DeepSeek V4-Pro GA announcement, August 13 2026. https://api-docs.deepseek.com/zh-cn/news/news260813/ . Local original HTML and actual Chrome screenshot. Only a small source excerpt is incorporated into private educational study, plus an explicitly retypeset headline/date; not a full redistribution of the page.

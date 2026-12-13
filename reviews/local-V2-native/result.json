@@ -1,0 +1,155 @@
+{
+  "video": "$HOME/visual-video/outputs/local-V2.mp4",
+  "duration": 79.521029,
+  "planned_duration": 79.5,
+  "decode_passed": true,
+  "lufs": -15.6,
+  "true_peak_dbtp": -0.9,
+  "frames": [
+    {
+      "file": "$HOME/visual-video/reviews/local-V2-native/s00-mid-2.050.jpg",
+      "segment": 0,
+      "kind": "mid",
+      "time": 2.05
+    },
+    {
+      "file": "$HOME/visual-video/reviews/local-V2-native/s01-mid-8.550.jpg",
+      "segment": 1,
+      "kind": "mid",
+      "time": 8.55
+    },
+    {
+      "file": "$HOME/visual-video/reviews/local-V2-native/s02-mid-15.717.jpg",
+      "segment": 2,
+      "kind": "mid",
+      "time": 15.716666666666667
+    },
+    {
+      "file": "$HOME/visual-video/reviews/local-V2-native/s03-mid-20.383.jpg",
+      "segment": 3,
+      "kind": "mid",
+      "time": 20.383333333333333
+    },
+    {
+      "file": "$HOME/visual-video/reviews/local-V2-native/s04-mid-26.500.jpg",
+      "segment": 4,
+      "kind": "mid",
+      "time": 26.5
+    },
+    {
+      "file": "$HOME/visual-video/reviews/local-V2-native/s04-0-after-22.433.jpg",
+      "segment": 4,
+      "kind": "0-after",
+      "time": 22.433333333333334
+    },
+    {
+      "file": "$HOME/visual-video/reviews/local-V2-native/s04-1-before-24.873.jpg",
+      "segment": 4,
+      "kind": "1-before",
+      "time": 24.87333333333333
+    },
+    {
+      "file": "$HOME/visual-video/reviews/local-V2-native/s04-1-after-25.073.jpg",
+      "segment": 4,
+      "kind": "1-after",
+      "time": 25.073333333333334
+    },
+    {
+      "file": "$HOME/visual-video/reviews/local-V2-native/s04-2-before-27.053.jpg",
+      "segment": 4,
+      "kind": "2-before",
+      "time": 27.05333333333333
+    },
+    {
+      "file": "$HOME/visual-video/reviews/local-V2-native/s04-2-after-27.253.jpg",
+      "segment": 4,
+      "kind": "2-after",
+      "time": 27.253333333333334
+    },
+    {
+      "file": "$HOME/visual-video/reviews/local-V2-native/s05-mid-36.633.jpg",
+      "segment": 5,
+      "kind": "mid",
+      "time": 36.633333333333326
+    },
+    {
+      "file": "$HOME/visual-video/reviews/local-V2-native/s06-mid-47.250.jpg",
+      "segment": 6,
+      "kind": "mid",
+      "time": 47.24999999999999
+    },
+    {
+      "file": "$HOME/visual-video/reviews/local-V2-native/s07-mid-57.367.jpg",
+      "segment": 7,
+      "kind": "mid",
+      "time": 57.36666666666666
+    },
+    {
+      "file": "$HOME/visual-video/reviews/local-V2-native/s08-mid-65.567.jpg",
+      "segment": 8,
+      "kind": "mid",
+      "time": 65.56666666666666
+    },
+    {
+      "file": "$HOME/visual-video/reviews/local-V2-native/s09-mid-69.583.jpg",
+      "segment": 9,
+      "kind": "mid",
+      "time": 69.58333333333333
+    },
+    {
+      "file": "$HOME/visual-video/reviews/local-V2-native/s09-0-after-68.400.jpg",
+      "segment": 9,
+      "kind": "0-after",
+      "time": 68.39999999999999
+    },
+    {
+      "file": "$HOME/visual-video/reviews/local-V2-native/s10-mid-75.183.jpg",
+      "segment": 10,
+      "kind": "mid",
+      "time": 75.18333333333334
+    },
+    {
+      "file": "$HOME/visual-video/reviews/local-V2-native/s10-0-after-70.967.jpg",
+      "segment": 10,
+      "kind": "0-after",
+      "time": 70.96666666666665
+    },
+    {
+      "file": "$HOME/visual-video/reviews/local-V2-native/s10-1-before-75.947.jpg",
+      "segment": 10,
+      "kind": "1-before",
+      "time": 75.94666666666666
+    },
+    {
+      "file": "$HOME/visual-video/reviews/local-V2-native/s10-1-after-76.147.jpg",
+      "segment": 10,
+      "kind": "1-after",
+      "time": 76.14666666666665
+    },
+    {
+      "file": "$HOME/visual-video/reviews/local-V2-native/s10-2-before-77.047.jpg",
+      "segment": 10,
+      "kind": "2-before",
+      "time": 77.04666666666667
+    },
+    {
+      "file": "$HOME/visual-video/reviews/local-V2-native/s10-2-after-77.247.jpg",
+      "segment": 10,
+      "kind": "2-after",
+      "time": 77.24666666666666
+    },
+    {
+      "file": "$HOME/visual-video/reviews/local-V2-native/s10-3-before-78.207.jpg",
+      "segment": 10,
+      "kind": "3-before",
+      "time": 78.20666666666666
+    },
+    {
+      "file": "$HOME/visual-video/reviews/local-V2-native/s10-3-after-78.407.jpg",
+      "segment": 10,
+      "kind": "3-after",
+      "time": 78.40666666666665
+    }
+  ],
+  "note": "Automated extraction and decode; actual image review required separately."
+}

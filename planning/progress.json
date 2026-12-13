@@ -1,0 +1,39 @@
+{
+  "reference": "downloaded and verified; reference/benchmark-analysis.md, style-guide.json, audio-analysis.json",
+  "source": "81.455s source found, source/source-timeline.json",
+  "local_model": "18081 same SenseNova; short task and V1 succeeded; real long-prompt OOM retained; smaller batches work for short structured tasks",
+  "versions": {
+    "codex_V1": "exported, reviewed; USER REJECTED historic sample",
+    "local_V1": "exported, reviewed; USER REJECTED historic sample",
+    "codex_V2": "recovered and re-exported in B native style, reviewed83",
+    "local_V2": "real model response rendered in B native style, reviewed80",
+    "codex_V3": "exported and actual sampled review85; full decode passed",
+    "local_V3": "real model self-repair and patch, exported/reviewed84; full decode passed"
+  },
+  "remaining": [],
+  "skill_update": "video-downloader updated and validated; no cookies saved",
+  "shared_v2_fixes": [
+    "blur instead of solid black subtitle mask",
+    "short-lived headings",
+    "all six labels supported",
+    "semantic label_times",
+    "audio limiter"
+  ],
+  "preview_folder": "试看成片, clearly labelled V1 only",
+  "user_correction": "V1 rejected as visually unlike benchmark. Stop template-video production. First create THREE V3 storyboard variants with actual frames, self-review against benchmark; user does not need to participate. Resume video only after storyboard gate.",
+  "storyboard_status": {
+    "baseline": "six exact benchmark frames measured; actual comparison boards generated",
+    "candidates": "three revised A/B/C produced and visually inspected",
+    "selection": "B closest, static composition passes; A/C rejected as main scheme",
+    "motion_risk": "fixed x360 fails face safety at source9/45sec; x280 correction evidenced at45s; must use source-time crop movement or explanatory shots",
+    "remaining_gate": "light shadow fix and four-state timing board; short dynamic validation before full video",
+    "gate": "B static and actual10.3s original-voice dynamic checked; full renders resumed with source-time crop"
+  },
+  "delivery": "delivery/交付索引与差距报告.md and 交付成片/",
+  "research": "research/feishu/学习与应用.md; access gaps explicit",
+  "limitations": [
+    "No claim of user approval, exact duplication or surpassing benchmark",
+    "Unaccessed linked articles not read",
+    "No independent full real-time ear review; full decode, audio meters, source-clock and caption checks performed"
+  ]
+}

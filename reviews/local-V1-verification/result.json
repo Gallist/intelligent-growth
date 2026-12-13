@@ -1,0 +1,82 @@
+{
+  "video": "$HOME/visual-video/outputs/local-V1.mp4",
+  "decode_exit": 0,
+  "has_audio": true,
+  "duration": 74.066,
+  "clock_duration": 74.06666666666666,
+  "duration_difference": -0.000666666666660376,
+  "lufs": -15.6,
+  "true_peak_dbtp": 0.0,
+  "geometry_warnings": [
+    {
+      "segment": 3,
+      "issue": "estimated title/PIP bounding-box overlap; inspect frame",
+      "line": "从数学到创业：递进关系拆解"
+    }
+  ],
+  "sample_frames": [
+    {
+      "segment": 0,
+      "kind": "mid",
+      "time": 2.05,
+      "path": "$HOME/visual-video/reviews/local-V1-verification/s00-mid-2.050.jpg"
+    },
+    {
+      "segment": 1,
+      "kind": "mid",
+      "time": 8.55,
+      "path": "$HOME/visual-video/reviews/local-V1-verification/s01-mid-8.550.jpg"
+    },
+    {
+      "segment": 2,
+      "kind": "mid",
+      "time": 14.95,
+      "path": "$HOME/visual-video/reviews/local-V1-verification/s02-mid-14.950.jpg"
+    },
+    {
+      "segment": 3,
+      "kind": "mid",
+      "time": 21.066666666666666,
+      "path": "$HOME/visual-video/reviews/local-V1-verification/s03-mid-21.067.jpg"
+    },
+    {
+      "segment": 4,
+      "kind": "mid",
+      "time": 31.200000000000003,
+      "path": "$HOME/visual-video/reviews/local-V1-verification/s04-mid-31.200.jpg"
+    },
+    {
+      "segment": 5,
+      "kind": "mid",
+      "time": 41.81666666666667,
+      "path": "$HOME/visual-video/reviews/local-V1-verification/s05-mid-41.817.jpg"
+    },
+    {
+      "segment": 6,
+      "kind": "mid",
+      "time": 51.93333333333334,
+      "path": "$HOME/visual-video/reviews/local-V1-verification/s06-mid-51.933.jpg"
+    },
+    {
+      "segment": 7,
+      "kind": "mid",
+      "time": 61.41666666666667,
+      "path": "$HOME/visual-video/reviews/local-V1-verification/s07-mid-61.417.jpg"
+    },
+    {
+      "segment": 8,
+      "kind": "mid",
+      "time": 69.75,
+      "path": "$HOME/visual-video/reviews/local-V1-verification/s08-mid-69.750.jpg"
+    }
+  ],
+  "manual_retest": [
+    "black stripe/crop and face clipping",
+    "title legibility / PIP collision",
+    "Chinese semantic wrapping",
+    "chain connected across rows",
+    "progressive reveal synchronized with speech",
+    "caption correctness / audible cut continuity",
+    "complete ending"
+  ]
+}

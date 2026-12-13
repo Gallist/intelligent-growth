@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 import json, pathlib
-ROOT=pathlib.Path(__file__).resolve().parents[1]
+ROOT=pathlib.Path("$HOME/visual-video/production/personal-agent-explainer")
 manifest=json.loads((ROOT/"build/audio-manifest.json").read_text())
 captions=[
 "今天的人工智能，已经能帮你查航班、订酒店、安排日程。\n但如果航班延误、酒店要改、会议要顺延，你敢把后面这一串事都交给它吗？",

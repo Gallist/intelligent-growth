@@ -1,0 +1,52 @@
+{
+ "stage": "package",
+ "case": "03-1104-痛苦越深越好",
+ "style": "behind-word",
+ "items": [
+  {
+   "doc": "skills/behind-word-viz/SKILL.md",
+   "sha256": "5ccb043ce09d8e87a148b58d58d76b89d8fd6d1967d7c48610f31aaac6de1b62",
+   "lines": [
+    52,
+    54,
+    68
+   ]
+  },
+  {
+   "doc": "skills/behind-word-viz/references/style-rules.md",
+   "sha256": "659616adff8fa182795b16ae636d6524eb87003bd9d5d98280f7d6fa285ff38e",
+   "lines": [
+    6,
+    8,
+    17
+   ]
+  },
+  {
+   "doc": "skills/behind-word-viz/references/user-prefs.md",
+   "sha256": "d5489d1249f8a541ad0acd9b5c5dba87b43166d769c99aab956ff5fd657d8024",
+   "lines": [
+    14,
+    57,
+    71
+   ]
+  },
+  {
+   "doc": "skills/behind-word-viz/references/components.md",
+   "sha256": "bf9c292f24129cb0d5359976b14532cce6ab36f6e2c392bb1ad74fb27dd77c3b",
+   "lines": [
+    11,
+    31,
+    41
+   ]
+  },
+  {
+   "doc": "cases/03-1104-痛苦越深越好/src/C6.tsx",
+   "sha256": "ddbfb906b1c8bbc9e860b2cea402a93fd4dde51f329bcf4b9c5c5cceedc0dddd",
+   "lines": [
+    3,
+    4,
+    10
+   ]
+  }
+ ]
+}

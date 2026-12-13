@@ -1,0 +1,17 @@
+{
+  "route": "local SenseNova editorial decision + common Codex renderer",
+  "core_decisions_edited_by_codex": false,
+  "source": "source/source-timeline.json",
+  "model_response": "local-production/v2/repair-response.json",
+  "video": "outputs/local-V2.mp4",
+  "review": "reviews/local-V2.md",
+  "qa": "reviews/local-V2-native/result.json",
+  "tail_recovery": "outputs/local-V2-native-work/recovery.json",
+  "files": {
+    "local-production/v2/plan.json": "1d5691379d4b9e7a34ea3380622f2b5222a97ca8ea075c283aa8030951517639",
+    "local-production/v2/repair-request.json": "53816d27fc589b15b4c1091b25786384a9d4365b7f17507690e3d0658e00df02",
+    "local-production/v2/repair-response.json": "761d2f5c9a1d99b77747f727fd4e2c8db4c78545a1e5afe31ef740eeb3426267",
+    "local-production/v2/native-evidence/renderer-snapshot.py": "956705eaacf952cf7270365c75d5df215606a06c1df83c87b01cb8dd827b84c9",
+    "outputs/local-V2.mp4": "ee9867d985cdd3c50b6087a5e3ca0c629ed4d9b2c07413b99811c8a3809f984f"
+  }
+}

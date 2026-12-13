@@ -1,6 +1,6 @@
 #!/bin/zsh
 set -euo pipefail
-ROOT="$(cd "$(dirname "${0:A}")/.." && pwd)"
+ROOT="$HOME/visual-video/production/personal-agent-explainer"
 FFMPEG="$ROOT/build/binaries/ffmpeg"
 FFPROBE="$ROOT/build/binaries/ffprobe"
 VIDEO="$ROOT/out/final.mp4"

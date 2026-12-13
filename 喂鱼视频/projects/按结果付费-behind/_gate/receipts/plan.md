@@ -1,0 +1,12 @@
+- skills/hook-opening/SKILL.md:9: 或者丢来一条选题/一篇稿子/一段逐字稿说「开头帮我弄一下」时，都用本 skill——哪怕用户没说「钩子」
+- skills/hook-opening/SKILL.md:99: 推荐的 2 版各扩成完整开头包（细则在 `references/opening-package.md`）：
+- skills/hook-opening/SKILL.md:155: - `references/hook-patterns.md` — 六条痒、五个主式 + 扩展式、填空句式、赛道适配、具体性工具、烂大街黑名单。**写（A）之前读。**
+- skills/hook-opening/references/hook-patterns.md:68: | **新奇见闻** | 「我去了 / 见了 / 做了一件别人没见过的事」 | 「我跑遍了云南 8 个寨子，找到一种连茶农都快忘了的老茶。」 | 探访、场景型 IP |
+- skills/hook-opening/references/hook-patterns.md:80: - 点名：「___ 的人都懂，___ 那种感觉」
+- skills/hook-opening/references/hook-patterns.md:126: - AI 腔：「在这个……的时代」「让我们一起……」「不得不说」
+- skills/live-clip/references/selection.md:37: | 损失 | 不这样做会亏什么 | 「你花自己的钱，连试错的成本都不够」 |
+- skills/live-clip/references/selection.md:42: - **3–5 秒说完**，一口气的长度。**优先选原片里连着说的一段**，第一句就是这条要回答的问题或观众的处境；原片里没有，才把一整句前置当冷开场，且必须和主题直接挂钩。**不要用很多碎句拼出一个开头**，也不要挖一个跟主题不挂钩的段子做冷开场（2026-11-14 1114演讲：用户删掉「3000 万」冷开场改用原话「AI有什么东西代替不了？」，长1 六句拼接版被要求「再想想」）。
+- skills/live-clip/references/selection.md:64: 表下面另外列出「不建议用」的段落和理由，再列出「需要你确认」的地方：断档、猜测的词、敏感段。
+- skills/live-clip/references/publish-pack.md:1: # 发布包：标题、封面文字、正文、标签
+- skills/live-clip/references/publish-pack.md:7: 先写清受众和处境，所有文案回答他们心里最关心的那句话。
+- skills/live-clip/references/publish-pack.md:26: 发布时间按自己账号的 2 秒跳出、5 秒完播中位数比较，再决定时段。

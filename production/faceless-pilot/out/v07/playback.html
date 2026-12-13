@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><video id="v" muted playsinline width="960" height="540" src="personal-agent-faceless-v07.mp4" preload="auto"></video><script>
+const v=document.getElementById('v');let started=false,ended=false,frames=0,last=0,maxInterval=0,waits=0,stalls=0,first=null;
+v.addEventListener('playing',()=>{started=true});v.addEventListener('waiting',()=>{if(started&&!v.ended)waits++});v.addEventListener('stalled',()=>{if(started&&!v.ended)stalls++});v.addEventListener('ended',()=>ended=true);
+function cb(_,m){frames++;if(first===null)first=m.mediaTime;else maxInterval=Math.max(maxInterval,m.mediaTime-last);last=m.mediaTime;if(!v.ended)v.requestVideoFrameCallback(cb)}
+window.run=async()=>{v.currentTime=0;v.requestVideoFrameCallback(cb);await v.play();return true};
+window.result=()=>({ended:v.ended,mediaTime:v.currentTime,duration:v.duration,frames,quality:v.getVideoPlaybackQuality().totalVideoFrames,dropped:v.getVideoPlaybackQuality().droppedVideoFrames,waits,stalls,maxMediaInterval:maxInterval,rate:v.playbackRate,muted:v.muted});
+</script>

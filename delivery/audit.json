@@ -1,0 +1,89 @@
+{
+  "status": "six_exports_verified",
+  "limitations": [
+    "Subjective scores are not user acceptance",
+    "V1 was rejected; retained as historical iteration",
+    "No independent full real-time listening; complete media decode and source-clock/caption checks performed",
+    "Exact photography and unverified viewer performance not replicated"
+  ],
+  "versions": [
+    {
+      "route": "codex",
+      "version": 1,
+      "file": "$HOME/visual-video/outputs/codex-V1.mp4",
+      "bytes": 21776027,
+      "sha256": "6937b2d45b0b04199f2db00d9d85e1f15f4206bb0fae540c7e257903b6d6d70d",
+      "duration": 79.266667,
+      "frames": "2378",
+      "audio_duration": "79.266000",
+      "decode_passed": true,
+      "review": "$HOME/visual-video/reviews/codex-V1.md",
+      "plan": "$HOME/visual-video/codex-production/v1/plan.json"
+    },
+    {
+      "route": "codex",
+      "version": 2,
+      "file": "$HOME/visual-video/outputs/codex-V2.mp4",
+      "bytes": 26402736,
+      "sha256": "9a820949ad918515a70841d2cb40e7eda92c9cd66ee31952857904deab85ebd2",
+      "duration": 79.287696,
+      "frames": "2378",
+      "audio_duration": "79.287667",
+      "decode_passed": true,
+      "review": "$HOME/visual-video/reviews/codex-V2.md",
+      "plan": "$HOME/visual-video/codex-production/v2/plan.json"
+    },
+    {
+      "route": "codex",
+      "version": 3,
+      "file": "$HOME/visual-video/outputs/codex-V3.mp4",
+      "bytes": 26518227,
+      "sha256": "2391458baea044bd6b4c76a8284f1949e35da56604ee28524d57c05b37c05f9f",
+      "duration": 79.521029,
+      "frames": "2385",
+      "audio_duration": "79.510667",
+      "decode_passed": true,
+      "review": "$HOME/visual-video/reviews/codex-V3.md",
+      "plan": "$HOME/visual-video/codex-production/v3/plan.json"
+    },
+    {
+      "route": "local",
+      "version": 1,
+      "file": "$HOME/visual-video/outputs/local-V1.mp4",
+      "bytes": 21591889,
+      "sha256": "5bcd196cebf7e7bfc46c85f1ed73d31e53981c6a9a67b3915e7dd2619118f526",
+      "duration": 74.066,
+      "frames": "2221",
+      "audio_duration": "74.066000",
+      "decode_passed": true,
+      "review": "$HOME/visual-video/reviews/local-V1.md",
+      "plan": "$HOME/visual-video/local-production/v1/plan.json"
+    },
+    {
+      "route": "local",
+      "version": 2,
+      "file": "$HOME/visual-video/outputs/local-V2.mp4",
+      "bytes": 25360862,
+      "sha256": "ee9867d985cdd3c50b6087a5e3ca0c629ed4d9b2c07413b99811c8a3809f984f",
+      "duration": 79.521029,
+      "frames": "2385",
+      "audio_duration": "79.521000",
+      "decode_passed": true,
+      "review": "$HOME/visual-video/reviews/local-V2.md",
+      "plan": "$HOME/visual-video/local-production/v2/plan.json"
+    },
+    {
+      "route": "local",
+      "version": 3,
+      "file": "$HOME/visual-video/outputs/local-V3.mp4",
+      "bytes": 25997971,
+      "sha256": "0c25f9a2b59e3d5965b66cca8a7089c4d7bb6e919fddb2040db0d2fc085b245f",
+      "duration": 79.021029,
+      "frames": "2370",
+      "audio_duration": "79.017333",
+      "decode_passed": true,
+      "review": "$HOME/visual-video/reviews/local-V3.md",
+      "plan": "$HOME/visual-video/local-production/v3/plan.json"
+    }
+  ]
+}

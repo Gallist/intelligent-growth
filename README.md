@@ -1,22 +1,34 @@
 # 智能增长 · Intelligent Growth
 
-面向 AI 原生内容生产的开源工程，覆盖标杆研究、脚本拆解、代码视频、动效组件、自动质检和迭代复盘。
+AI 原生内容生产的完整公开归档，覆盖标杆研究、脚本与分镜、代码视频、Remotion/Three.js 动效、自动质检、成片迭代和复盘。
 
-本仓库公开可复用的代码、工程结构与流程文档。原始视频、真人音画、第三方参考素材、私有逐字稿、内部日志和本机恢复数据保留在私有归档中，不随本仓库发布。
+仓库包含 640 个视频画面、6,000 多个工程文件、研究资料、生产工具和不同阶段的成片。所有视频已移除音轨，文件元数据也已清理。
 
-## 项目结构
+## 公开范围
+
+- 保留全部视频画面、图片、模型、组件、脚本、研究资料和成片版本。
+- 移除原始录音、克隆声线、独立音频、语音转写和逐条语音时间数据。
+- 移除内部日志、登录页面快照、个人账号链接、本机绝对路径和设备信息。
+- 第三方代码、字体、网页快照、标杆素材和 Skills 包继续适用其原始许可证。
+
+## 工程地图
 
 | 路径 | 内容 |
 | --- | --- |
-| `production/personal-agent-explainer/` | Personal Agent 知识视频，包含脚本、分镜、Remotion/Three.js 组件和时间轴 |
-| `production/harness-reconstruction/` | Harness 标杆研究、模块化重建、渲染工具和逐轮质检记录 |
+| `production/personal-agent-explainer/` | Personal Agent 知识视频，包含脚本、分镜、声音设计、Remotion 与 Three.js 组件 |
+| `production/harness-reconstruction/` | Harness 标杆逆向、模块化重建、渲染工具和逐轮质检 |
 | `production/faceless-explainer/` | 不露脸知识视频的生产约定与声音工作流 |
 | `production/faceless-pilot/` | 不露脸试片的渲染、字幕、音频处理和 QA 脚本 |
-| `docs/` | 复现方式、素材边界和工程说明 |
+| `benchmarks/` | 标杆研究、切点数据、抽帧和逆向记录 |
+| `codex-production/`、`local-production/` | Codex 与本地模型的渲染方案和验证记录 |
+| `outputs/`、`交付成片/`、`试看成片/` | 历史迭代与交付版本 |
+| `reference/`、`research/`、`reviews/` | 参考资料、研究记录和版本审阅 |
+| `render/`、`storyboards/`、`work/` | 渲染实验、分镜和生产过程 |
+| `喂鱼视频/` | 第三方 AI 剪辑 Skills 包，按 `CC BY-NC-SA 4.0` 使用 |
 
 ## 快速开始
 
-需要 Node.js 20+、npm、FFmpeg/FFprobe 和 Python 3.10+。部分镜头依赖未公开的授权素材，运行前请阅读 [复现与素材边界](docs/REPRODUCE.md)。
+需要 Node.js 20+、npm、FFmpeg/FFprobe 和 Python 3.10+。
 
 ```bash
 cd production/harness-reconstruction/xiaopu-native/template
@@ -31,7 +43,7 @@ npm run studio
 npm run render
 ```
 
-Personal Agent 工程使用相同结构：
+Personal Agent 工程：
 
 ```bash
 cd production/personal-agent-explainer
@@ -39,30 +51,24 @@ npm install
 npm run preview
 ```
 
+更多环境与素材说明见 [复现指南](docs/REPRODUCE.md)。
+
+## 视频与音频
+
+仓库中的视频保留画面和原始编码，音轨已全部移除。若要在本地恢复有声版本，请使用自己的旁白、音乐和音效重新渲染。
+
 ## 工程原则
 
-- 以真实标杆和实际成片驱动迭代，同时保留事实、推断和主观判断的边界。
-- 先确定叙事结构与声音时间轴，再制作动画，避免用估算时长代替真实音频。
-- 每轮记录可复现输入、渲染结果、解码结果、黑帧与冻结检测，以及尚未通过的验收项。
-- 代码、文案、视觉组件和素材分别管理。未确认授权的媒体不进入公开仓库。
+- 以真实标杆和实际成片驱动迭代，同时区分事实、推断和主观判断。
+- 先确定叙事结构与声音时间轴，再制作动画。
+- 每轮记录输入、渲染结果、解码结果、黑帧与冻结检测，以及尚未通过的验收项。
+- 代码、文案、视觉组件和媒体分别管理。
 - 复用组件时保留来源、许可证和变更记录。
-
-## 素材与隐私边界
-
-公开版不包含以下内容：
-
-- 640 个历史视频与成片归档。
-- 真人原声、人像、原始录音、逐字稿和声纹样本。
-- 第三方标杆视频、截图、联系表和来源不明的图片。
-- 内部日志、个人 Notion 链接、本机绝对路径和临时工作文件。
-- `喂鱼视频` 第三方 Skills 包。该项目由喂鱼（sakuraoxo）以 `CC BY-NC-SA 4.0` 发布，请从其上游仓库获取。
-
-字体文件按各自许可证保留，详见 [第三方声明](THIRD_PARTY_NOTICES.md)。
 
 ## 参与贡献
 
-提交前请阅读 [贡献指南](CONTRIBUTING.md)。不要提交私人媒体、密钥、本机路径或未确认授权的第三方素材。
+提交前请阅读 [贡献指南](CONTRIBUTING.md)。不要提交私人音频、账号信息、本机路径或未确认授权的素材。
 
 ## 许可证
 
-本项目原创代码与文档采用 [MIT License](LICENSE)。第三方代码、字体和依赖继续适用其原始许可证，详见 [第三方声明](THIRD_PARTY_NOTICES.md)。
+本项目原创代码与文档采用 [MIT License](LICENSE)。第三方代码、字体、网页快照、媒体和 Skills 包继续适用各自许可证，详见 [第三方声明](THIRD_PARTY_NOTICES.md)。

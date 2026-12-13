@@ -1,0 +1,106 @@
+{
+  "segments": [
+    {
+      "source_start": 0.0,
+      "source_end": 4.1,
+      "headline": "频繁跳槽，复利断裂",
+      "visual_kind": "talking_head",
+      "visual_labels": []
+    },
+    {
+      "source_start": 4.3,
+      "source_end": 13.2,
+      "headline": "超级作品与专业关系",
+      "visual_kind": "talking_head",
+      "visual_labels": []
+    },
+    {
+      "source_start": 13.58,
+      "source_end": 19.0,
+      "headline": "误区：喜欢什么做什么",
+      "visual_kind": "talking_head",
+      "visual_labels": []
+    },
+    {
+      "source_start": 19.24,
+      "source_end": 23.15,
+      "headline": "牛人：六件事递进",
+      "visual_kind": "talking_head",
+      "visual_labels": []
+    },
+    {
+      "source_start": 23.38,
+      "source_end": 31.7,
+      "headline": "从数学到算法平台",
+      "visual_kind": "chain",
+      "visual_labels": [
+        "大学数学",
+        "大厂工程师",
+        "算法平台"
+      ],
+      "label_times": [
+        0.0,
+        2.64,
+        4.82
+      ]
+    },
+    {
+      "source_start": 31.7,
+      "source_end": 43.65,
+      "headline": "创业产品与用户聚焦",
+      "visual_kind": "talking_head",
+      "visual_labels": []
+    },
+    {
+      "source_start": 43.84,
+      "source_end": 53.15,
+      "headline": "张一鸣王兴黄峥",
+      "visual_kind": "talking_head",
+      "visual_labels": []
+    },
+    {
+      "source_start": 53.32,
+      "source_end": 64.25,
+      "headline": "大厂到连续创业",
+      "visual_kind": "talking_head",
+      "visual_labels": []
+    },
+    {
+      "source_start": 64.52,
+      "source_end": 69.98,
+      "headline": "抖音：图文进化视频",
+      "visual_kind": "talking_head",
+      "visual_labels": []
+    },
+    {
+      "source_start": 69.98,
+      "source_end": 72.55,
+      "headline": "头条分发算法",
+      "visual_kind": "chain",
+      "visual_labels": [
+        "头条分发算法"
+      ],
+      "label_times": [
+        0.0
+      ]
+    },
+    {
+      "source_start": 72.82,
+      "source_end": 81.45,
+      "headline": "经历当珍珠连项链",
+      "visual_kind": "chain",
+      "visual_labels": [
+        "经历",
+        "作品",
+        "珍珠",
+        "项链"
+      ],
+      "label_times": [
+        0.0,
+        5.18,
+        6.28,
+        7.44
+      ]
+    }
+  ]
+}

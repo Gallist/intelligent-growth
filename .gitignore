@@ -13,12 +13,7 @@ __pycache__/
 *.sqlite3
 .cache/
 dist/
-out/
 voice-private/
-*.mp4
-*.mkv
-*.mov
-*.webm
 *.wav
 *.aiff
 *.aif

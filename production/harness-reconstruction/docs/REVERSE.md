@@ -1,7 +1,7 @@
 # Harness 原片｜逆向工程 V0.1
 
 原始链接：https://www.douyin.com/video/7711408180730858762
-本地源文件：私有素材目录中的 `benchmarks/xiaopu-harness-2026-11-24/xiaopu-harness.mp4`
+本地源文件：$HOME/visual-video/benchmarks/xiaopu-harness-2026-11-24/xiaopu-harness.mp4
 规格：1920×1080 / 30fps / 421.628秒。141张三秒抽帧；115个scene>0.19候选点（不等于镜头数）。以原音轨为时钟；ASR 有误识别，不直接作字幕真源。
 
 ## 核心规律
@@ -44,7 +44,7 @@
 |401.833–421.628005|作者总结|原始露脸口播及既有画面保留；需确认末尾边界。|source clip|待精标|
 
 ## 证据与限制
-- 三秒联系表与切换候选点位于私有素材目录中的 `benchmarks/xiaopu-harness-2026-11-24/reverse`；精确镜头边界、采访片段及字幕需逐帧检查。
+- 三秒联系表与切换候选点位于 $HOME/visual-video/benchmarks/xiaopu-harness-2026-11-24/reverse；精确镜头边界、采访片段及字幕需逐帧检查。
 - 原文候选 LangChain：https://www.langchain.com/blog/the-anatomy-of-an-agent-harness 。其他文档/3D素材尚未逐项查证或下载。
 - 开源工具来源：https://github.com/xiaopu-ai/xiaopu-motion-generator 。组件映射是工程选择，不是已证实作者使用的具体实现。
 - 内部学习副本；不公开上传含他人原声和真人画面的练习版本。

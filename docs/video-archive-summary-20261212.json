@@ -1,0 +1,12 @@
+{
+  "video_total": 640,
+  "video_archived": 640,
+  "video_bytes": 1850733666,
+  "unique_video_bytes": 1572968117,
+  "all_inventory": 7069,
+  "all_archived": 6545,
+  "excluded": {
+    "standalone voice/audio or private-reference material": 524
+  },
+  "batches": 17
+}

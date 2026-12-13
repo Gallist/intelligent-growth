@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"segments\": [\n    {\n      \"source_start\": 0,\n      \"source_end\": 4.1,\n      \"headline\": \"五年跳三回，难成复利\",\n      \"visual_kind\": \"talking_head\",\n      \"visual_labels\": []\n    },\n    {\n      \"source_start\": 4.3,\n      \"source_end\": 13.2,\n      \"headline\": \"五年，每年一个作品\",\n      \"visual_kind\": \"talking_head\",\n      \"visual_labels\": []\n    },\n    {\n      \"source_start\": 13.58,\n      \"source_end\": 19,\n      \"headline\": \"\",\n      \"visual_kind\": \"talking_head\",\n      \"visual_labels\": []\n    },\n    {\n      \"source_start\": 19.24,\n      \"source_end\": 35.5,\n      \"headline\": \"六件事，递进成产品\",\n      \"visual_kind\": \"chain\",\n      \"visual_labels\": [\n        \"牛人六件事\",\n        \"大学数学\",\n        \"大厂工程师\",\n        \"算法和平台规则\",\n        \"第一个产品\"\n      ],\n      \"label_times\": [\n        0,\n        4.14,\n        6.78,\n        8.96,\n        16.46\n      ]\n    },\n    {\n      \"source_start\": 35.76,\n      \"source_end\": 42.3,\n      \"headline\": \"\",\n      \"visual_kind\": \"talking_head\",\n      \"visual_labels\": []\n    },\n    {\n      \"source_start\": 42.66,\n      \"source_end\": 53.15,\n      \"headline\": \"牛人，都有数学底蕴\",\n      \"visual_kind\": \"steps\",\n      \"visual_labels\": [\n        \"张一鸣\",\n        \"王兴\",\n        \"黄峥\",\n        \"理工科数学\"\n      ],\n      \"label_times\": [\n        0,\n        0.5,\n        1.0,\n        5.0\n      ]\n    },\n    {\n      \"source_start\": 53.32,\n      \"source_end\": 64.25,\n      \"headline\": \"\",\n      \"visual_kind\": \"talking_head\",\n      \"visual_labels\": []\n    },\n    {\n      \"source_start\": 64.52,\n      \"source_end\": 72.55,\n      \"headline\": \"头条到抖音，再进一步\",\n      \"visual_kind\": \"chain\",\n      \"visual_labels\": [\n        \"头条分发算法\",\n        \"抖音\",\n        \"图文进化成视频\"\n      ],\n      \"label_times\": [\n        0,\n        5.46,\n        8.03\n      ]\n    },\n    {\n      \"source_start\": 72.82,\n      \"source_end\": 75.5,\n      \"headline\": \"\",\n      \"visual_kind\": \"talking_head\",\n      \"visual_labels\": []\n    },\n    {\n      \"source_start\": 75.5,\n      \"source_end\": 81.45,\n      \"headline\": \"经历成作品，作品成珍珠\",\n      \"visual_kind\": \"chain\",\n      \"visual_labels\": [\n        \"经历\",\n        \"作品\",\n        \"珍珠\",\n        \"项链\"\n      ],\n      \"label_times\": [\n        0,\n        2.5,\n        3.6,\n        4.76\n      ]\n    }\n  ]\n}"
+      }
+    }
+  ],
+  "created": 1794339589,
+  "model": "SenseNova-6.8-Code2Video",
+  "system_fingerprint": "b12244-d5bbcd1f3",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 854,
+    "prompt_tokens": 1412,
+    "total_tokens": 2266,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-BYnt6TCn8bKgPt5GIlm6rzs4DWgWwEiK",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 1412,
+    "prompt_ms": 29778.693,
+    "prompt_per_token_ms": 21.089725920679886,
+    "prompt_per_second": 47.41645309953663,
+    "predicted_n": 854,
+    "predicted_ms": 141659.733,
+    "predicted_per_token_ms": 166.0723716295428,
+    "predicted_per_second": 6.021471182640164
+  }
+}

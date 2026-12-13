@@ -1,0 +1,21 @@
+{
+ "stage": "cut",
+ "gate_sha256": "f1af454f4c32c1c5dc11428b743b619ea5427295a4c726d833aaf5b7fd3c214a",
+ "prev": "3e65f260662a838778acb0c3424d5c25af8fe9137f573d35c8e4a471b99ee58f",
+ "files": {
+  "_cut/edl.json": "6e9329e90f2a44e537b8c7956618610a39ab52c09421777e365d4fd2773a7e32",
+  "_cut/qa.json": "236d83cb86e54f7e7d953c60cdd56b523df393f89588655123b9a5cb3177024a",
+  "_cut/script.raw.txt": "2cec55c0aea44163f6ae7d38c3cca57bb035ded8ca8ce010a00f2aa293be02fa",
+  "_cut/script.txt": "9464103ecaf991ef7dc6c4d4e3d2433249a6dae5492e81d0b735db952f1b137c",
+  "_cut/subs.json": "dde637960f3cc4f49701f0c50fa1fc5dd71bc4ebd4d6108bf2d6dc1bce857c19",
+  "_cut/tokens.json": "692fab1681404fb0cb11ba79c5c525838eb8fe55fcab49be4905dd4471adf04d",
+  "_gate/proofread.md": "86288c049f880551c8c76da763e335be39891eafb99067a4d0e2469a533bbe3f",
+  "_gate/receipts/cut.challenge.json": "31439d854947ae5940b17fedd47d654332513ef2daff924fdd218139e9e84b5c",
+  "_gate/receipts/cut.md": "56726cab21522a1283cd9c3fae374e4a577307a7884d70606cd86a23eac32f6e",
+  "public/cut_audio.wav": "dc4383f3046c88ff879dfd40090a258ba2a1c7a59724d854d0d278a0ea9a50a9",
+  "public/cut_audio_89101265.wav": "dc4383f3046c88ff879dfd40090a258ba2a1c7a59724d854d0d278a0ea9a50a9"
+ },
+ "style": "behind-word",
+ "seal": "92b94d98a43079b24d5db3f654ca77314bb0a503022cd5121e2d941ebac3fe18",
+ "passed_at": "2026-12-06T16:05:33+00:00"
+}

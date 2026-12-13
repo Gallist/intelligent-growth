@@ -1,0 +1,22 @@
+{
+  "key": {
+    "script": "916451c3b300e7461a2b671a2971c48edbf731015fee99329c3ecc3d031ad52a",
+    "voice": "e0793bebe5f791d67a541d12d863fe5715f99ca09b08aec068458e46ae293a39",
+    "data": "62b7e8a849f7a6b4524386f0a34cabd9c0ed845c2bb68af2695cd60ed9c42271",
+    "frames": 210,
+    "beats": {
+      "目标": 1.74,
+      "调用工具": 2.58,
+      "检查结果": 3.78,
+      "下一步": 5.58
+    }
+  },
+  "id": "03",
+  "seconds": 6.64,
+  "frames": 210,
+  "decode": "pass",
+  "black": 0,
+  "freeze": 0,
+  "asr_match": 1.0,
+  "status": "rendered-needs-user-listening"
+}

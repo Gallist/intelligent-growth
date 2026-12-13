@@ -1,0 +1,22 @@
+{
+  "key": {
+    "script": "916451c3b300e7461a2b671a2971c48edbf731015fee99329c3ecc3d031ad52a",
+    "voice": "05945167f4c8197e9ea868c9142e0a7da46a701ba6c9eec8cabb314be6416ff0",
+    "data": "62b7e8a849f7a6b4524386f0a34cabd9c0ed845c2bb68af2695cd60ed9c42271",
+    "frames": 176,
+    "beats": {
+      "核对": 0.42,
+      "达标": 1.56,
+      "返回": 3.66,
+      "继续找": 4.46
+    }
+  },
+  "id": "06",
+  "seconds": 5.52,
+  "frames": 176,
+  "decode": "pass",
+  "black": 0,
+  "freeze": 1,
+  "asr_match": 1.0,
+  "status": "rendered-needs-user-listening"
+}

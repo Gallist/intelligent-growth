@@ -1,0 +1,125 @@
+{
+  "route": "Codex",
+  "version": "V3",
+  "basis": [
+    "reviews/codex-V2.md",
+    "storyboards/revised/B",
+    "outputs/validation-B-10s.mp4"
+  ],
+  "segments": [
+    {
+      "source_start": 0,
+      "source_end": 4.1,
+      "headline": "五年跳三回",
+      "visual_kind": "talking_head",
+      "visual_labels": [],
+      "label_times": [],
+      "headline_duration": 2.4,
+      "chapter": "PART 01",
+      "support": "经历断开，复利就断了"
+    },
+    {
+      "source_start": 4.3,
+      "source_end": 13.2,
+      "headline": "",
+      "visual_kind": "talking_head",
+      "visual_labels": [],
+      "label_times": [],
+      "headline_duration": 2.4
+    },
+    {
+      "source_start": 13.58,
+      "source_end": 19,
+      "headline": "",
+      "visual_kind": "talking_head",
+      "visual_labels": [],
+      "label_times": [],
+      "headline_duration": 2.4
+    },
+    {
+      "source_start": 19.24,
+      "source_end": 23.15,
+      "headline": "高手做的是递进",
+      "visual_kind": "talking_head",
+      "visual_labels": [],
+      "label_times": [],
+      "headline_duration": 2.4,
+      "chapter": "PART 02"
+    },
+    {
+      "source_start": 23.38,
+      "source_end": 33.68,
+      "headline": "经验如何变产品",
+      "visual_kind": "professional",
+      "visual_labels": [
+        "数学基础",
+        "大厂经验",
+        "算法规则",
+        "第一个产品"
+      ],
+      "label_times": [
+        0,
+        2.64,
+        4.82,
+        8.32
+      ],
+      "headline_duration": 2.4
+    },
+    {
+      "source_start": 33.8,
+      "source_end": 42.3,
+      "headline": "",
+      "visual_kind": "talking_head",
+      "visual_labels": [],
+      "label_times": [],
+      "headline_duration": 2.4
+    },
+    {
+      "source_start": 42.66,
+      "source_end": 57,
+      "headline": "",
+      "visual_kind": "talking_head",
+      "visual_labels": [],
+      "label_times": [],
+      "headline_duration": 2.4
+    },
+    {
+      "source_start": 57.12,
+      "source_end": 72.55,
+      "headline": "每次，都再进一步",
+      "visual_kind": "talking_head",
+      "visual_labels": [],
+      "label_times": [],
+      "headline_duration": 2.4
+    },
+    {
+      "source_start": 72.82,
+      "source_end": 75.45,
+      "headline": "把经历连成项链",
+      "visual_kind": "talking_head",
+      "visual_labels": [],
+      "label_times": [],
+      "headline_duration": 2.4,
+      "chapter": "PART 03"
+    },
+    {
+      "source_start": 75.5,
+      "source_end": 81.455,
+      "headline": "把经历连成项链",
+      "visual_kind": "pearls",
+      "visual_labels": [
+        "经历",
+        "作品",
+        "珍珠",
+        "项链"
+      ],
+      "label_times": [
+        0,
+        2.5,
+        3.6,
+        4.76
+      ],
+      "headline_duration": 2.4
+    }
+  ]
+}

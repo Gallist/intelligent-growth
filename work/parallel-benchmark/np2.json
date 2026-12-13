@@ -1,0 +1,3432 @@
+{
+  "label": "np2",
+  "models": {
+    "models": [
+      {
+        "name": "SenseNova-6.8-Code2Video",
+        "model": "SenseNova-6.8-Code2Video",
+        "modified_at": "",
+        "size": "",
+        "digest": "",
+        "type": "model",
+        "description": "",
+        "tags": [
+          ""
+        ],
+        "capabilities": [
+          "completion"
+        ],
+        "parameters": "",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "",
+          "families": [
+            ""
+          ],
+          "parameter_size": "",
+          "quantization_level": ""
+        }
+      }
+    ],
+    "object": "list",
+    "data": [
+      {
+        "id": "SenseNova-6.8-Code2Video",
+        "aliases": [
+          "SenseNova-6.8-Code2Video"
+        ],
+        "tags": [],
+        "object": "model",
+        "architecture": {
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        },
+        "created": 1794338249,
+        "owned_by": "llamacpp",
+        "meta": {
+          "vocab_type": 2,
+          "n_vocab": 248320,
+          "n_ctx": 4096,
+          "n_ctx_train": 262144,
+          "n_embd": 5120,
+          "n_params": 26895998464,
+          "size": 17192421376,
+          "ftype": "Q4_K - Medium"
+        }
+      }
+    ]
+  },
+  "initial_slots": [
+    {
+      "id": 0,
+      "n_ctx": 4096,
+      "speculative": false,
+      "is_processing": false
+    },
+    {
+      "id": 1,
+      "n_ctx": 4096,
+      "speculative": false,
+      "is_processing": false
+    }
+  ],
+  "memory_before": {
+    "swap_MB": 9986.06,
+    "pressure": 2
+  },
+  "rounds": [
+    {
+      "wall_seconds": 9.617576416999999,
+      "total_output_tokens": 93,
+      "aggregate_tokens_per_second": 9.66979579549932,
+      "peak_busy_slots": 2,
+      "samples": [
+        {
+          "seconds": 0.0035379170000000015,
+          "busy_slots": 0
+        },
+        {
+          "seconds": 0.510742334,
+          "busy_slots": 2
+        },
+        {
+          "seconds": 1.016251542,
+          "busy_slots": 2
+        },
+        {
+          "seconds": 1.5234752089999999,
+          "busy_slots": 2
+        },
+        {
+          "seconds": 2.029210542,
+          "busy_slots": 2
+        },
+        {
+          "seconds": 2.531849459,
+          "busy_slots": 2
+        },
+        {
+          "seconds": 3.038661209,
+          "busy_slots": 2
+        },
+        {
+          "seconds": 3.543892917,
+          "busy_slots": 2
+        },
+        {
+          "seconds": 4.050574334,
+          "busy_slots": 2
+        },
+        {
+          "seconds": 4.557452250000001,
+          "busy_slots": 2
+        },
+        {
+          "seconds": 5.0639263340000005,
+          "busy_slots": 2
+        },
+        {
+          "seconds": 5.568165959000001,
+          "busy_slots": 2
+        },
+        {
+          "seconds": 6.073958209000001,
+          "busy_slots": 2
+        },
+        {
+          "seconds": 6.579534959,
+          "busy_slots": 2
+        },
+        {
+          "seconds": 7.085640167,
+          "busy_slots": 1
+        },
+        {
+          "seconds": 7.595681709000001,
+          "busy_slots": 1
+        },
+        {
+          "seconds": 8.099500708999999,
+          "busy_slots": 1
+        },
+        {
+          "seconds": 8.605919125,
+          "busy_slots": 1
+        },
+        {
+          "seconds": 9.112617125,
+          "busy_slots": 1
+        }
+      ],
+      "requests": [
+        {
+          "index": 0,
+          "elapsed_seconds": 9.376295958,
+          "first_content_seconds": 1.554994625,
+          "completion_tokens": 56,
+          "text": "```python\ndef lerp2(a, b, t):\n    return (a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t)\n```",
+          "events": [
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "role": "assistant",
+                    "content": null
+                  }
+                }
+              ],
+              "created": 1794338250,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "```"
+                  }
+                }
+              ],
+              "created": 1794338250,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "python"
+                  }
+                }
+              ],
+              "created": 1794338250,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "\n"
+                  }
+                }
+              ],
+              "created": 1794338251,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "def"
+                  }
+                }
+              ],
+              "created": 1794338251,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " l"
+                  }
+                }
+              ],
+              "created": 1794338251,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "erp"
+                  }
+                }
+              ],
+              "created": 1794338251,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "2"
+                  }
+                }
+              ],
+              "created": 1794338251,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "(a"
+                  }
+                }
+              ],
+              "created": 1794338251,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": ","
+                  }
+                }
+              ],
+              "created": 1794338251,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " b"
+                  }
+                }
+              ],
+              "created": 1794338252,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": ","
+                  }
+                }
+              ],
+              "created": 1794338252,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " t"
+                  }
+                }
+              ],
+              "created": 1794338252,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "):"
+                  }
+                }
+              ],
+              "created": 1794338252,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "\n"
+                  }
+                }
+              ],
+              "created": 1794338252,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "   "
+                  }
+                }
+              ],
+              "created": 1794338252,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " return"
+                  }
+                }
+              ],
+              "created": 1794338252,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " ("
+                  }
+                }
+              ],
+              "created": 1794338253,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "a"
+                  }
+                }
+              ],
+              "created": 1794338253,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "["
+                  }
+                }
+              ],
+              "created": 1794338253,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "0"
+                  }
+                }
+              ],
+              "created": 1794338253,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "]"
+                  }
+                }
+              ],
+              "created": 1794338253,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " +"
+                  }
+                }
+              ],
+              "created": 1794338253,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " ("
+                  }
+                }
+              ],
+              "created": 1794338253,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "b"
+                  }
+                }
+              ],
+              "created": 1794338253,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "["
+                  }
+                }
+              ],
+              "created": 1794338254,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "0"
+                  }
+                }
+              ],
+              "created": 1794338254,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "]"
+                  }
+                }
+              ],
+              "created": 1794338254,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " -"
+                  }
+                }
+              ],
+              "created": 1794338254,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " a"
+                  }
+                }
+              ],
+              "created": 1794338254,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "["
+                  }
+                }
+              ],
+              "created": 1794338254,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "0"
+                  }
+                }
+              ],
+              "created": 1794338254,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "])"
+                  }
+                }
+              ],
+              "created": 1794338255,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " *"
+                  }
+                }
+              ],
+              "created": 1794338255,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " t"
+                  }
+                }
+              ],
+              "created": 1794338255,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": ","
+                  }
+                }
+              ],
+              "created": 1794338255,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " a"
+                  }
+                }
+              ],
+              "created": 1794338255,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "["
+                  }
+                }
+              ],
+              "created": 1794338255,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "1"
+                  }
+                }
+              ],
+              "created": 1794338255,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "]"
+                  }
+                }
+              ],
+              "created": 1794338256,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " +"
+                  }
+                }
+              ],
+              "created": 1794338256,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " ("
+                  }
+                }
+              ],
+              "created": 1794338256,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "b"
+                  }
+                }
+              ],
+              "created": 1794338256,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "["
+                  }
+                }
+              ],
+              "created": 1794338256,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "1"
+                  }
+                }
+              ],
+              "created": 1794338256,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "]"
+                  }
+                }
+              ],
+              "created": 1794338257,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " -"
+                  }
+                }
+              ],
+              "created": 1794338257,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " a"
+                  }
+                }
+              ],
+              "created": 1794338257,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "["
+                  }
+                }
+              ],
+              "created": 1794338257,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "1"
+                  }
+                }
+              ],
+              "created": 1794338257,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "])"
+                  }
+                }
+              ],
+              "created": 1794338257,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " *"
+                  }
+                }
+              ],
+              "created": 1794338257,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " t"
+                  }
+                }
+              ],
+              "created": 1794338258,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": ")"
+                  }
+                }
+              ],
+              "created": 1794338258,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "\n"
+                  }
+                }
+              ],
+              "created": 1794338258,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "```"
+                  }
+                }
+              ],
+              "created": 1794338258,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": "stop",
+                  "index": 0,
+                  "delta": {}
+                }
+              ],
+              "created": 1794338258,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [],
+              "created": 1794338258,
+              "id": "chatcmpl-vAB6rtKvUKS40qI3I7TIFJmDKCSUqltr",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk",
+              "usage": {
+                "completion_tokens": 56,
+                "prompt_tokens": 37,
+                "total_tokens": 93,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 37,
+                "prompt_ms": 1549.802,
+                "prompt_per_token_ms": 41.88654054054054,
+                "prompt_per_second": 23.87401745513298,
+                "predicted_n": 56,
+                "predicted_ms": 7821.569,
+                "predicted_per_token_ms": 142.21034545454546,
+                "predicted_per_second": 7.031837218338161
+              }
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "elapsed_seconds": 6.594025541,
+          "first_content_seconds": 1.554813833,
+          "completion_tokens": 37,
+          "text": "def clamp01(x):\n    \"\"\"Clamp a value to the range [0, 1].\"\"\"\n    return max(0, min(1, x))",
+          "events": [
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "role": "assistant",
+                    "content": null
+                  }
+                }
+              ],
+              "created": 1794338250,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "def"
+                  }
+                }
+              ],
+              "created": 1794338250,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " clamp"
+                  }
+                }
+              ],
+              "created": 1794338250,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "0"
+                  }
+                }
+              ],
+              "created": 1794338251,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "1"
+                  }
+                }
+              ],
+              "created": 1794338251,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "(x"
+                  }
+                }
+              ],
+              "created": 1794338251,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "):"
+                  }
+                }
+              ],
+              "created": 1794338251,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "\n"
+                  }
+                }
+              ],
+              "created": 1794338251,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "   "
+                  }
+                }
+              ],
+              "created": 1794338251,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " \"\"\""
+                  }
+                }
+              ],
+              "created": 1794338251,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "Cl"
+                  }
+                }
+              ],
+              "created": 1794338252,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "amp"
+                  }
+                }
+              ],
+              "created": 1794338252,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " a"
+                  }
+                }
+              ],
+              "created": 1794338252,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " value"
+                  }
+                }
+              ],
+              "created": 1794338252,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " to"
+                  }
+                }
+              ],
+              "created": 1794338252,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " the"
+                  }
+                }
+              ],
+              "created": 1794338252,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " range"
+                  }
+                }
+              ],
+              "created": 1794338252,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " ["
+                  }
+                }
+              ],
+              "created": 1794338253,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "0"
+                  }
+                }
+              ],
+              "created": 1794338253,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": ","
+                  }
+                }
+              ],
+              "created": 1794338253,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " "
+                  }
+                }
+              ],
+              "created": 1794338253,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "1"
+                  }
+                }
+              ],
+              "created": 1794338253,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "]."
+                  }
+                }
+              ],
+              "created": 1794338253,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "\"\"\""
+                  }
+                }
+              ],
+              "created": 1794338253,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "\n"
+                  }
+                }
+              ],
+              "created": 1794338253,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "   "
+                  }
+                }
+              ],
+              "created": 1794338254,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " return"
+                  }
+                }
+              ],
+              "created": 1794338254,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " max"
+                  }
+                }
+              ],
+              "created": 1794338254,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "("
+                  }
+                }
+              ],
+              "created": 1794338254,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "0"
+                  }
+                }
+              ],
+              "created": 1794338254,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": ","
+                  }
+                }
+              ],
+              "created": 1794338254,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " min"
+                  }
+                }
+              ],
+              "created": 1794338254,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "("
+                  }
+                }
+              ],
+              "created": 1794338255,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "1"
+                  }
+                }
+              ],
+              "created": 1794338255,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": ","
+                  }
+                }
+              ],
+              "created": 1794338255,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " x"
+                  }
+                }
+              ],
+              "created": 1794338255,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "))"
+                  }
+                }
+              ],
+              "created": 1794338255,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": "stop",
+                  "index": 0,
+                  "delta": {}
+                }
+              ],
+              "created": 1794338255,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [],
+              "created": 1794338255,
+              "id": "chatcmpl-UHqY8AWCSj2H3cfJYO29G22EUbsFGlCF",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk",
+              "usage": {
+                "completion_tokens": 37,
+                "prompt_tokens": 34,
+                "total_tokens": 71,
+                "prompt_tokens_details": {
+                  "cached_tokens": 0
+                }
+              },
+              "timings": {
+                "cache_n": 0,
+                "prompt_n": 34,
+                "prompt_ms": 1550.039,
+                "prompt_per_token_ms": 45.58938235294118,
+                "prompt_per_second": 21.934931959776495,
+                "predicted_n": 37,
+                "predicted_ms": 5039.357,
+                "predicted_per_token_ms": 139.9821388888889,
+                "predicted_per_second": 7.14376854031179
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "wall_seconds": 8.60766025,
+      "total_output_tokens": 93,
+      "aggregate_tokens_per_second": 10.804329782881474,
+      "peak_busy_slots": 2,
+      "samples": [
+        {
+          "seconds": 0.003634791000001414,
+          "busy_slots": 0
+        },
+        {
+          "seconds": 0.5105892500000007,
+          "busy_slots": 2
+        },
+        {
+          "seconds": 1.017334250000001,
+          "busy_slots": 2
+        },
+        {
+          "seconds": 1.5240483330000014,
+          "busy_slots": 2
+        },
+        {
+          "seconds": 2.028264291000001,
+          "busy_slots": 2
+        },
+        {
+          "seconds": 2.534584166,
+          "busy_slots": 2
+        },
+        {
+          "seconds": 3.0413102910000003,
+          "busy_slots": 2
+        },
+        {
+          "seconds": 3.5480219580000014,
+          "busy_slots": 2
+        },
+        {
+          "seconds": 4.054527916000001,
+          "busy_slots": 2
+        },
+        {
+          "seconds": 4.561197750000002,
+          "busy_slots": 2
+        },
+        {
+          "seconds": 5.06831425,
+          "busy_slots": 2
+        },
+        {
+          "seconds": 5.5743687080000015,
+          "busy_slots": 2
+        },
+        {
+          "seconds": 6.080832708000001,
+          "busy_slots": 1
+        },
+        {
+          "seconds": 6.58737775,
+          "busy_slots": 1
+        },
+        {
+          "seconds": 7.094173583000002,
+          "busy_slots": 1
+        },
+        {
+          "seconds": 7.596574833,
+          "busy_slots": 1
+        },
+        {
+          "seconds": 8.102645083,
+          "busy_slots": 1
+        }
+      ],
+      "requests": [
+        {
+          "index": 2,
+          "elapsed_seconds": 8.429807291,
+          "first_content_seconds": 0.35446800000000067,
+          "completion_tokens": 56,
+          "text": "```python\ndef lerp2(a, b, t):\n    return (a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t)\n```",
+          "events": [
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "role": "assistant",
+                    "content": null
+                  }
+                }
+              ],
+              "created": 1794338259,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "```"
+                  }
+                }
+              ],
+              "created": 1794338259,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "python"
+                  }
+                }
+              ],
+              "created": 1794338259,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "\n"
+                  }
+                }
+              ],
+              "created": 1794338259,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "def"
+                  }
+                }
+              ],
+              "created": 1794338259,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " l"
+                  }
+                }
+              ],
+              "created": 1794338259,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "erp"
+                  }
+                }
+              ],
+              "created": 1794338259,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "2"
+                  }
+                }
+              ],
+              "created": 1794338260,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "(a"
+                  }
+                }
+              ],
+              "created": 1794338260,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": ","
+                  }
+                }
+              ],
+              "created": 1794338260,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " b"
+                  }
+                }
+              ],
+              "created": 1794338260,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": ","
+                  }
+                }
+              ],
+              "created": 1794338260,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " t"
+                  }
+                }
+              ],
+              "created": 1794338260,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "):"
+                  }
+                }
+              ],
+              "created": 1794338261,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "\n"
+                  }
+                }
+              ],
+              "created": 1794338261,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "   "
+                  }
+                }
+              ],
+              "created": 1794338261,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " return"
+                  }
+                }
+              ],
+              "created": 1794338261,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " ("
+                  }
+                }
+              ],
+              "created": 1794338261,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "a"
+                  }
+                }
+              ],
+              "created": 1794338261,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "["
+                  }
+                }
+              ],
+              "created": 1794338261,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "0"
+                  }
+                }
+              ],
+              "created": 1794338262,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "]"
+                  }
+                }
+              ],
+              "created": 1794338262,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " +"
+                  }
+                }
+              ],
+              "created": 1794338262,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " ("
+                  }
+                }
+              ],
+              "created": 1794338262,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "b"
+                  }
+                }
+              ],
+              "created": 1794338262,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "["
+                  }
+                }
+              ],
+              "created": 1794338262,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "0"
+                  }
+                }
+              ],
+              "created": 1794338262,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "]"
+                  }
+                }
+              ],
+              "created": 1794338263,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " -"
+                  }
+                }
+              ],
+              "created": 1794338263,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " a"
+                  }
+                }
+              ],
+              "created": 1794338263,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "["
+                  }
+                }
+              ],
+              "created": 1794338263,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "0"
+                  }
+                }
+              ],
+              "created": 1794338263,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "])"
+                  }
+                }
+              ],
+              "created": 1794338263,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " *"
+                  }
+                }
+              ],
+              "created": 1794338263,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " t"
+                  }
+                }
+              ],
+              "created": 1794338264,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": ","
+                  }
+                }
+              ],
+              "created": 1794338264,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " a"
+                  }
+                }
+              ],
+              "created": 1794338264,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "["
+                  }
+                }
+              ],
+              "created": 1794338264,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "1"
+                  }
+                }
+              ],
+              "created": 1794338264,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "]"
+                  }
+                }
+              ],
+              "created": 1794338264,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " +"
+                  }
+                }
+              ],
+              "created": 1794338265,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " ("
+                  }
+                }
+              ],
+              "created": 1794338265,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "b"
+                  }
+                }
+              ],
+              "created": 1794338265,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "["
+                  }
+                }
+              ],
+              "created": 1794338265,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "1"
+                  }
+                }
+              ],
+              "created": 1794338265,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "]"
+                  }
+                }
+              ],
+              "created": 1794338265,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " -"
+                  }
+                }
+              ],
+              "created": 1794338265,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " a"
+                  }
+                }
+              ],
+              "created": 1794338265,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "["
+                  }
+                }
+              ],
+              "created": 1794338266,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "1"
+                  }
+                }
+              ],
+              "created": 1794338266,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "])"
+                  }
+                }
+              ],
+              "created": 1794338266,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " *"
+                  }
+                }
+              ],
+              "created": 1794338266,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " t"
+                  }
+                }
+              ],
+              "created": 1794338266,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": ")"
+                  }
+                }
+              ],
+              "created": 1794338266,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "\n"
+                  }
+                }
+              ],
+              "created": 1794338267,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "```"
+                  }
+                }
+              ],
+              "created": 1794338267,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": "stop",
+                  "index": 0,
+                  "delta": {}
+                }
+              ],
+              "created": 1794338267,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [],
+              "created": 1794338267,
+              "id": "chatcmpl-sUcJF0aqU5qzIWttIhLEKTduEnBIzUh0",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk",
+              "usage": {
+                "completion_tokens": 56,
+                "prompt_tokens": 37,
+                "total_tokens": 93,
+                "prompt_tokens_details": {
+                  "cached_tokens": 33
+                }
+              },
+              "timings": {
+                "cache_n": 33,
+                "prompt_n": 4,
+                "prompt_ms": 290.509,
+                "prompt_per_token_ms": 72.62725,
+                "prompt_per_second": 13.768936590604765,
+                "predicted_n": 56,
+                "predicted_ms": 8075.389,
+                "predicted_per_token_ms": 146.82525454545456,
+                "predicted_per_second": 6.810817410777363
+              }
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "elapsed_seconds": 5.724005083,
+          "first_content_seconds": 0.35447758299999954,
+          "completion_tokens": 37,
+          "text": "def clamp01(x):\n    \"\"\"Clamp a value to the range [0, 1].\"\"\"\n    return max(0, min(1, x))",
+          "events": [
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "role": "assistant",
+                    "content": null
+                  }
+                }
+              ],
+              "created": 1794338259,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "def"
+                  }
+                }
+              ],
+              "created": 1794338259,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " clamp"
+                  }
+                }
+              ],
+              "created": 1794338259,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "0"
+                  }
+                }
+              ],
+              "created": 1794338259,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "1"
+                  }
+                }
+              ],
+              "created": 1794338259,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "(x"
+                  }
+                }
+              ],
+              "created": 1794338259,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "):"
+                  }
+                }
+              ],
+              "created": 1794338259,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "\n"
+                  }
+                }
+              ],
+              "created": 1794338260,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "   "
+                  }
+                }
+              ],
+              "created": 1794338260,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " \"\"\""
+                  }
+                }
+              ],
+              "created": 1794338260,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "Cl"
+                  }
+                }
+              ],
+              "created": 1794338260,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "amp"
+                  }
+                }
+              ],
+              "created": 1794338260,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " a"
+                  }
+                }
+              ],
+              "created": 1794338260,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " value"
+                  }
+                }
+              ],
+              "created": 1794338261,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " to"
+                  }
+                }
+              ],
+              "created": 1794338261,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " the"
+                  }
+                }
+              ],
+              "created": 1794338261,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " range"
+                  }
+                }
+              ],
+              "created": 1794338261,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " ["
+                  }
+                }
+              ],
+              "created": 1794338261,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "0"
+                  }
+                }
+              ],
+              "created": 1794338261,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": ","
+                  }
+                }
+              ],
+              "created": 1794338261,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " "
+                  }
+                }
+              ],
+              "created": 1794338262,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "1"
+                  }
+                }
+              ],
+              "created": 1794338262,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "]."
+                  }
+                }
+              ],
+              "created": 1794338262,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "\"\"\""
+                  }
+                }
+              ],
+              "created": 1794338262,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "\n"
+                  }
+                }
+              ],
+              "created": 1794338262,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "   "
+                  }
+                }
+              ],
+              "created": 1794338262,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " return"
+                  }
+                }
+              ],
+              "created": 1794338262,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " max"
+                  }
+                }
+              ],
+              "created": 1794338263,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "("
+                  }
+                }
+              ],
+              "created": 1794338263,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "0"
+                  }
+                }
+              ],
+              "created": 1794338263,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": ","
+                  }
+                }
+              ],
+              "created": 1794338263,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " min"
+                  }
+                }
+              ],
+              "created": 1794338263,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "("
+                  }
+                }
+              ],
+              "created": 1794338263,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "1"
+                  }
+                }
+              ],
+              "created": 1794338263,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": ","
+                  }
+                }
+              ],
+              "created": 1794338264,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": " x"
+                  }
+                }
+              ],
+              "created": 1794338264,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": null,
+                  "index": 0,
+                  "delta": {
+                    "content": "))"
+                  }
+                }
+              ],
+              "created": 1794338264,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [
+                {
+                  "finish_reason": "stop",
+                  "index": 0,
+                  "delta": {}
+                }
+              ],
+              "created": 1794338264,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk"
+            },
+            {
+              "choices": [],
+              "created": 1794338264,
+              "id": "chatcmpl-gs44ga5WOOsK6SMPug2OwIdai48XNxhi",
+              "model": "SenseNova-6.8-Code2Video",
+              "system_fingerprint": "b12244-d5bbcd1f3",
+              "object": "chat.completion.chunk",
+              "usage": {
+                "completion_tokens": 37,
+                "prompt_tokens": 34,
+                "total_tokens": 71,
+                "prompt_tokens_details": {
+                  "cached_tokens": 30
+                }
+              },
+              "timings": {
+                "cache_n": 30,
+                "prompt_n": 4,
+                "prompt_ms": 246.406,
+                "prompt_per_token_ms": 61.6015,
+                "prompt_per_second": 16.23337094064268,
+                "predicted_n": 37,
+                "predicted_ms": 5369.582,
+                "predicted_per_token_ms": 149.15505555555558,
+                "predicted_per_second": 6.704432486551094
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "memory_after": {
+    "swap_MB": 11161.06,
+    "pressure": 2
+  }
+}

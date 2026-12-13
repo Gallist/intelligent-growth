@@ -2,7 +2,7 @@
 import json, math, pathlib, wave
 import numpy as np
 
-ROOT=pathlib.Path(__file__).resolve().parents[1]
+ROOT=pathlib.Path("$HOME/visual-video/production/personal-agent-explainer")
 manifest=json.loads((ROOT/"build/audio-manifest.json").read_text())
 fps=30
 intro=1.5

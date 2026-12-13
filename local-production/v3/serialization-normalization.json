@@ -1,0 +1,7 @@
+[
+  {
+    "segment": 4,
+    "change": "flatten model-returned per-label {label,label_times:[t]} into shared schema parallel string/time arrays",
+    "all_label_text_and_time_values_unchanged": true
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "decode_completed": true,
+  "method": "ffmpeg ebur128 true peak + silencedetect",
+  "duration_seconds": 169.855,
+  "integrated_loudness_lufs": -10.2,
+  "loudness_range_lu": 2.9,
+  "true_peak_dbtp": 0.8,
+  "silence_definition": {
+    "threshold_db": -35,
+    "minimum_duration_seconds": 0.3
+  },
+  "silences": [
+    {
+      "start": 47.3936,
+      "end": 47.7025,
+      "duration": 0.308866
+    },
+    {
+      "start": 116.129,
+      "end": 116.432,
+      "duration": 0.303696
+    },
+    {
+      "start": 136.289,
+      "end": 136.595,
+      "duration": 0.306236
+    },
+    {
+      "start": 140.477,
+      "end": 140.842,
+      "duration": 0.364807
+    },
+    {
+      "start": 164.462,
+      "end": 164.854,
+      "duration": 0.391361
+    },
+    {
+      "start": 169.496,
+      "end": 169.855,
+      "duration": 0.359592
+    }
+  ],
+  "silence_total_seconds": 2.034558,
+  "silence_fraction": 0.011978204939507228,
+  "asr_completed": false,
+  "asr_reason": "No existing local Mac ASR model found in standard caches; project transcribe.py refers to Windows large-v3-turbo cache unavailable here. No additional large model or paid service used.",
+  "bgm_present": "unverified; loudness and silence statistics cannot identify BGM",
+  "limitations": [
+    "silence intervals are amplitude thresholds, not semantic speech pauses",
+    "true peak above 0 dBTP indicates intersample overshoot, not proof of audible distortion",
+    "OCR is not an independent audio transcript"
+  ]
+}

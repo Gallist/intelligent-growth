@@ -1,0 +1,22 @@
+{
+  "key": {
+    "script": "c38cd43f18049226438b16f71c3024940c3812e1868384fd73bce95161aac16d",
+    "voice": "df457c92c15c02263bc8a0e6d7197c2a9a948a2eaabed13e71fcc3826ae86ea2",
+    "data": "62b7e8a849f7a6b4524386f0a34cabd9c0ed845c2bb68af2695cd60ed9c42271",
+    "frames": 130,
+    "beats": {
+      "聊天任务": 0.82,
+      "回答问题": 2.28,
+      "结束": 3.16
+    }
+  },
+  "id": "02",
+  "seconds": 4.0,
+  "frames": 130,
+  "decode": "pass",
+  "black": 0,
+  "freeze": 0,
+  "asr_match": 0.973,
+  "status": "rendered-needs-user-listening",
+  "reused": "v05 identical unchanged frame/audio"
+}

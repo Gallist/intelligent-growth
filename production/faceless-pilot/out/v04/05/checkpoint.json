@@ -1,0 +1,23 @@
+{
+  "key": {
+    "script": "9549d5f0fca3163db1a7897fad3fc5b273964596838329a6dcbc878939d1b929",
+    "voice": "2581ae998454c707c872ce0bf19d157379abe088192c314bf5a9644e7b8b8864",
+    "data": "62b7e8a849f7a6b4524386f0a34cabd9c0ed845c2bb68af2695cd60ed9c42271",
+    "frames": 214,
+    "beats": {
+      "读取数据": 0.46,
+      "检查": 2.34,
+      "招聘需求": 2.88,
+      "联系方式": 4.04,
+      "生成名单": 5.72
+    }
+  },
+  "id": "05",
+  "seconds": 6.8,
+  "frames": 214,
+  "decode": "pass",
+  "black": 0,
+  "freeze": 0,
+  "asr_match": 0.958,
+  "status": "rendered-needs-user-listening"
+}

@@ -1,0 +1,15 @@
+{
+  "model": "SenseNova-6.8-Code2Video",
+  "messages": [
+    {
+      "role": "user",
+      "content": "你前两次V3仍没完成关键审稿，现只返回局部替换JSON：根replacements，每项index（原数组序号）与segments（替换该段的一或多段）。不要返回整个计划。你必须自行给完整替换段的source_start/source_end/headline/visual_kind/visual_labels，图卡有label_times相对新段开始。\n原index3是19.24–35.50的chain：标签大学数学/大厂工程师/算法和平台规则/第一个产品，时间4.14/6.78/8.96/12.46。它开头4.14秒空图，须把19.24–23.15“牛人六件事递进”保为真人，之后23.38–35.50的专业到产品才作steps；你可自行选择后段结束33.68或35.50，绝不切半句话。四标签源时刻23.38/26.02/28.20/31.70，请你准确重算相对时间。\n原index5是42.66–53.15的人名例子steps。这里用数学/楼宇/算法图标来代表张一鸣王兴黄峥会造成错误关系，硬性改为talking_head，visual_labels:[]，去除label_times，标题可空或短，不能再返回steps。\n其余9段已经通过，不要修改。本次只返回index3、index5两个replacements。专业图卡加尾部75.50–80.18珍珠图合计约17秒，接近18%；不能再增加人名图卡。你的核心决定由真实输出保留，不由Codex代改。"
+    }
+  ],
+  "temperature": 0.1,
+  "max_tokens": 600,
+  "stream": false,
+  "chat_template_kwargs": {
+    "enable_thinking": false
+  }
+}

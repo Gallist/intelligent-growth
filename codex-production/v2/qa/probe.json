@@ -1,0 +1,21 @@
+{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 720,
+            "height": 1280,
+            "duration": "79.266667",
+            "nb_frames": "2378"
+        },
+        {
+            "duration": "79.262000",
+            "nb_frames": "3715"
+        }
+    ],
+    "format": {
+        "duration": "79.266667",
+        "size": "21922066"
+    }
+}

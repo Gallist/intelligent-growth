@@ -1,0 +1,23 @@
+{
+ "width": 540,
+ "height": 960,
+ "rotation": 0,
+ "stored": [
+  540,
+  960
+ ],
+ "sample_aspect_ratio": "1",
+ "fps": "29/1",
+ "duration": 45.103444,
+ "codec": "hevc",
+ "bit_rate": "2347302",
+ "color_transfer": "bt709",
+ "hdr": false,
+ "audio_tracks": [
+  {
+   "index": 1,
+   "codec": "aac",
+   "channels": 1
+  }
+ ]
+}

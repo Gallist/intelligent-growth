@@ -1,0 +1,93 @@
+{
+  "authorship": "Codex静态设计候选，非本地模型生成，非成片",
+  "reference_spec": "../reference-spec.json",
+  "schemes": {
+    "A": {
+      "frames": [
+        {
+          "file": "01-opening.png",
+          "source_time": 1.6
+        },
+        {
+          "file": "02-misconception.png",
+          "source_time": 17.8
+        },
+        {
+          "file": "03-explain-early.png",
+          "source_time": 26.8
+        },
+        {
+          "file": "04-explain-complete.png",
+          "source_time": 32.7
+        },
+        {
+          "file": "05-pearl.png",
+          "source_time": 80.7
+        },
+        {
+          "file": "06-ending.png",
+          "source_time": 81.0
+        }
+      ],
+      "note": "裁掉原顶标题，保留全幅真人和原始烧录字幕；原字幕较标杆粗大，无法靠重包装变细。"
+    },
+    "B": {
+      "frames": [
+        {
+          "file": "01-opening.png",
+          "source_time": 1.6
+        },
+        {
+          "file": "02-misconception.png",
+          "source_time": 17.8
+        },
+        {
+          "file": "03-explain-early.png",
+          "source_time": 26.8
+        },
+        {
+          "file": "04-explain-complete.png",
+          "source_time": 32.7
+        },
+        {
+          "file": "05-pearl.png",
+          "source_time": 80.7
+        },
+        {
+          "file": "06-ending.png",
+          "source_time": 81.0
+        }
+      ],
+      "note": "源片清洁区域内窄裁至原生9:16，无黑条/模糊条/半屏，双眼额头下巴需目视检查；明显丢失手势与环境，长片运动尚未验证。"
+    },
+    "C": {
+      "frames": [
+        {
+          "file": "01-opening.png",
+          "source_time": 1.6
+        },
+        {
+          "file": "02-misconception.png",
+          "source_time": 17.8
+        },
+        {
+          "file": "03-explain-early.png",
+          "source_time": 26.8
+        },
+        {
+          "file": "04-explain-complete.png",
+          "source_time": 32.7
+        },
+        {
+          "file": "05-pearl.png",
+          "source_time": 80.7
+        },
+        {
+          "file": "06-ending.png",
+          "source_time": 81.0
+        }
+      ],
+      "note": "全图解诊断方案，图卡样式接近但真人比例严重偏离标杆，不可选为复刻路线。"
+    }
+  }
+}

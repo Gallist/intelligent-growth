@@ -1,0 +1,117 @@
+{
+  "route": "codex",
+  "version": "V2",
+  "status": "ready_for_render",
+  "segments": [
+    {
+      "source_start": 0,
+      "source_end": 4.1,
+      "headline": "跳槽，还是积累？",
+      "visual_kind": "talking_head",
+      "visual_labels": [],
+      "headline_duration": 3.0,
+      "chapter": "PART 01"
+    },
+    {
+      "source_start": 4.3,
+      "source_end": 13.2,
+      "headline": "六件事，有什么关系？",
+      "visual_kind": "talking_head",
+      "visual_labels": [],
+      "headline_duration": 3.0
+    },
+    {
+      "source_start": 13.58,
+      "source_end": 19,
+      "headline": "喜欢什么，就做什么？",
+      "visual_kind": "talking_head",
+      "visual_labels": [],
+      "headline_duration": 3.0
+    },
+    {
+      "source_start": 19.24,
+      "source_end": 23.15,
+      "headline": "高手做的是递进",
+      "visual_kind": "talking_head",
+      "visual_labels": [],
+      "headline_duration": 3.0,
+      "chapter": "PART 02"
+    },
+    {
+      "source_start": 23.38,
+      "source_end": 33.68,
+      "headline": "专业 → 规则 → 产品",
+      "visual_kind": "talking_head",
+      "visual_labels": [],
+      "headline_duration": 3.0
+    },
+    {
+      "source_start": 33.8,
+      "source_end": 42.3,
+      "headline": "每次尝试，都留下理解",
+      "visual_kind": "talking_head",
+      "visual_labels": [],
+      "headline_duration": 3.0
+    },
+    {
+      "source_start": 42.66,
+      "source_end": 57.0,
+      "headline": "看经历之间的连接",
+      "visual_kind": "talking_head",
+      "visual_labels": [],
+      "headline_duration": 3.0
+    },
+    {
+      "source_start": 57.12,
+      "source_end": 64.25,
+      "headline": "每一步，都承接上一步",
+      "visual_kind": "steps",
+      "visual_labels": [
+        "原来的理解",
+        "再进一步",
+        "持续积累"
+      ],
+      "label_times": [
+        3.33,
+        5.1,
+        6.1
+      ],
+      "headline_duration": 3.0
+    },
+    {
+      "source_start": 64.52,
+      "source_end": 72.55,
+      "headline": "能力复用，形式进化",
+      "visual_kind": "talking_head",
+      "visual_labels": [],
+      "headline_duration": 3.0
+    },
+    {
+      "source_start": 72.82,
+      "source_end": 81.455,
+      "headline": "把经历，连成项链",
+      "visual_kind": "chain",
+      "visual_labels": [
+        "经历",
+        "作品",
+        "珍珠",
+        "项链"
+      ],
+      "label_times": [
+        2.68,
+        5.18,
+        6.28,
+        7.44
+      ],
+      "headline_duration": 3.0,
+      "chapter": "PART 03"
+    }
+  ],
+  "basis": "reference/benchmark-analysis.md; original source timecodes",
+  "canvas": {
+    "portrait_mode": "B-clean",
+    "headline_duration": 3
+  },
+  "changes_from_v1": "Actual V1 review: shift explanation to recursive accumulation; align reveals; shorten transient headings; renderer legibility fixes.",
+  "render_revision": "B clean full-portrait storyboard, native graphics after user rejection of old template"
+}

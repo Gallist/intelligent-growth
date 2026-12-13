@@ -1,0 +1,8 @@
+{
+  "base_renderer_sha256": "956705eaacf952cf7270365c75d5df215606a06c1df83c87b01cb8dd827b84c9",
+  "changes": [
+    "fixed task root for self-contained snapshot",
+    "source decoder tpad clone <=0.1s then exact planned frame count; addresses known last-frame EOF; no added words or changed source audio"
+  ],
+  "core_model_plan_edited": false
+}

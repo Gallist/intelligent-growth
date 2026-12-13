@@ -1,0 +1,60 @@
+{
+  "replacements": [
+    {
+      "index": 3,
+      "segments": [
+        {
+          "source_start": 19.24,
+          "source_end": 23.15,
+          "headline": "牛人六件事",
+          "visual_kind": "talking_head",
+          "visual_labels": []
+        },
+        {
+          "source_start": 23.38,
+          "source_end": 35.5,
+          "headline": "从专业到产品",
+          "visual_kind": "steps",
+          "visual_labels": [
+            {
+              "label": "大学数学",
+              "label_times": [
+                0.0
+              ]
+            },
+            {
+              "label": "大厂工程师",
+              "label_times": [
+                2.64
+              ]
+            },
+            {
+              "label": "算法和平台规则",
+              "label_times": [
+                4.82
+              ]
+            },
+            {
+              "label": "第一个产品",
+              "label_times": [
+                8.32
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "segments": [
+        {
+          "source_start": 42.66,
+          "source_end": 53.15,
+          "headline": "",
+          "visual_kind": "talking_head",
+          "visual_labels": []
+        }
+      ]
+    }
+  ]
+}

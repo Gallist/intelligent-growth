@@ -1,0 +1,93 @@
+{
+  "authorship": "Codex程序绘制的设计候选，不是本地模型产出；静态分镜不是成片",
+  "source": "$HOME/Downloads/ai视频/source-records/9月29日-真正拉开年轻人差距的是职场复利.mp4",
+  "schemes": {
+    "A": {
+      "frames": [
+        {
+          "file": "01-opening.png",
+          "source_time": 1.6
+        },
+        {
+          "file": "02-misconception.png",
+          "source_time": 17.8
+        },
+        {
+          "file": "03-explain-early.png",
+          "source_time": 26.8
+        },
+        {
+          "file": "04-explain-complete.png",
+          "source_time": 32.7
+        },
+        {
+          "file": "05-pearl.png",
+          "source_time": 80.7
+        },
+        {
+          "file": "06-ending.png",
+          "source_time": 81.0
+        }
+      ],
+      "note": "保留源片原字幕，源片上方旧标题裁去；建议成片82%真人"
+    },
+    "B": {
+      "frames": [
+        {
+          "file": "01-opening.png",
+          "source_time": 1.6
+        },
+        {
+          "file": "02-misconception.png",
+          "source_time": 17.8
+        },
+        {
+          "file": "03-explain-early.png",
+          "source_time": 26.8
+        },
+        {
+          "file": "04-explain-complete.png",
+          "source_time": 32.7
+        },
+        {
+          "file": "05-pearl.png",
+          "source_time": 80.7
+        },
+        {
+          "file": "06-ending.png",
+          "source_time": 81.0
+        }
+      ],
+      "note": "干净真人裁切，整体向下渐暗舞台，新字幕；建议成片82%真人"
+    },
+    "C": {
+      "frames": [
+        {
+          "file": "01-opening.png",
+          "source_time": 1.6
+        },
+        {
+          "file": "02-misconception.png",
+          "source_time": 17.8
+        },
+        {
+          "file": "03-explain-early.png",
+          "source_time": 26.8
+        },
+        {
+          "file": "04-explain-complete.png",
+          "source_time": 32.7
+        },
+        {
+          "file": "05-pearl.png",
+          "source_time": 80.7
+        },
+        {
+          "file": "06-ending.png",
+          "source_time": 81.0
+        }
+      ],
+      "note": "解释图为主诊断候选，偏离标杆真人比例，不预先选优"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "model": "SenseNova-6.8-Code2Video",
+  "messages": [
+    {
+      "role": "user",
+      "content": "你是短视频剪辑导演。只输出JSON，不要解释。针对原声“很多人五年跳三回，以为积累清零。其实数学基础、工程经验、平台理解会留在你身上，失败也能成为下一次机会的基础。”设计三段共15秒的剪辑决策。每段包含start、end、caption、visual四字段，根对象字段为segments。保留说话人原意，画面采用干净的人物口播、关键词字幕和简单图解。"
+    }
+  ],
+  "temperature": 0.2,
+  "max_tokens": 500,
+  "stream": false
+}

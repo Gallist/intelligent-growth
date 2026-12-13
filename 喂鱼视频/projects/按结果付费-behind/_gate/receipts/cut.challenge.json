@@ -1,0 +1,16 @@
+{
+ "stage": "cut",
+ "case": null,
+ "style": "behind-word",
+ "items": [
+  {
+   "doc": "skills/live-clip/references/editing-rules.md",
+   "sha256": "e125f279ea4cf90c5d2fc68f7a64b0ee16b09bde851c859a8d513ec6f2596c6c",
+   "lines": [
+    14,
+    30,
+    74
+   ]
+  }
+ ]
+}

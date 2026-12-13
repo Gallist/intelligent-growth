@@ -1,0 +1,22 @@
+{
+  "key": {
+    "script": "c38cd43f18049226438b16f71c3024940c3812e1868384fd73bce95161aac16d",
+    "voice": "923a54940855c70c0a60db715118425de5d362e3c95a5e289f463fa4a4448443",
+    "data": "62b7e8a849f7a6b4524386f0a34cabd9c0ed845c2bb68af2695cd60ed9c42271",
+    "frames": 212,
+    "beats": {
+      "价值": 1.64,
+      "回答": 2.6,
+      "任务": 4.18,
+      "可验收的结果": 5.12
+    }
+  },
+  "id": "07",
+  "seconds": 6.72,
+  "frames": 212,
+  "decode": "pass",
+  "black": 0,
+  "freeze": 0,
+  "asr_match": 0.967,
+  "status": "rendered-needs-user-listening"
+}

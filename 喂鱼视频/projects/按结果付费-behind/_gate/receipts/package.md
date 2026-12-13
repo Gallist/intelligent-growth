@@ -1,0 +1,15 @@
+- skills/behind-word-viz/SKILL.md:52: 9. **导出**（用户说导出才做）：`$SK/scripts/export.sh $P <输出目录> "C1-片名:文件名"`；完了 `ffmpeg -v error -i <mp4> -f null -` 整条解码复核 + 抽查音画。
+- skills/behind-word-viz/SKILL.md:54:     - **泡泡老师封面定稿样式（前中后景，只出 3:4 + 4:3）**：`scripts/cover/layered.py`（背景 → 白→浅灰巨字 → Vision 抠像人物压字 → 红色手写英文），抠像 `swift scripts/cover/seg_still.swift 帧.png 遮罩.png`；帧从原片按原分辨率取（用 `_work/cN_segs.json` 把成片秒换成原片秒），挑有手势的帧。**竖拍原片的 4:3**：不能直接裁，用右边 3:4 人物 + 背后同帧放大虚化压暗 + 左边两行字，样例 `scripts/cover/layered_make_1108.py`（拷进工程 `_work/cover/` 改 SPEC 用）。
+- skills/behind-word-viz/SKILL.md:68: - 剔除 git 历史里的大文件前先把文件拷出去（`filter-branch` 会删工作区同名文件）；`.gitignore` 已排除 aroll/person/bgm/代理。
+- skills/behind-word-viz/references/style-rules.md:6: | 「你自己检查一下，不对劲哦，你这个音画都没有同步」 | 口播必须 `chk_aroll.py` ✅；直播录像不能跳读抽段 |
+- skills/behind-word-viz/references/style-rules.md:8: | 「能不能不要那个圆圈，或者稍微好看一点？……不是特别的精致」→ 三版对比选 A | 去掉圆角胶囊底框；正文猴尊宋体，序号同字体小号黄字放上方；不要斜体衬线数字、不要下划线 |
+- skills/behind-word-viz/references/style-rules.md:17: | 「导出前也自己检查下，抠图那部分有没有正常」 | `matte_qa.py`（人物层与口播逐帧像素差≈1、面积无突变）+ 全尺寸看帽檐/耳机线 |
+- skills/behind-word-viz/references/user-prefs.md:14: - 人在竖屏下半时，素材和动效放头顶上方（约 y150–420），人保持全屏，不缩圆窗。
+- skills/behind-word-viz/references/user-prefs.md:57: - 调新风格时不要套旧风格包。
+- skills/behind-word-viz/references/user-prefs.md:71: - 密度靠画面本身：真实素材、截图局部推近、多图快切、图上一两个重点字，不靠文字版式。
+- skills/behind-word-viz/references/components.md:11: | `Sfx at name lead` | 音效：pop click pos1-3 whoosh hu blow shutter stamp boom rise cash page type slide chalk beep gear |
+- skills/behind-word-viz/references/components.md:31: | `Knock at=[..]` | 包住元素：到点震一下（「敲敲门」「当当当」） |
+- skills/behind-word-viz/references/components.md:41: | `Fork3 from labels stem` | 从一点分出 2–3 条路，`[文字, 出现秒, 颜色]` |
+- cases/03-1104-痛苦越深越好/src/C6.tsx:3: import { C6_DUR, C6_SUBS } from "./data";
+- cases/03-1104-痛苦越深越好/src/C6.tsx:4: import { BEHIND_C6 } from "./behind";
+- cases/03-1104-痛苦越深越好/src/C6.tsx:10: const BGM_AT = 0.95;

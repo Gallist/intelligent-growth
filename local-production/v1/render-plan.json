@@ -1,0 +1,112 @@
+{
+  "segments": [
+    {
+      "source_start": 0.0,
+      "source_end": 4.1,
+      "headline": "五年跳三回，复利断裂很伤",
+      "visual_kind": "talking_head",
+      "visual_labels": [
+        "五年跳三回",
+        "这样断很伤",
+        "形不成复利资产"
+      ]
+    },
+    {
+      "source_start": 4.3,
+      "source_end": 13.2,
+      "headline": "超级作品与专业是什么关系",
+      "visual_kind": "talking_head",
+      "visual_labels": [
+        "工作五年",
+        "每年超级作品",
+        "大学专业",
+        "六件事关系"
+      ]
+    },
+    {
+      "source_start": 19.24,
+      "source_end": 23.15,
+      "headline": "牛人：六件事是递进关系",
+      "visual_kind": "talking_head",
+      "visual_labels": [
+        "牛人",
+        "六个东西",
+        "递进关系"
+      ]
+    },
+    {
+      "source_start": 23.38,
+      "source_end": 31.7,
+      "headline": "从数学到创业：递进关系拆解",
+      "visual_kind": "chain",
+      "visual_labels": [
+        "大学学数学",
+        "大厂工程师",
+        "平台算法规则"
+      ]
+    },
+    {
+      "source_start": 31.7,
+      "source_end": 43.65,
+      "headline": "创业产品与用户聚焦",
+      "visual_kind": "talking_head",
+      "visual_labels": [
+        "创业第一个产品",
+        "产品折了",
+        "用户聚焦蓝海"
+      ]
+    },
+    {
+      "source_start": 43.84,
+      "source_end": 53.15,
+      "headline": "张一鸣王兴黄峥：理工科与数学底蕴",
+      "visual_kind": "talking_head",
+      "visual_labels": [
+        "张一鸣",
+        "王兴",
+        "黄峥",
+        "理工科专业",
+        "极强数学底蕴"
+      ]
+    },
+    {
+      "source_start": 53.32,
+      "source_end": 64.25,
+      "headline": "大厂到连续创业：再进一步",
+      "visual_kind": "talking_head",
+      "visual_labels": [
+        "先去大厂",
+        "黄峥去Google",
+        "连续创业",
+        "基于原来理解",
+        "再进一步"
+      ]
+    },
+    {
+      "source_start": 64.52,
+      "source_end": 72.55,
+      "headline": "抖音：图文进化成视频",
+      "visual_kind": "talking_head",
+      "visual_labels": [
+        "头条分发算法",
+        "又进了一步",
+        "图文进化成视频"
+      ]
+    },
+    {
+      "source_start": 72.82,
+      "source_end": 81.45,
+      "headline": "把经历当珍珠，连成项链",
+      "visual_kind": "talking_head",
+      "visual_labels": [
+        "经历当作品",
+        "当成珍珠",
+        "连成项链"
+      ]
+    }
+  ],
+  "canvas": {
+    "portrait_mode": "full",
+    "subtitle_y": 850
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "programs": [],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 960,
+      "height": 540,
+      "duration": "18.633333",
+      "nb_frames": "559"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "24000",
+      "duration": "18.700000",
+      "nb_frames": "438"
+    }
+  ],
+  "format": {
+    "duration": "18.700000"
+  },
+  "frames": 559,
+  "decode": "pass",
+  "black_events": 0,
+  "freeze_events": 1,
+  "cue_source": "local ASR estimated word time; not manually verified",
+  "original_narration": true,
+  "faceless": true,
+  "voice_identity_similarity": "not evaluated",
+  "selected_voice": "original three utterances; retry 1 rejected"
+}

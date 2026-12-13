@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "basis": "170 sampled frames at 1 fps + Vision OCR; not independent audio transcription",
+  "source_duration": 169.855,
+  "timing_tolerance_seconds": 1,
+  "canvas": {
+    "width": 720,
+    "height": 1280,
+    "aspect": "9:16"
+  },
+  "observed": {
+    "primary": "natural-light close-up talking head",
+    "diagram_ranges_approx": [
+      [
+        27,
+        40
+      ],
+      [
+        73,
+        83
+      ],
+      [
+        135,
+        143
+      ]
+    ],
+    "diagram_fraction_approx": 0.183,
+    "chapter_ranges_approx": [
+      [
+        1,
+        4
+      ],
+      [
+        18,
+        21
+      ],
+      [
+        45,
+        48
+      ],
+      [
+        90,
+        92
+      ],
+      [
+        165,
+        168
+      ]
+    ],
+    "diagram_layout": {
+      "background": "near-black with subtle warm glow",
+      "title": "top-left",
+      "speaker_pip": "top-right circle, source speaker footage",
+      "diagram": "upper-middle",
+      "subtitle_y_fraction_approx": 0.65
+    },
+    "colors_descriptive": [
+      "warm orange",
+      "mint green",
+      "pale purple/blue",
+      "white",
+      "near-black"
+    ],
+    "diagram_types": [
+      "business empowerment then boss/team contrast",
+      "three content cards then execution/reward loop",
+      "workflow A / workflow B / repeat workshop"
+    ],
+    "animation": "progressive semantic reveal, synchronized to speech"
+  },
+  "narrative": [
+    {
+      "start": 0,
+      "end": 18,
+      "role": "contrarian hook + self-reported evidence + promise"
+    },
+    {
+      "start": 18,
+      "end": 45,
+      "role": "enterprise internal training: definition/mechanism/CTA"
+    },
+    {
+      "start": 45,
+      "end": 90,
+      "role": "tool-based training camp: concrete delivery/reward/CTA"
+    },
+    {
+      "start": 90,
+      "end": 165,
+      "role": "workshop: pain/implementation/retraining/benefit/CTA"
+    },
+    {
+      "start": 165,
+      "end": 169.855,
+      "role": "recap and choose one direction"
+    }
+  ],
+  "production_inferences": {
+    "do_not_copy_claims": true,
+    "retain_source_meaning": true,
+    "diagram_only_when_explaining_relationships": true,
+    "suggested_diagram_fraction": [
+      0.15,
+      0.25
+    ],
+    "pip_use_actual_speaker": true,
+    "subtitles": "short, white, single-line when possible",
+    "progressive_reveal_required": true,
+    "no_forced_three_products": true
+  },
+  "unverified": [
+    "music and sound effects",
+    "exact cuts",
+    "author actual workflow",
+    "claimed GMV independently"
+  ],
+  "rubric": {
+    "factual_fidelity": 25,
+    "argument_structure": 25,
+    "diagram_speech_sync": 20,
+    "visual_consistency": 15,
+    "captions_audio": 10,
+    "complete_ending": 5
+  },
+  "hard_fail": [
+    "invented claims",
+    "meaning-altering splice",
+    "cut-off speech",
+    "wrong key captions"
+  ]
+}

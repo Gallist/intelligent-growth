@@ -1,0 +1,15 @@
+{
+  "valid": true,
+  "segments": 9,
+  "duration": 74.08,
+  "diagram_fraction": 0.1123110151187905,
+  "seconds": 80.168301820755,
+  "usage": {
+    "completion_tokens": 476,
+    "prompt_tokens": 718,
+    "total_tokens": 1194,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

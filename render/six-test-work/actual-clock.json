@@ -1,0 +1,28 @@
+{
+  "duration": 2.0,
+  "canvas": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "speaker_height": 680,
+    "crop": "1140:1080:150:680",
+    "background": "0x090b11",
+    "headline_y": 115,
+    "labels_y": 400,
+    "subtitle_y": 880,
+    "font_size": 30,
+    "limit_audio": true
+  },
+  "segments": [
+    {
+      "segment": 0,
+      "source_start": 19.24,
+      "requested_source_end": 21.24,
+      "effective_source_end": 21.24,
+      "output_start": 0,
+      "output_end": 2.0,
+      "frames": 60,
+      "visual_kind": "chain"
+    }
+  ]
+}

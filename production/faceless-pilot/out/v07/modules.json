@@ -1,0 +1,161 @@
+[
+  {
+    "key": {
+      "script": "186a70b38710153791b159d891d206368b0f30bcc9e08e5ccf10c5a15c14f199",
+      "voice": "7701639e46ea48fe2529650c93caed043b8d63a9f9bb7739998085e170d90676",
+      "data": "62b7e8a849f7a6b4524386f0a34cabd9c0ed845c2bb68af2695cd60ed9c42271",
+      "frames": 135,
+      "beats": {
+        "个人智能体": 0.06,
+        "聊天机器人": 1.8,
+        "区别": 3.36
+      }
+    },
+    "id": "01",
+    "seconds": 4.16,
+    "frames": 135,
+    "decode": "pass",
+    "black": 0,
+    "freeze": 0,
+    "asr_match": 0.97,
+    "status": "rendered-needs-user-listening",
+    "reused": "v06 identical unchanged frame/audio"
+  },
+  {
+    "key": {
+      "script": "186a70b38710153791b159d891d206368b0f30bcc9e08e5ccf10c5a15c14f199",
+      "voice": "df457c92c15c02263bc8a0e6d7197c2a9a948a2eaabed13e71fcc3826ae86ea2",
+      "data": "62b7e8a849f7a6b4524386f0a34cabd9c0ed845c2bb68af2695cd60ed9c42271",
+      "frames": 130,
+      "beats": {
+        "聊天任务": 0.82,
+        "回答问题": 2.28,
+        "结束": 3.16
+      }
+    },
+    "id": "02",
+    "seconds": 4.0,
+    "frames": 130,
+    "decode": "pass",
+    "black": 0,
+    "freeze": 0,
+    "asr_match": 0.973,
+    "status": "rendered-needs-user-listening",
+    "reused": "v06 identical unchanged frame/audio"
+  },
+  {
+    "key": {
+      "script": "186a70b38710153791b159d891d206368b0f30bcc9e08e5ccf10c5a15c14f199",
+      "voice": "e0793bebe5f791d67a541d12d863fe5715f99ca09b08aec068458e46ae293a39",
+      "data": "62b7e8a849f7a6b4524386f0a34cabd9c0ed845c2bb68af2695cd60ed9c42271",
+      "frames": 210,
+      "beats": {
+        "目标": 1.74,
+        "调用工具": 2.58,
+        "检查结果": 3.78,
+        "下一步": 5.58
+      }
+    },
+    "id": "03",
+    "seconds": 6.64,
+    "frames": 210,
+    "decode": "pass",
+    "black": 0,
+    "freeze": 0,
+    "asr_match": 1.0,
+    "status": "rendered-needs-user-listening",
+    "reused": "v06 identical unchanged frame/audio"
+  },
+  {
+    "key": {
+      "script": "186a70b38710153791b159d891d206368b0f30bcc9e08e5ccf10c5a15c14f199",
+      "voice": "1deb583326a55bdc79362c275ecbd2a9fec5b838bd216affe0f3ee930bfbcb86",
+      "data": "62b7e8a849f7a6b4524386f0a34cabd9c0ed845c2bb68af2695cd60ed9c42271",
+      "frames": 195,
+      "beats": {
+        "十二条": 2.04,
+        "企业记录": 2.76,
+        "筛选": 3.56,
+        "三条": 5.04
+      }
+    },
+    "id": "04",
+    "seconds": 6.16,
+    "frames": 195,
+    "decode": "pass",
+    "black": 0,
+    "freeze": 0,
+    "asr_match": 1.0,
+    "status": "rendered-needs-user-listening",
+    "reused": "v06 identical unchanged frame/audio"
+  },
+  {
+    "key": {
+      "script": "186a70b38710153791b159d891d206368b0f30bcc9e08e5ccf10c5a15c14f199",
+      "voice": "2581ae998454c707c872ce0bf19d157379abe088192c314bf5a9644e7b8b8864",
+      "data": "62b7e8a849f7a6b4524386f0a34cabd9c0ed845c2bb68af2695cd60ed9c42271",
+      "frames": 214,
+      "beats": {
+        "读取数据": 0.46,
+        "检查": 2.34,
+        "招聘需求": 2.88,
+        "联系方式": 4.04,
+        "生成名单": 5.72
+      }
+    },
+    "id": "05",
+    "seconds": 6.8,
+    "frames": 214,
+    "decode": "pass",
+    "black": 0,
+    "freeze": 0,
+    "asr_match": 0.958,
+    "status": "rendered-needs-user-listening",
+    "reused": "v06 identical unchanged frame/audio"
+  },
+  {
+    "key": {
+      "script": "186a70b38710153791b159d891d206368b0f30bcc9e08e5ccf10c5a15c14f199",
+      "voice": "05945167f4c8197e9ea868c9142e0a7da46a701ba6c9eec8cabb314be6416ff0",
+      "data": "62b7e8a849f7a6b4524386f0a34cabd9c0ed845c2bb68af2695cd60ed9c42271",
+      "frames": 176,
+      "beats": {
+        "核对": 0.42,
+        "达标": 1.56,
+        "返回": 3.66,
+        "继续找": 4.46
+      }
+    },
+    "id": "06",
+    "seconds": 5.52,
+    "frames": 176,
+    "decode": "pass",
+    "black": 0,
+    "freeze": 0,
+    "asr_match": 1.0,
+    "status": "rendered-needs-user-listening"
+  },
+  {
+    "key": {
+      "script": "186a70b38710153791b159d891d206368b0f30bcc9e08e5ccf10c5a15c14f199",
+      "voice": "923a54940855c70c0a60db715118425de5d362e3c95a5e289f463fa4a4448443",
+      "data": "62b7e8a849f7a6b4524386f0a34cabd9c0ed845c2bb68af2695cd60ed9c42271",
+      "frames": 212,
+      "beats": {
+        "价值": 1.64,
+        "回答": 2.6,
+        "任务": 4.18,
+        "可验收的结果": 5.12
+      }
+    },
+    "id": "07",
+    "seconds": 6.72,
+    "frames": 212,
+    "decode": "pass",
+    "black": 0,
+    "freeze": 0,
+    "asr_match": 0.967,
+    "status": "rendered-needs-user-listening",
+    "reused": "v06 identical unchanged frame/audio"
+  }
+]

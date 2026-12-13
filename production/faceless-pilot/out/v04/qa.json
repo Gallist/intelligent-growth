@@ -1,0 +1,37 @@
+{
+  "programs": [],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 960,
+      "height": 540,
+      "duration": "42.400000",
+      "nb_frames": "1272"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "24000",
+      "duration": "42.400000",
+      "nb_frames": "995"
+    }
+  ],
+  "format": {
+    "duration": "42.400000"
+  },
+  "frames": 1272,
+  "decode": "pass",
+  "black_events": 0,
+  "freeze_events": 5,
+  "synthetic_example": true,
+  "modules": 7,
+  "voice_identity": "requires user listening",
+  "asr_match": [
+    0.97,
+    0.973,
+    1.0,
+    1.0,
+    0.958,
+    1.0,
+    0.967
+  ]
+}

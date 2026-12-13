@@ -1,0 +1,1 @@
+HTTP500 Compute error: Metal Insufficient Memory / kIOGPUCommandBufferCallbackErrorOutOfMemory; server.log at 11:43.

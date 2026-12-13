@@ -1,0 +1,4 @@
+file '$HOME/visual-video/render/multisegment-test-work/part-000.mov'
+file '$HOME/visual-video/render/multisegment-test-work/part-001.mov'
+file '$HOME/visual-video/render/multisegment-test-work/part-002.mov'
+file '$HOME/visual-video/render/multisegment-test-work/part-003.mov'

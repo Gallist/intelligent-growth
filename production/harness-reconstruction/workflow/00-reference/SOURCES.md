@@ -1,0 +1,17 @@
+# 00 证据及资产
+- 主标杆原片： https://www.douyin.com/video/7711408180730858762；本地 source/original.mp4
+- 作者流程： https://www.uisdc.com/vibe-motion-workflow
+- 代码： https://github.com/xiaopu-ai/xiaopu-motion-generator commit d361f2e0bac19154493be9a17ed4379b8c54436f
+- 原微信链接网页访问失败，以同作者优设版及仓库原始 Skill 为依据，不冒称看过微信正文。
+- 5个独立网页截图：public/evidence/anthropic.png https://www.anthropic.com/research/effective-harnesses-for-long-running-agents
+- openai.png https://openai.com/index/harness-engineering/
+- mitchell.png https://mitchellh.com/writing/my-ai-adoption-journey
+- pi.png https://mariozechner.at/posts/2025-11-30-pi-coding-agent/
+- metr.png https://metr.org/time-horizons/
+- 以上为本次公开页面截图，非原片截帧，页面版本可能与原作者当时不同。
+- 素材库道具与纹理来源：public/library/props/SOURCES.md、public/library/textures/SOURCES.md；仓库代码 MIT，素材逐项许可不同。
+- 精确未核验：DeepSeek/TRA E历史公告、原榜单、具体面试帖、LangChain原页、马具素材、Codex当时终端/规则文件、作者自有案例、原曲与音效独立轨。
+- 后续补采原页：langchain.png https://www.langchain.com/blog/the-anatomy-of-an-agent-harness
+- deepagents.png https://www.vtrivedy.com/posts/improving-deep-agents-with-harness-engineering
+- deepseek.png https://www.deepseek.com/harness/zh/
+- anthropic-iteration.png https://www.anthropic.com/research/harness-design-long-running-apps

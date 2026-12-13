@@ -1,0 +1,25 @@
+{
+  "programs": [],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "width": 960,
+      "height": 540,
+      "nb_frames": "559"
+    },
+    {
+      "codec_name": "aac",
+      "sample_rate": "24000",
+      "nb_frames": "441"
+    }
+  ],
+  "format": {
+    "duration": "18.675667"
+  },
+  "faceless": true,
+  "original_script": true,
+  "reference_audio_uploaded": false,
+  "identity_and_audio_quality": "candidate, requires user listening",
+  "source_model": "Qwen3-TTS 0.6B Base 8bit via MLX",
+  "shots": 3
+}

@@ -1,0 +1,22 @@
+{
+  "route": "SenseNova local editorial decisions + common Codex rendering",
+  "model_core_decisions_rewritten_by_codex": false,
+  "normalization": "local-production/v3/serialization-normalization.json",
+  "core_plan": "local-production/v3/plan.json",
+  "render_plan": "local-production/v3/render-plan.json",
+  "video": "outputs/local-V3.mp4",
+  "review": "reviews/local-V3.md",
+  "qa": "reviews/local-V3-native/result.json",
+  "files": {
+    "local-production/v3/response.json": "942022932aafecb92fb0d364d40846ce9707805d1be20f5272b636afadf24a91",
+    "local-production/v3/repair-response.json": "a3da450b412c7913de210c25d83b604e54a154463cb81c04d6293d238807fde6",
+    "local-production/v3/patch-response.json": "70efcea4fc134a3eea15589ad0163276b7e9de41b19e13e3903f1892b538e789",
+    "local-production/v3/patch.json": "1aa2486355a4e8b3d496fffe031b9042416cd048eaa285fb059cc4ab75973d8e",
+    "local-production/v3/plan.json": "959509c6a34df0e475b6b6a090fdf8eeebeaab7249e63aa257a374b30e723b2f",
+    "local-production/v3/render-plan.json": "1feff4ff6442774d3e74155aa3054f4357b132aa127b0b15a7443d3311c1fc8d",
+    "local-production/v3/native-evidence/renderer-snapshot.py": "35679617dfa90e0684254ca1d9ea4ff42ad002e7cb7a0d5abc85c69ee5f4b125",
+    "outputs/local-V3.mp4": "0c25f9a2b59e3d5965b66cca8a7089c4d7bb6e919fddb2040db0d2fc085b245f"
+  },
+  "service_inventory": "local-production/v3/native-evidence/service-inventory.json",
+  "current_service_not_stopped": true
+}

@@ -1,0 +1,29 @@
+{
+  "duration": 1.0,
+  "canvas": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "speaker_height": 680,
+    "crop": "1140:1080:150:680",
+    "background": "0x090b11",
+    "headline_y": 115,
+    "labels_y": 400,
+    "subtitle_y": 850,
+    "font_size": 34,
+    "portrait_mode": "full",
+    "mask_mode": "blur"
+  },
+  "segments": [
+    {
+      "segment": 0,
+      "source_start": 52.0,
+      "requested_source_end": 53.0,
+      "effective_source_end": 53.0,
+      "output_start": 0,
+      "output_end": 1.0,
+      "frames": 30,
+      "visual_kind": "talking_head"
+    }
+  ]
+}

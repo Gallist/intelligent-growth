@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"segments\": [\n    {\n      \"start\": 0,\n      \"end\": 5,\n      \"caption\": \"很多人五年跳三回，以为积累清零\",\n      \"visual\": \"人物口播，背景简洁，字幕强调“五年跳三回”\"\n    },\n    {\n      \"start\": 5,\n      \"end\": 10,\n      \"caption\": \"其实数学基础、工程经验、平台理解会留在你身上\",\n      \"visual\": \"画面切换为三个图标：数学公式、齿轮、平台架构，依次高亮\"\n    },\n    {\n      \"start\": 10,\n      \"end\": 15,\n      \"caption\": \"失败也能成为下一次机会的基础\",\n      \"visual\": \"人物微笑点头，背景出现阶梯上升的简单动画\"\n    }\n  ]\n}"
+      }
+    }
+  ],
+  "created": 1794335309,
+  "model": "SenseNova-6.8-Code2Video",
+  "system_fingerprint": "b12244-d5bbcd1f3",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 195,
+    "prompt_tokens": 107,
+    "total_tokens": 302,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-8y8T4veYCKIis1g6a102NJQVF3OebDqR",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 107,
+    "prompt_ms": 966.984,
+    "prompt_per_token_ms": 9.037233644859814,
+    "prompt_per_second": 110.6533303550007,
+    "predicted_n": 195,
+    "predicted_ms": 28849.302,
+    "predicted_per_token_ms": 148.70774226804124,
+    "predicted_per_second": 6.724599437449127
+  }
+}

@@ -1,0 +1,43 @@
+{
+ "stage": "plan",
+ "case": null,
+ "style": "behind-word",
+ "items": [
+  {
+   "doc": "skills/hook-opening/SKILL.md",
+   "sha256": "ca442d15c12bd135c91993ea5905a82daaa2ab7f6bb9c6c70819472b9c1843c8",
+   "lines": [
+    9,
+    99,
+    155
+   ]
+  },
+  {
+   "doc": "skills/hook-opening/references/hook-patterns.md",
+   "sha256": "3599c3d63cfc78f78f3b058456c91c856f8908ed10efdbf8c996d6be07e72df5",
+   "lines": [
+    68,
+    80,
+    126
+   ]
+  },
+  {
+   "doc": "skills/live-clip/references/selection.md",
+   "sha256": "d5defa6aac30c6c653594c82f051dee85f6df476516ebfee0409f6c0e43bf47e",
+   "lines": [
+    37,
+    42,
+    64
+   ]
+  },
+  {
+   "doc": "skills/live-clip/references/publish-pack.md",
+   "sha256": "aa88dabc25771fc5fa48443e3249d0001ada2da9ea9431670992cb5cec872da6",
+   "lines": [
+    1,
+    7,
+    26
+   ]
+  }
+ ]
+}

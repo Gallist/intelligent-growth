@@ -1,0 +1,120 @@
+{
+  "audio_pcm_checks": [
+    {
+      "segment": 0,
+      "samples": 196800,
+      "source_md5": "MD5=bf05b306b6c5834f1ef93f9d3dcc90ec",
+      "part_md5": "MD5=bf05b306b6c5834f1ef93f9d3dcc90ec",
+      "match": true,
+      "common_prefix_match": true,
+      "missing_bytes": 0
+    },
+    {
+      "segment": 1,
+      "samples": 427200,
+      "source_md5": "MD5=3401a11b2f63ba9e914437f373b91469",
+      "part_md5": "MD5=c6f653003e353e4a0af4e588c5b4fc56",
+      "match": false,
+      "common_prefix_match": true,
+      "missing_bytes": 4
+    },
+    {
+      "segment": 2,
+      "samples": 260800,
+      "source_md5": "MD5=9a134355139f210f5ccf33405fe71776",
+      "part_md5": "MD5=73b9315a3305cfe4de51ae20ff58a0eb",
+      "match": false,
+      "common_prefix_match": true,
+      "missing_bytes": 4
+    },
+    {
+      "segment": 3,
+      "samples": 187200,
+      "source_md5": "MD5=738389f9a0c7c03dcb1983e7e91f4ad4",
+      "part_md5": "MD5=738389f9a0c7c03dcb1983e7e91f4ad4",
+      "match": true,
+      "common_prefix_match": true,
+      "missing_bytes": 0
+    },
+    {
+      "segment": 4,
+      "samples": 494400,
+      "source_md5": "MD5=4542b3832c20a15e466298417d9caf06",
+      "part_md5": "MD5=1b01cdea766d10dd8e33fd3246939256",
+      "match": false,
+      "common_prefix_match": true,
+      "missing_bytes": 4
+    },
+    {
+      "segment": 5,
+      "samples": 408000,
+      "source_md5": "MD5=fdf1d4f933f9996ed0ce72cde0c8c4f3",
+      "part_md5": "MD5=b07cfd78f406526c30eeb04f9e729c5f",
+      "match": false,
+      "common_prefix_match": true,
+      "missing_bytes": 4
+    },
+    {
+      "segment": 6,
+      "samples": 688000,
+      "source_md5": "MD5=0eaaca972bb42da93291e2e5e65d61d5",
+      "part_md5": "MD5=281822edeb36df09c39b15dec11dcb92",
+      "match": false,
+      "common_prefix_match": true,
+      "missing_bytes": 4
+    },
+    {
+      "segment": 7,
+      "samples": 342400,
+      "source_md5": "MD5=860e97ffbd03bacf510462491b0bb632",
+      "part_md5": "MD5=e08319d87d89803fbccd0545f88cb5d6",
+      "match": false,
+      "common_prefix_match": true,
+      "missing_bytes": 4
+    },
+    {
+      "segment": 8,
+      "samples": 385600,
+      "source_md5": "MD5=27f427fa342ee5fa1f865cc9d8792550",
+      "part_md5": "MD5=27f427fa342ee5fa1f865cc9d8792550",
+      "match": true,
+      "common_prefix_match": true,
+      "missing_bytes": 0
+    },
+    {
+      "segment": 9,
+      "samples": 414400,
+      "source_md5": "MD5=21d96a6372b26ccc4073030962f7c254",
+      "part_md5": "MD5=3ebd96d090d1f3c85898f81d326c2afc",
+      "match": false,
+      "common_prefix_match": true,
+      "missing_bytes": 4
+    }
+  ],
+  "word_boundary_flags": [],
+  "subtitle_flags": [],
+  "probe": {
+    "programs": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 720,
+        "height": 1280,
+        "duration": "79.266667",
+        "nb_frames": "2378"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "duration": "79.266000",
+        "nb_frames": "3717"
+      }
+    ],
+    "format": {
+      "duration": "79.266667",
+      "size": "21776027"
+    }
+  },
+  "renderer_sha256": "015659b2115a7f6980844055693d5896684c89fcf4e43231657909bfd8923a3f",
+  "scope": "PCM consistency and ASR word boundaries checked; not a full human auditory review. Source captions only partially text-verified."
+}

@@ -1,0 +1,121 @@
+{
+  "duration": 79.26666666666668,
+  "canvas": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "speaker_height": 680,
+    "crop": "1140:1080:150:680",
+    "background": "0x090b11",
+    "headline_y": 115,
+    "labels_y": 400,
+    "subtitle_y": 850,
+    "font_size": 34,
+    "portrait_mode": "full",
+    "headline_duration": 3.0,
+    "mask_mode": "blur",
+    "limit_audio": true
+  },
+  "segments": [
+    {
+      "segment": 0,
+      "source_start": 0.0,
+      "requested_source_end": 4.1,
+      "effective_source_end": 4.1,
+      "output_start": 0,
+      "output_end": 4.1,
+      "frames": 123,
+      "visual_kind": "talking_head"
+    },
+    {
+      "segment": 1,
+      "source_start": 4.3,
+      "requested_source_end": 13.2,
+      "effective_source_end": 13.2,
+      "output_start": 4.1,
+      "output_end": 13.0,
+      "frames": 267,
+      "visual_kind": "talking_head"
+    },
+    {
+      "segment": 2,
+      "source_start": 13.58,
+      "requested_source_end": 19.0,
+      "effective_source_end": 19.013333333333335,
+      "output_start": 13.0,
+      "output_end": 18.433333333333334,
+      "frames": 163,
+      "visual_kind": "talking_head"
+    },
+    {
+      "segment": 3,
+      "source_start": 19.24,
+      "requested_source_end": 23.15,
+      "effective_source_end": 23.139999999999997,
+      "output_start": 18.433333333333334,
+      "output_end": 22.333333333333332,
+      "frames": 117,
+      "visual_kind": "talking_head"
+    },
+    {
+      "segment": 4,
+      "source_start": 23.38,
+      "requested_source_end": 33.68,
+      "effective_source_end": 33.68,
+      "output_start": 22.333333333333332,
+      "output_end": 32.63333333333333,
+      "frames": 309,
+      "visual_kind": "talking_head"
+    },
+    {
+      "segment": 5,
+      "source_start": 33.8,
+      "requested_source_end": 42.3,
+      "effective_source_end": 42.3,
+      "output_start": 32.63333333333333,
+      "output_end": 41.13333333333333,
+      "frames": 255,
+      "visual_kind": "talking_head"
+    },
+    {
+      "segment": 6,
+      "source_start": 42.66,
+      "requested_source_end": 57.0,
+      "effective_source_end": 56.99333333333333,
+      "output_start": 41.13333333333333,
+      "output_end": 55.46666666666667,
+      "frames": 430,
+      "visual_kind": "talking_head"
+    },
+    {
+      "segment": 7,
+      "source_start": 57.12,
+      "requested_source_end": 64.25,
+      "effective_source_end": 64.25333333333333,
+      "output_start": 55.46666666666667,
+      "output_end": 62.6,
+      "frames": 214,
+      "visual_kind": "steps"
+    },
+    {
+      "segment": 8,
+      "source_start": 64.52,
+      "requested_source_end": 72.55,
+      "effective_source_end": 72.55333333333333,
+      "output_start": 62.6,
+      "output_end": 70.63333333333334,
+      "frames": 241,
+      "visual_kind": "talking_head"
+    },
+    {
+      "segment": 9,
+      "source_start": 72.82,
+      "requested_source_end": 81.455,
+      "effective_source_end": 81.45333333333332,
+      "output_start": 70.63333333333334,
+      "output_end": 79.26666666666668,
+      "frames": 259,
+      "visual_kind": "chain"
+    }
+  ]
+}

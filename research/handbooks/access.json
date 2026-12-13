@@ -1,0 +1,22 @@
+[
+  {
+    "name": "growth",
+    "url": "https://bytedance.larkoffice.com/docx/KIbKdJr8Lo42amxzKY3cCiaFn4b",
+    "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+  },
+  {
+    "name": "featured",
+    "url": "https://bytedance.larkoffice.com/docx/KFRZdy6k4oVSh8xh4NAcYG2Qnab",
+    "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+  },
+  {
+    "name": "opening",
+    "url": "https://bytedance.larkoffice.com/docx/FuMKdUceZoOu96xyXwdc7516ngd",
+    "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+  },
+  {
+    "name": "paid",
+    "url": "https://bytedance.larkoffice.com/docx/EbOMdrXFsogaZ0xNQEocX8uIn5c",
+    "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+  }
+]

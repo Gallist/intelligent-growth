@@ -1,0 +1,18 @@
+{
+ "stage": "export",
+ "gate_sha256": "f1af454f4c32c1c5dc11428b743b619ea5427295a4c726d833aaf5b7fd3c214a",
+ "prev": "988fd62d23be703fcca8738571c898f06dddffd5749fb4ae9ae9e9b350cb762c",
+ "files": {
+  "_gate/user_confirmed_export.txt": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+  "public/aroll_c1.mp4": "999d0529e2cf9f23e47961e20cd61a9b23e95fc0345ea04ee40ea5bf5c0306be"
+ },
+ "style": "behind-word",
+ "outputs": {
+  "c1": {
+   "path": "$HOME/visual-video/喂鱼视频/projects/按结果付费-behind/out/成片/按结果付费_满分成片.mp4",
+   "sha256": "ffa22e8407b0f790ee506bc4cf164bfb1022a5b0f3b879a0a8826f71db3db23e"
+  }
+ },
+ "seal": "7e77f2f85ada98ce6d4de7271560bd2662c2656279b59a2083824709a962f41f",
+ "passed_at": "2026-12-06T17:16:01+00:00"
+}

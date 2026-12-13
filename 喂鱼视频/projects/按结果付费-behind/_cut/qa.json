@@ -1,0 +1,25 @@
+{
+ "frames": 926,
+ "seconds": 30.867,
+ "segments": 5,
+ "audio_frames_expected": 1481600,
+ "lufs": -13.1,
+ "true_peak_dbfs": -1.4,
+ "text_ratio": 0.9439,
+ "peak_cut_flags": [],
+ "missing_or_changed": [
+  "解什么是【r】aas什",
+  "么是ra【as】什么是a",
+  "方式你跟【它】说我能通",
+  "级的指标【但】他其实是",
+  "这样其实【是】会更加沉",
+  "是会更加【沉溺】的以结果"
+ ],
+ "heard_extra": [
+  "什么是a【gent】什么是a",
+  "么是ai【那】如果你把",
+  "方式你跟【他】说我能通",
+  "级的指标【那】他其实是",
+  "实会更加【诚意】的以结果"
+ ]
+}

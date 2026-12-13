@@ -1,7 +1,6 @@
 #!/bin/zsh
 set -euo pipefail
-ROOT="$(cd "$(dirname "${0:A}")/.." && pwd)"
-export PROJECT_ROOT="$ROOT"
+ROOT="$HOME/visual-video/production/personal-agent-explainer"
 mkdir -p "$ROOT/public/audio"
 say -v Tingting -r 185 -o "$ROOT/public/audio/scene-01.aiff" "今天的人工智能，已经能帮你查航班、订酒店、安排日程。但如果航班延误、酒店要改、会议要顺延，你敢把后面这一串事都交给它吗？"
 say -v Tingting -r 185 -o "$ROOT/public/audio/scene-02.aiff" "可以把它们理解成三种产品形态：聊天机器人回答问题，任务型智能体完成单次任务，个人智能体持续管理一件事。"
@@ -13,8 +12,8 @@ for f in "$ROOT"/public/audio/scene-*.aiff; do
   afconvert -f WAVE -d LEI16@48000 "$f" "${f%.aiff}.wav"
 done
 python3 - <<'PY'
-import json, os, pathlib, re, subprocess
-root=pathlib.Path(os.environ["PROJECT_ROOT"])
+import json, pathlib, re, subprocess
+root=pathlib.Path("$HOME/visual-video/production/personal-agent-explainer")
 rows=[]
 for i in range(1,7):
     f=root/f"public/audio/scene-{i:02d}.wav"

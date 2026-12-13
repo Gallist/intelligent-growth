@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/launch/title.gif" width="100%" alt="SenseNova 6.8 Code2Video">
+<img src="media/launch/title.gif" width="100%" alt="SenseNova 6.8 Code2Video">
 
 # SenseNova 6.8 Code2Video
 
@@ -10,11 +10,11 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-<a href="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/launch/sensenova_codevideo_launch_film.mp4"><img src="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/launch/sensenova_codevideo_launch_film.gif" width="100%" alt="SenseNova 6.8 Code2Video launch film"></a>
+<a href="media/launch/sensenova_codevideo_launch_film.mp4"><img src="media/launch/sensenova_codevideo_launch_film.gif" width="100%" alt="SenseNova 6.8 Code2Video launch film"></a>
 
-**[▶ Watch the 90-second launch film](https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/launch/sensenova_codevideo_launch_film.mp4)** &nbsp;·&nbsp; **[🤗 Hugging Face][hf]**
+**[▶ Watch the 90-second launch film](media/launch/sensenova_codevideo_launch_film.mp4)** &nbsp;·&nbsp; **[🤗 Hugging Face][hf]**
 
-<sub>The launch film was made by SenseNova 6.8 Code2Video, and so was every video that appears in it. The full films are in the <a href="https://github.com/OpenSenseNova/SenseNova-6.8-Code2Video/tree/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/showcase">upstream showcase</a>.</sub>
+<sub>The launch film was made by SenseNova 6.8 Code2Video, and so was every video that appears in it. The full films are in <a href="media/showcase/"><code>media/showcase/</code></a>.</sub>
 
 </div>
 
@@ -56,13 +56,13 @@ Generative models now produce convincing lighting, materials and motion, but the
 
 ## 🎬 Showcase
 
-<img src="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/launch/wall.gif" width="100%" alt="Nine films made by SenseNova 6.8 Code2Video">
+<img src="media/launch/wall.gif" width="100%" alt="Nine films made by SenseNova 6.8 Code2Video">
 
 <div align="center">
 
-<a href="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/showcase/forest_landslide.mp4">Can a Forest Hide a Landslide?</a> · <a href="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/showcase/fourier_light_painting.mp4">Fourier Light Painting</a> · <a href="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/showcase/signal_noise_shape.mp4">Signal / Noise / Shape</a><br>
-<a href="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/showcase/paper_and_ink_bookshop.mp4">Paper &amp; Ink</a> · <a href="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/showcase/clock_clock.mp4">Clock Clock</a> · <a href="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/showcase/golden_spiral_sunflower.mp4">Golden Spiral and Sunflower</a><br>
-<a href="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/showcase/paper_sea.mp4">Paper Sea</a> · <a href="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/showcase/a_to_z.mp4">A to Z</a> · <a href="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/showcase/robot_night_lamp.mp4">Robot and the Night Lamp</a>
+<a href="media/showcase/forest_landslide.mp4">Can a Forest Hide a Landslide?</a> · <a href="media/showcase/fourier_light_painting.mp4">Fourier Light Painting</a> · <a href="media/showcase/signal_noise_shape.mp4">Signal / Noise / Shape</a><br>
+<a href="media/showcase/paper_and_ink_bookshop.mp4">Paper &amp; Ink</a> · <a href="media/showcase/clock_clock.mp4">Clock Clock</a> · <a href="media/showcase/golden_spiral_sunflower.mp4">Golden Spiral and Sunflower</a><br>
+<a href="media/showcase/paper_sea.mp4">Paper Sea</a> · <a href="media/showcase/a_to_z.mp4">A to Z</a> · <a href="media/showcase/robot_night_lamp.mp4">Robot and the Night Lamp</a>
 
 <sub>Click a title for the full film with sound.</sub>
 
@@ -78,9 +78,9 @@ We asked it for a retro airport split-flap board, then turned it into a more des
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/launch/departures_v1.mp4"><img src="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/launch/departures_v1.gif" width="100%" alt="First cut"></a><br><b>First cut</b><br><sub>A dark board under a spotlight</sub></td>
-<td align="center" valign="top" width="33%"><a href="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/launch/departures_v2.mp4"><img src="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/launch/departures_v2.gif" width="100%" alt="Round 2"></a><br><b>Round 2</b><br><sub>Restyled as a bright pastel hotel lobby</sub></td>
-<td align="center" valign="top" width="33%"><a href="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/launch/departures_v3.mp4"><img src="https://raw.githubusercontent.com/OpenSenseNova/SenseNova-6.8-Code2Video/d847ace68b51783fe21415bf2cf59c64ec8b9558/media/launch/departures_v3.gif" width="100%" alt="Round 3"></a><br><b>Round 3</b><br><sub>A plane overhead and travellers with luggage</sub></td>
+<td align="center" valign="top" width="33%"><a href="media/launch/departures_v1.mp4"><img src="media/launch/departures_v1.gif" width="100%" alt="First cut"></a><br><b>First cut</b><br><sub>A dark board under a spotlight</sub></td>
+<td align="center" valign="top" width="33%"><a href="media/launch/departures_v2.mp4"><img src="media/launch/departures_v2.gif" width="100%" alt="Round 2"></a><br><b>Round 2</b><br><sub>Restyled as a bright pastel hotel lobby</sub></td>
+<td align="center" valign="top" width="33%"><a href="media/launch/departures_v3.mp4"><img src="media/launch/departures_v3.gif" width="100%" alt="Round 3"></a><br><b>Round 3</b><br><sub>A plane overhead and travellers with luggage</sub></td>
 </tr>
 </table>
 

@@ -1,0 +1,22 @@
+{
+  "key": {
+    "script": "c38cd43f18049226438b16f71c3024940c3812e1868384fd73bce95161aac16d",
+    "voice": "1deb583326a55bdc79362c275ecbd2a9fec5b838bd216affe0f3ee930bfbcb86",
+    "data": "62b7e8a849f7a6b4524386f0a34cabd9c0ed845c2bb68af2695cd60ed9c42271",
+    "frames": 195,
+    "beats": {
+      "十二条": 2.04,
+      "企业记录": 2.76,
+      "筛选": 3.56,
+      "三条": 5.04
+    }
+  },
+  "id": "04",
+  "seconds": 6.16,
+  "frames": 195,
+  "decode": "pass",
+  "black": 0,
+  "freeze": 0,
+  "asr_match": 1.0,
+  "status": "rendered-needs-user-listening"
+}

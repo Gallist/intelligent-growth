@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"replacements\": [\n    {\n      \"index\": 3,\n      \"segments\": [\n        {\n          \"source_start\": 19.24,\n          \"source_end\": 23.15,\n          \"headline\": \"牛人六件事\",\n          \"visual_kind\": \"talking_head\",\n          \"visual_labels\": []\n        },\n        {\n          \"source_start\": 23.38,\n          \"source_end\": 35.50,\n          \"headline\": \"从专业到产品\",\n          \"visual_kind\": \"steps\",\n          \"visual_labels\": [\n            {\n              \"label\": \"大学数学\",\n              \"label_times\": [0.0]\n            },\n            {\n              \"label\": \"大厂工程师\",\n              \"label_times\": [2.64]\n            },\n            {\n              \"label\": \"算法和平台规则\",\n              \"label_times\": [4.82]\n            },\n            {\n              \"label\": \"第一个产品\",\n              \"label_times\": [8.32]\n            }\n          ]\n        }\n      ]\n    },\n    {\n      \"index\": 5,\n      \"segments\": [\n        {\n          \"source_start\": 42.66,\n          \"source_end\": 53.15,\n          \"headline\": \"\",\n          \"visual_kind\": \"talking_head\",\n          \"visual_labels\": []\n        }\n      ]\n    }\n  ]\n}"
+      }
+    }
+  ],
+  "created": 1794340000,
+  "model": "SenseNova-6.8-Code2Video",
+  "system_fingerprint": "b12244-d5bbcd1f3",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 348,
+    "prompt_tokens": 390,
+    "total_tokens": 738,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-yffCegNKjEQen2mLqHBdYlbKpcgkNs8t",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 390,
+    "prompt_ms": 10049.032,
+    "prompt_per_token_ms": 25.766748717948715,
+    "prompt_per_second": 38.809708238564674,
+    "predicted_n": 348,
+    "predicted_ms": 58209.918,
+    "predicted_per_token_ms": 167.7519250720461,
+    "predicted_per_second": 5.961183453307734
+  }
+}

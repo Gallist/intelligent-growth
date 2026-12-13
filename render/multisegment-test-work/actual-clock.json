@@ -1,0 +1,57 @@
+{
+  "duration": 8.0,
+  "canvas": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "speaker_height": 680,
+    "crop": "1140:1080:150:680",
+    "background": "0x090b11",
+    "headline_y": 115,
+    "labels_y": 400,
+    "subtitle_y": 880,
+    "font_size": 30
+  },
+  "segments": [
+    {
+      "segment": 0,
+      "source_start": 0.0,
+      "requested_source_end": 2.0,
+      "effective_source_end": 2.0,
+      "output_start": 0,
+      "output_end": 2.0,
+      "frames": 60,
+      "visual_kind": "talking_head"
+    },
+    {
+      "segment": 1,
+      "source_start": 17.32,
+      "requested_source_end": 19.32,
+      "effective_source_end": 19.32,
+      "output_start": 2.0,
+      "output_end": 4.0,
+      "frames": 60,
+      "visual_kind": "steps"
+    },
+    {
+      "segment": 2,
+      "source_start": 36.62,
+      "requested_source_end": 38.62,
+      "effective_source_end": 38.62,
+      "output_start": 4.0,
+      "output_end": 6.0,
+      "frames": 60,
+      "visual_kind": "contrast"
+    },
+    {
+      "segment": 3,
+      "source_start": 75.32,
+      "requested_source_end": 77.32,
+      "effective_source_end": 77.32,
+      "output_start": 6.0,
+      "output_end": 8.0,
+      "frames": 60,
+      "visual_kind": "chain"
+    }
+  ]
+}

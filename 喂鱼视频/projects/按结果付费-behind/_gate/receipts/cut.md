@@ -1,0 +1,3 @@
+- skills/live-clip/references/editing-rules.md:14: | 行尾不写标点 | 按「，」处理，因为换行本身就是一次半句停顿 |
+- skills/live-clip/references/editing-rules.md:30: - **意思说完了**，下一句换了主语或话题，用「。」；
+- skills/live-clip/references/editing-rules.md:74: - **英文和术语**：统一大小写和写法，比如 DeepSeek、GPT-3.5、Prompt Engineering、Context、Harness Engineering、Agent、Codex、Claude、AIGC、FDE、MCN、IP、vlog。常用的写进 `cut.json` 的 `glossary`，会自动统一，但只对单个分词生效。

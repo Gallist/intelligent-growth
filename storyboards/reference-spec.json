@@ -1,0 +1,503 @@
+{
+  "canvas": [
+    720,
+    1280
+  ],
+  "evidence": "Six original-resolution decoded PNGs; Vision OCR bounding boxes; manual geometric inspection; 5x5 median color samples. Font sizes are render estimates, not recovered authoring metadata.",
+  "frames": [
+    {
+      "seconds": 1.5,
+      "text_bounds": [
+        {
+          "text": "PART 01",
+          "bbox_xywh_px": [
+            74,
+            180,
+            84,
+            20
+          ],
+          "confidence": 0.5
+        },
+        {
+          "text": "卖培训的时代要过去",
+          "bbox_xywh_px": [
+            70,
+            222,
+            564,
+            68
+          ],
+          "confidence": 1
+        },
+        {
+          "text": "课不好卖了",
+          "bbox_xywh_px": [
+            78,
+            308,
+            156,
+            34
+          ],
+          "confidence": 0.30000001192092896
+        },
+        {
+          "text": "接下来卖培训的时代真的要过去了",
+          "bbox_xywh_px": [
+            64,
+            862,
+            590,
+            44
+          ],
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "seconds": 138,
+      "text_bounds": [
+        {
+          "text": "工作坊还能复训",
+          "bbox_xywh_px": [
+            76,
+            178,
+            306,
+            48
+          ],
+          "confidence": 1
+        },
+        {
+          "text": "这次：流程A）",
+          "bbox_xywh_px": [
+            116,
+            402,
+            176,
+            45
+          ],
+          "confidence": 0.5
+        },
+        {
+          "text": "工作坊",
+          "bbox_xywh_px": [
+            300,
+            564,
+            122,
+            44
+          ],
+          "confidence": 0.5
+        },
+        {
+          "text": "就你这次搭建了这个流程",
+          "bbox_xywh_px": [
+            149,
+            864,
+            421,
+            48
+          ],
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "seconds": 15,
+      "text_bounds": [
+        {
+          "text": "我用这条视频给你分享",
+          "bbox_xywh_px": [
+            172,
+            862,
+            378,
+            42
+          ],
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "seconds": 167,
+      "text_bounds": [
+        {
+          "text": "PART 05",
+          "bbox_xywh_px": [
+            74,
+            166,
+            84,
+            20
+          ],
+          "confidence": 0.5
+        },
+        {
+          "text": "③ 工作坊",
+          "bbox_xywh_px": [
+            78,
+            204,
+            118,
+            29
+          ],
+          "confidence": 0.5
+        },
+        {
+          "text": "选一个全力以赴",
+          "bbox_xywh_px": [
+            70,
+            255,
+            441,
+            71
+          ],
+          "confidence": 0.5
+        },
+        {
+          "text": "这3种产品今年最流行",
+          "bbox_xywh_px": [
+            74,
+            344,
+            304,
+            34
+          ],
+          "confidence": 1
+        },
+        {
+          "text": "这3种产品都是今年最流行的",
+          "bbox_xywh_px": [
+            112,
+            864,
+            491,
+            59
+          ],
+          "confidence": 1
+        }
+      ]
+    },
+    {
+      "seconds": 32,
+      "text_bounds": [
+        {
+          "text": "老板的新认知",
+          "bbox_xywh_px": [
+            78,
+            180,
+            258,
+            44
+          ],
+          "confidence": 1
+        },
+        {
+          "text": "老板",
+          "bbox_xywh_px": [
+            174,
+            412,
+            50,
+            26
+          ],
+          "confidence": 0.5
+        },
+        {
+          "text": "了",
+          "bbox_xywh_px": [
+            346,
+            872,
+            28,
+            30
+          ],
+          "confidence": 0.30000001192092896
+        }
+      ]
+    },
+    {
+      "seconds": 76,
+      "text_bounds": [
+        {
+          "text": "每天3条短视频",
+          "bbox_xywh_px": [
+            78,
+            182,
+            296,
+            44
+          ],
+          "confidence": 0.30000001192092896
+        },
+        {
+          "text": "人设",
+          "bbox_xywh_px": [
+            146,
+            596,
+            66,
+            36
+          ],
+          "confidence": 0.5
+        },
+        {
+          "text": "短视频",
+          "bbox_xywh_px": [
+            150,
+            634,
+            60,
+            22
+          ],
+          "confidence": 0.5
+        },
+        {
+          "text": "流量",
+          "bbox_xywh_px": [
+            326,
+            596,
+            68,
+            34
+          ],
+          "confidence": 1
+        },
+        {
+          "text": "短视频",
+          "bbox_xywh_px": [
+            330,
+            634,
+            62,
+            22
+          ],
+          "confidence": 0.5
+        },
+        {
+          "text": "营销",
+          "bbox_xywh_px": [
+            508,
+            596,
+            66,
+            34
+          ],
+          "confidence": 1
+        },
+        {
+          "text": "短视频",
+          "bbox_xywh_px": [
+            512,
+            634,
+            60,
+            22
+          ],
+          "confidence": 0.5
+        }
+      ]
+    }
+  ],
+  "measured_colors_76s": {
+    "top_black": "#09090b",
+    "warm_glow": "#231a1c",
+    "cool_glow": "#161a28",
+    "bottom_black": "#090b11",
+    "card_fill": "#13161b",
+    "purple_icon": "#8bb2fd",
+    "orange_icon": "#fb894c",
+    "green_icon": "#7adfa4"
+  },
+  "type_scale_px_estimate": {
+    "chapter_kicker": 22,
+    "chapter_main": 60,
+    "chapter_support": 32,
+    "diagram_title_heavy": 44,
+    "body_subtitle": 36,
+    "diagram_card_main": 34,
+    "diagram_card_secondary": 22
+  },
+  "chapter_layout": {
+    "left_margin": 74,
+    "kicker_y": [
+      166,
+      180
+    ],
+    "main_y": [
+      222,
+      255
+    ],
+    "main_bounds_examples": [
+      [
+        70,
+        222,
+        564,
+        68
+      ],
+      [
+        70,
+        255,
+        441,
+        71
+      ]
+    ],
+    "support_y": [
+      308,
+      344
+    ],
+    "background_treatment": "localized dark/blurred translucent gradient over upper portrait, not opaque full-width caption bar"
+  },
+  "diagram_layout": {
+    "title_box": [
+      78,
+      178,
+      310,
+      50
+    ],
+    "title_max_right": 415,
+    "pip_bbox": [
+      455,
+      140,
+      188,
+      188
+    ],
+    "pip_center": [
+      549,
+      234
+    ],
+    "pip_diameter": 188,
+    "pip_border_px_approx": 3,
+    "pip_border": "warm off-white",
+    "subtitle_center_x": 360,
+    "subtitle_ink_y": [
+      864,
+      906
+    ],
+    "portrait_subtitle_same_baseline": true,
+    "content_bounds": [
+      98,
+      357,
+      524,
+      463
+    ]
+  },
+  "diagram_76s": {
+    "cards": [
+      [
+        98,
+        399,
+        163,
+        256
+      ],
+      [
+        279,
+        399,
+        163,
+        256
+      ],
+      [
+        459,
+        399,
+        163,
+        256
+      ]
+    ],
+    "corner_radius_approx": 22,
+    "stroke_width_approx": 3,
+    "play_icon_centers": [
+      [
+        180,
+        507
+      ],
+      [
+        360,
+        507
+      ],
+      [
+        540,
+        507
+      ]
+    ],
+    "play_icon_triangle_size_approx": [
+      36,
+      40
+    ],
+    "labels_y": 596,
+    "secondary_y": 634,
+    "relationship": "parallel category cards, not chain; progressive reveal tracked separately"
+  },
+  "diagram_32s": {
+    "boss_icon_bbox_approx": [
+      166,
+      448,
+      65,
+      70
+    ],
+    "boss_label_bbox": [
+      174,
+      412,
+      50,
+      26
+    ],
+    "relationship": "single boss stage before team appears; reproduce progression not entire completed scene at start"
+  },
+  "diagram_138s": {
+    "orbit_bbox_approx": [
+      130,
+      357,
+      461,
+      462
+    ],
+    "orbit": "thin dotted low-contrast circle",
+    "center_node_bbox_approx": [
+      245,
+      533,
+      230,
+      110
+    ],
+    "node_radius_approx": 30,
+    "node_style": "orange edge and restrained glow; dark brown translucent fill",
+    "workflow_A_pill_bbox_approx": [
+      98,
+      397,
+      201,
+      58
+    ],
+    "relationship": "workflow steps positioned along repeat-learning orbit, not plain stacked cards"
+  },
+  "portrait_observation": {
+    "15s_head_hair_to_chin_bbox_approx": [
+      0,
+      148,
+      508,
+      738
+    ],
+    "15s_eye_line_y_approx": 548,
+    "1_5s_head_hair_to_chin_bbox_approx": [
+      136,
+      173,
+      498,
+      710
+    ],
+    "framing": "full-bleed moving close-up, body continues below; no table-dominant lower third; white caption directly on chest",
+    "source_difference": "Ming source is seated tabletop, fixed wider camera and burned captions. Cannot claim to recreate window light/handheld angle or recover missing image."
+  },
+  "nonnegotiable_match_gates": [
+    {
+      "id": "G1",
+      "gate": "Full portrait frame: no black horizontal slab, no floating crop seam, no duplicated/blurred body strip; either clean source crop or disclose unavoidable burned caption limitation."
+    },
+    {
+      "id": "G2",
+      "gate": "Chapter main title is dominant (~60px), kicker ~22px, support ~32px; diagram title ~44px heavy. Do not use 30–38px generic titles for every role."
+    },
+    {
+      "id": "G3",
+      "gate": "Diagram title left x≈78 y≈180; PIP diameter≈188 at x455 y140; title never intersects circle; tolerance 12px position and 10% size."
+    },
+    {
+      "id": "G4",
+      "gate": "Diagram must encode intended relation with matching geometry/iconography; labeled rectangles alone fail. Parallel / contrast / orbit / chain need distinct compositions."
+    },
+    {
+      "id": "G5",
+      "gate": "Diagram palette includes warm/cool low contrast background glow, rounded cards, clear color semantics. Flat black + thin square boxes fails."
+    },
+    {
+      "id": "G6",
+      "gate": "Progressive frames must show before/after meaningful node reveals aligned to speech, not all labels at once; storyboard must present at least two states."
+    },
+    {
+      "id": "G7",
+      "gate": "Subtitle baseline stays around y865–905 on 720×1280 with ~36px white ink; no opaque bar; no split Chinese words, title/PIP overlap, card overflow."
+    },
+    {
+      "id": "G8",
+      "gate": "Judge all candidates side by side with exact six reference states at same scale, pass/fail each gate with actual rendered frames; no aggregate score can override a failed gate."
+    }
+  ],
+  "measurement_limits": [
+    "OCR ink boxes are not exact font em sizes",
+    "geometry manual bounds approx ±5px except portrait ±20px",
+    "sampled color depends on compression and glow position; not original brand tokens",
+    "selected 32s/76s frames are transition states with partial/no subtitle; do not invent permanent subtitle absence"
+  ]
+}

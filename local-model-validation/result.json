@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "seconds": 29.87,
+  "loading_seconds": 0.01,
+  "segments": 3,
+  "usage": {
+    "completion_tokens": 195,
+    "prompt_tokens": 107,
+    "total_tokens": 302,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

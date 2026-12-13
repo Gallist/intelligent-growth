@@ -1,0 +1,112 @@
+{
+  "segments": [
+    {
+      "source_start": 0,
+      "source_end": 4.1,
+      "headline": "五年跳三回，难成复利",
+      "visual_kind": "talking_head",
+      "visual_labels": []
+    },
+    {
+      "source_start": 4.3,
+      "source_end": 13.2,
+      "headline": "五年，每年一个作品",
+      "visual_kind": "talking_head",
+      "visual_labels": []
+    },
+    {
+      "source_start": 13.58,
+      "source_end": 19,
+      "headline": "",
+      "visual_kind": "talking_head",
+      "visual_labels": []
+    },
+    {
+      "source_start": 19.24,
+      "source_end": 35.5,
+      "headline": "六件事，递进成产品",
+      "visual_kind": "chain",
+      "visual_labels": [
+        "大学数学",
+        "大厂工程师",
+        "算法和平台规则",
+        "第一个产品"
+      ],
+      "label_times": [
+        4.14,
+        6.78,
+        8.96,
+        12.46
+      ]
+    },
+    {
+      "source_start": 35.76,
+      "source_end": 42.3,
+      "headline": "",
+      "visual_kind": "talking_head",
+      "visual_labels": []
+    },
+    {
+      "source_start": 42.66,
+      "source_end": 53.15,
+      "headline": "牛人，都有数学底蕴",
+      "visual_kind": "steps",
+      "visual_labels": [
+        "张一鸣",
+        "王兴",
+        "黄峥",
+        "理工科数学"
+      ],
+      "label_times": [
+        0,
+        0.5,
+        1.0,
+        5.0
+      ]
+    },
+    {
+      "source_start": 53.32,
+      "source_end": 64.25,
+      "headline": "",
+      "visual_kind": "talking_head",
+      "visual_labels": []
+    },
+    {
+      "source_start": 64.52,
+      "source_end": 72.55,
+      "headline": "头条到抖音，再进一步",
+      "visual_kind": "talking_head",
+      "visual_labels": []
+    },
+    {
+      "source_start": 72.82,
+      "source_end": 75.5,
+      "headline": "",
+      "visual_kind": "talking_head",
+      "visual_labels": []
+    },
+    {
+      "source_start": 75.5,
+      "source_end": 80.18,
+      "headline": "经历成作品，作品成珍珠",
+      "visual_kind": "chain",
+      "visual_labels": [
+        "经历",
+        "作品",
+        "珍珠"
+      ],
+      "label_times": [
+        0,
+        2.5,
+        3.6
+      ]
+    },
+    {
+      "source_start": 80.26,
+      "source_end": 81.45,
+      "headline": "",
+      "visual_kind": "talking_head",
+      "visual_labels": []
+    }
+  ]
+}

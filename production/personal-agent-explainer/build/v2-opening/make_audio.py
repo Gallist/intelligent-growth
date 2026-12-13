@@ -1,7 +1,7 @@
 from pathlib import Path
 import sys, wave, json
 import numpy as np
-ROOT=Path(__file__).resolve().parents[2]
+ROOT=Path("$HOME/visual-video/production/personal-agent-explainer")
 sys.path.insert(0,str(ROOT/"upstream/skills/code-video/scripts"))
 from synth import Mix, thud, tap, whoosh, chime, envelope_follow
 

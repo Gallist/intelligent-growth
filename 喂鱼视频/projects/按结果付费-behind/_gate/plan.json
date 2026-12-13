@@ -1,0 +1,15 @@
+{
+ "stage": "plan",
+ "gate_sha256": "f1af454f4c32c1c5dc11428b743b619ea5427295a4c726d833aaf5b7fd3c214a",
+ "prev": null,
+ "files": {
+  "_cut/lines.tsv": "9e7cb7581b532a7bbc645d65329d2ad77f227e3272be5f43b131259f4e2bd707",
+  "_gate/plan.md": "f0674fcd2142ae54694135a455da74235166efecff292ffb0397180be30d9807",
+  "_gate/receipts/plan.challenge.json": "44b06a40757e8847844642a77bc7b04f8056e0554990fd7386f1276c4ae9efa8",
+  "_gate/receipts/plan.md": "6170487fce55065219b80e3a5d1f7c35ce3bdf16d6c5a86a3f76b47f9d382b75",
+  "_gate/style.json": "c1e4a4570f5a73ff9da1727081e5a1633d23d180f209ba854fd3688e8c8d3830"
+ },
+ "style": "behind-word",
+ "seal": "3e65f260662a838778acb0c3424d5c25af8fe9137f573d35c8e4a471b99ee58f",
+ "passed_at": "2026-12-06T13:15:11+00:00"
+}

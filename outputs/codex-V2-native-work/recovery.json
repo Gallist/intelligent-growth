@@ -1,0 +1,5 @@
+{
+  "source_video_tail": "last decoded 258 frames for planned259",
+  "fix": "clone last video frame for one frame; source audio retained",
+  "core_plan_modified": false
+}

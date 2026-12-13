@@ -1,0 +1,27 @@
+{
+  "duration": 2.0,
+  "canvas": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "speaker_height": 680,
+    "crop": "1140:1080:150:680",
+    "background": "0x11141b",
+    "headline_y": 710,
+    "labels_y": 850,
+    "subtitle_y": 1160,
+    "font_size": 36
+  },
+  "segments": [
+    {
+      "segment": 0,
+      "source_start": 0.0,
+      "requested_source_end": 2.0,
+      "effective_source_end": 2.0,
+      "output_start": 0,
+      "output_end": 2.0,
+      "frames": 60,
+      "visual_kind": "cards"
+    }
+  ]
+}

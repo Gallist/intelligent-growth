@@ -1,0 +1,5 @@
+{
+  "reason": "last source video frame EOF at sample258 of259",
+  "repair": "ffmpeg cloned last decoded video frame for <=1/30s; original audio unchanged except shared limit/encode",
+  "core_model_decisions_unchanged": true
+}

@@ -1,0 +1,12 @@
+{
+ "stage": "preview",
+ "gate_sha256": "f1af454f4c32c1c5dc11428b743b619ea5427295a4c726d833aaf5b7fd3c214a",
+ "prev": "92b94d98a43079b24d5db3f654ca77314bb0a503022cd5121e2d941ebac3fe18",
+ "files": {
+  "_gate/user_confirmed_cut.txt": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+  "src/edl_preview.ts": "0790c4226acc62fcbbcab0b307ec7cd6ef2e89ede17d929b446add4f4561d6c6"
+ },
+ "style": "behind-word",
+ "seal": "5a6d8132d08046e31b6519ef95144c36625e205089a89632d7b9c14c42ed6fd2",
+ "passed_at": "2026-12-06T16:21:33+00:00"
+}
